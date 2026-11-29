@@ -1,99 +1,101 @@
-﻿#!/bin/bash
-# pyn.sh - Launcher Linux per Python / PODMAN / CHROME / BASH / PANDOC / GIT / NPX
-# VERSIONE 20261114 - Nuova direttiva git: esegue git dal PATH (gia' presente su Linux, niente ricerca); nuova direttiva npx: esegue npx dal PATH predefinito (come node e npm su Linux); CLI: prima dell'exec
-# VERSIONE 20261111 - PY_PATH (default /home/$USER): venv $PY_PATH/$PY_ENV/bin/python se esiste, altrimenti python di sistema (fallback python3); venv creato in PY_PATH
-# VERSIONE 20261102 - Tolto PY_TYPE e ricerca python portabile: lancia direttamente e solo python3 (venv $PY_ENV opzionale in SCRIPT_DIR); requirements.txt senza suffisso tipo
-# VERSIONE 20261011 - podman export <image> <file.tar> (save) e import <file.tar> (load)
-# VERSIONE 20261015 - podman stop (tutti) e reset (rm -f tutti); help mirato pip-podman-pandoc
-# VERSIONE 20261014 - podman list image rinominato images
-# VERSIONE 20261011 - Direttiva pod rinominata podman: machine start|stop, crun, cstop, image set (export POD_IMAGE), list; tolti x/end/start; stub pod
-# VERSIONE 20261010 - Convenzione CLI: rimossa riga Python Path; ogni esecuzione stampa CLI: + stringa comando
-# VERSIONE 20261009 - pys: esegue script python (nomi semplici in SCRIPT_DIR) col python calcolato
-# VERSIONE 20260911 - Counterpart Linux di pyn.cmd (traduzione bash di pyn.cmd:28-164)
-# VERSIONE 20260830 - Accelerazione ricerca PY_PATH con early-exit
-# VERSIONE 20260810 - REFACTOR bug critici (delayed expansion, doppia exec, path hardcoded) + uscite OS-specifiche
+#!/bin/bash
+# pyn - Launcher Linux per Python / PODMAN / CHROME / BASH / PANDOC / GIT / NPX
+# VERSIONE 20261129 - Esecuzione script Python: PY_TYPE ignorato; solo PY_ENV.
+#   Se PY_ENV non specificato:  python nome_script.py [parametri]
+#   Se PY_ENV specificato:      ${HOME}/${PY_ENV}/bin/python nome_script.py [parametri]
+#   Aggiunto py path [export] per mostrare/esportare PY_PATH risolto
 set -e
 
-PYN_VER="20261114"
+PYN_VER="20261129"
 
-# --- SETUP ---
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-# PY_PATH default /home/$USER se non specificato; niente slash finale (evita // interno)
-PY_PATH="${PY_PATH:-/home/$USER}"
-if [ "$PY_PATH" != "/" ]; then PY_PATH="${PY_PATH%/}"; fi
-PY_ENV="${PY_ENV:-myenv}"
-PATH_SCRIPTS="${PATH_SCRIPTS:-/mnt/gdrive/Scripts}"
-# Normalizza: senza slash finale (tranne radice /)
+PATH_SCRIPTS="${PATH_SCRIPTS:-${HOME}/Scripts}"
 if [ "$PATH_SCRIPTS" != "/" ]; then PATH_SCRIPTS="${PATH_SCRIPTS%/}"; fi
 PAR1="$1"
 PAR2="$2"
 
-# Dispatch comandi che non richiedono Python (come pyn.cmd:38-43 prima di SETUP)
+# --- Dispatch comandi che non richiedono Python ---
 case "$1" in
-    podman) POD_CMD="$2"; shift 2 || true; exec bash -c "source \"$SCRIPT_DIR/pyn.sh\" --pod-internal \"$POD_CMD\" \"\$@\"" -- "$@" ;;
-    pandoc) PANDOC_CMD="$2"; shift 2 || true; exec bash -c "source \"$SCRIPT_DIR/pyn.sh\" --pandoc-internal \"\$@\"" -- "$@" ;;
-    b)      shift; exec bash -c "source \"$SCRIPT_DIR/pyn.sh\" --bash-internal \"\$@\"" -- "$@" ;;
-    git)    shift; echo "CLI: git $*"; exec git "$@" ;;
-    npx)    shift; echo "CLI: npx $*"; exec npx "$@" ;;
-    chrome) shift; exec bash -c "source \"$SCRIPT_DIR/pyn.sh\" --chrome-internal \"\$@\"" -- "$@" ;;
+    podman)
+        POD_CMD="$2"; shift 2 || true
+        exec bash -c "source \"$SCRIPT_DIR/pyn\" --pod-internal \"$POD_CMD\" \"\$@\"" -- "$@"
+        ;;
+    pandoc)
+        PANDOC_CMD="$2"; shift 2 || true
+        exec bash -c "source \"$SCRIPT_DIR/pyn\" --pandoc-internal \"\$@\"" -- "$@"
+        ;;
+    b)
+        shift
+        exec bash -c "source \"$SCRIPT_DIR/pyn\" --bash-internal \"\$@\"" -- "$@"
+        ;;
+    git)
+        shift; echo "CLI: git $*"; exec git "$@"
+        ;;
+    npx)
+        shift; echo "CLI: npx $*"; exec npx "$@"
+        ;;
+    chrome)
+        shift; exec bash -c "source \"$SCRIPT_DIR/pyn\" --chrome-internal \"\$@\"" -- "$@"
+        ;;
     help)
         case "$2" in
             pip)
                 cat <<'EOS'
-PYN.SH pip check CHECK PIP
-PYN.SH pip pc CACHE PURGE
-PYN.SH pip dna RIMUOVE dna precedente installa errato
-PYN.SH pip pu Upgrade solo pip
-PYN.SH pip i install librerie (solo binari)
-PYN.SH pip u upgrade singolo (dry-run, solo binari)
-PYN.SH pip ulist Lista pipupgrade.txt
-PYN.SH pip uexec Esegue upgrade da pipupgrade.txt
-PYN.SH pip re Crea requirements_x32/x64.txt
-PYN.SH pip ri Importa requirements.txt
+PYN pip check      CHECK PIP / Verifica dipendenze pip
+PYN pip pc         CACHE PURGE / Svuota cache pip
+PYN pip dna        RIMUOVE dna precedente installa errato / Remove previous broken dna install
+PYN pip pu         Upgrade solo pip / Upgrade pip only
+PYN pip i          install librerie (solo binari) / Install libraries (wheels only)
+PYN pip u          upgrade singolo (dry-run, solo binari) / Single upgrade (dry-run, wheels only)
+PYN pip ulist      Lista pipupgrade.txt delle librerie da upgradare / List pipupgrade.txt libraries to upgrade
+PYN pip uexec      Esegue upgrade da pipupgrade.txt / Run upgrade from pipupgrade.txt
+PYN pip re         Crea requirements.txt / Create requirements.txt
+PYN pip ri         Importa requirements.txt / Import requirements.txt
+PYN pip <altro>    Passa direttamente a pip <altro> [args] / Passes directly to pip <altro> [args]
 EOS
                 exit 0
                 ;;
             podman)
                 cat <<'EOS'
-PYN.SH podman machine start-stop. Gestione macchina podman
-PYN.SH podman crun nome_container nome_immagine [args]. Esegue container con nome
-PYN.SH podman cstop nome_container. Ferma il container
-PYN.SH podman stop. Ferma tutti i container attivi
-PYN.SH podman reset. Rimuove tutti i container (anche fermi)
-PYN.SH podman image set nome_immagine. Imposta POD_IMAGE
-PYN.SH podman list machines-images-containers. Elenca oggetti podman
-PYN.SH podman export nome_immagine file.tar. Esporta immagine in file tar
-PYN.SH podman import file.tar. Importa immagine da file tar
+PYN podman machine start-stop. Gestione macchina podman
+PYN podman crun nome_container nome_immagine [args]. Esegue container con nome
+PYN podman cstop nome_container. Ferma il container
+PYN podman stop. Ferma tutti i container attivi
+PYN podman reset. Rimuove tutti i container (anche fermi)
+PYN podman image set nome_immagine. Imposta POD_IMAGE
+PYN podman list machines-images-containers. Elenca oggetti podman
+PYN podman export nome_immagine file.tar. Esporta immagine in file tar
 EOS
                 exit 0
                 ;;
             pandoc)
                 cat <<'EOS'
-PYN.SH pandoc doc2md|docx2md|pdf2md|md2html file
+PYN pandoc doc2md|docx2md|pdf2md|md2html file
 EOS
                 exit 0
                 ;;
-            "") exec "$SCRIPT_DIR/pyn.sh" ;;
-            *) echo "[ERRORE] help: sotto-parametri validi pip-podman-pandoc." >&2; exec "$SCRIPT_DIR/pyn.sh" ;;
+            "") exec "$SCRIPT_DIR/pyn" ;;
+            *) echo "[ERRORE] help: sotto-parametri validi pip-podman-pandoc." >&2; exec "$SCRIPT_DIR/pyn" ;;
         esac
         ;;
-    "")     # help
-            echo "Launcher: PYTHON PIP/PODMAN/CHROME/BASH/PANDOC. R: $PYN_VER"
-            cat <<'EOS'
-Sintassi PYN.SH script.py [parametri] oppure PYN.SH dominio comando parametri
+    "")
+        echo "Launcher: PYTHON PIP/PODMAN/CHROME/BASH/PANDOC. R: $PYN_VER"
+        cat <<'EOS'
+Sintassi PYN script.py [parametri] oppure PYN dominio comando parametri
 ----- Comandi Estesi. Sintassi pyn dominio parametri_aggiuntivi
-PYN.SH py [comando esteso]
-PYN.SH py script nome_script e parametri successivi
-PYN.SH py env ambiente - Cambio o Attivazione Python ENV
-PYN.SH py version - Versione Python
-PYN.SH py mod modulo [args] (python -m modulo)
-PYN.SH py REPL esegue REPL_python.py da PATH_SCRIPTS con parametri successivi
-PYN.SH help pip-podman-pandoc. Help mirato per direttiva
-PYN.SH chrome auto
-PYN.SH b script.sh parametri (esegue uno script bash su Linux)
+PYN py [comando esteso]
+PYN py script nome_script e parametri successivi
+PYN py env ambiente - Cambio o Attivazione Python ENV
+PYN py version - Versione Python
+PYN py mod modulo [args] (python -m modulo)
+PYN py REPL esegue REPL_python.py da PATH_SCRIPTS con parametri successivi
+PYN py path [export] - Mostra PY_PATH/PY_CMD risolti; con export aggiunge a ~/.bashrc
+PYN help pip-podman-pandoc. Help mirato per direttiva
+PYN chrome auto
+PYN b script.sh parametri (esegue uno script bash su Linux)
 EOS
-            exit 0
-            ;;
+        exit 0
+        ;;
 esac
 
 # Se invocato come --xxx-internal (ricorsione), salta setup e vai diretto
@@ -159,18 +161,9 @@ if [[ "$1" == --pod-internal ]]; then
             echo "CLI: podman save --output $2 $1"
             exec podman save --output "$2" "$1"
             ;;
-        import)
-            if [ -z "$1" ]; then echo "[ERRORE] uso: podman import <file.tar>" >&2; exit 1; fi
-            if [ ! -f "$1" ]; then echo "[ERRORE] File tar non trovato: $1" >&2; exit 1; fi
-            echo "CLI: podman load --input $1"
-            exec podman load --input "$1"
+        "")
+            echo "[ERRORE] podman richiede sottocomando" >&2; exit 1
             ;;
-        opt)
-            echo "[USCITA OS-SPECIFICA] Optimize-VHD è Windows/Hyper-V only. Su Linux usa 'fstrim -av' o 'qemu-img convert'." >&2
-            echo "[1/2] fstrim..."; sudo fstrim -av || true
-            exit 0
-            ;;
-        "") echo "[ERRORE] podman richiede sottocomando" >&2; exit 1 ;;
         *) echo "CLI: podman $POD_SUB $*"; exec podman "$POD_SUB" "$@" ;;
     esac
 fi
@@ -179,7 +172,7 @@ if [[ "$1" == --pandoc-internal ]]; then
     ACTION="$1"; FILE_MD="$2"
     # Ricerca pandoc su Linux
     PANDOC=""
-    for p in "/usr/bin/pandoc" "/usr/local/bin/pandoc" "$HOME/_Applic/Pandoc/pandoc" "/opt/pandoc/pandoc"; do
+    for p in "/usr/bin/pandoc" "/usr/local/bin/pandoc" "${HOME}/_Applic/Pandoc/pandoc" "/opt/pandoc/pandoc"; do
         if [ -x "$p" ]; then PANDOC="$p"; break; fi
     done
     if [ -z "$PANDOC" ] && command -v pandoc >/dev/null 2>&1; then PANDOC="$(command -v pandoc)"; fi
@@ -231,24 +224,32 @@ if [[ "$1" == --chrome-internal ]]; then
     exit 0
 fi
 
-# --- Python: venv $PY_PATH/$PY_ENV se esiste, altrimenti python di sistema ---
-# PY_PATH default /home/$USER; venv opzionale in $PY_PATH/$PY_ENV (bin/python, fallback bin/python3)
-PY_CMD=""
+# --- Python: esecuzione script ---
+# PY_TYPE non viene usato. Solo PY_ENV.
+# Se PY_ENV non specificato:  python nome_script.py [parametri]
+# Se PY_ENV specificato:      ${HOME}/${PY_ENV}/bin/python nome_script.py [parametri]
 if [ -n "$PY_ENV" ]; then
-    if [ -x "$PY_PATH/$PY_ENV/bin/python" ]; then PY_CMD="$PY_PATH/$PY_ENV/bin/python"
-    elif [ -x "$PY_PATH/$PY_ENV/bin/python3" ]; then PY_CMD="$PY_PATH/$PY_ENV/bin/python3"; fi
+    PY_CMD="${HOME}/${PY_ENV}/bin/python"
+else
+    PY_CMD="python"
 fi
-# Python di sistema: 'python' con fallback 'python3'
-SYS_PY="python"
-if ! command -v "$SYS_PY" >/dev/null 2>&1; then SYS_PY="python3"; fi
-if [ -z "$PY_CMD" ]; then PY_CMD="$SYS_PY"; fi
-PY_PIP="$PY_CMD -m pip"
 
-echo "LAUNCHER PYTHON $PYN_VER: python: $PY_CMD Env: ${PY_ENV:-(nessuno)} Path: $PY_PATH"
+# Risolvi il path assoluto dell'interprete
+if command -v "$PY_CMD" >/dev/null 2>&1; then
+    PY_PATH=$(command -v "$PY_CMD")
+    PY_PATH=$(readlink -f "$PY_PATH" 2>/dev/null || realpath "$PY_PATH" 2>/dev/null || echo "$PY_PATH")
+else
+    PY_PATH="$PY_CMD"
+fi
+
+echo "LAUNCHER PYTHON $PYN_VER: python: $PY_CMD Env: ${PY_ENV:-(nessuno)}"
+
 if [ ! -x "$PY_CMD" ] && ! command -v "$PY_CMD" >/dev/null 2>&1; then
-    echo "PYN: python non trovato" >&2
+    echo "PYN: python non trovato: $PY_CMD" >&2
     exit 1
 fi
+
+PY_PIP="$PY_CMD -m pip"
 
 # --- Dispatch Python ---
 # pip: direttiva con sub-direttive (check|pc|dna|pu|i|u|ulist|uexec|re|ri) + passthrough
@@ -257,7 +258,7 @@ if [[ "$1" == "pip" ]]; then
     SUB="$1"
     case "$SUB" in
         check) exec $PY_CMD -m pip check ;;
-        dna) rm -rf "$PY_PATH/$PY_ENV/lib/python"*/site-packages/~dna 2>/dev/null; exit 0 ;;
+        dna) rm -rf "${HOME}/${PY_ENV}/lib/python"*/site-packages/~dna 2>/dev/null; exit 0 ;;
         pc) exec $PY_CMD -m pip cache purge ;;
         pu) exec $PY_CMD -m pip install --upgrade pip ;;
         i) shift; exec $PY_CMD -m pip install --upgrade --only-binary=:all: "$@" ;;
@@ -317,19 +318,13 @@ if [[ "$1" == "pip" ]]; then
     esac
 fi
 
-# pymod spostato in py: usa py mod <modulo>
+# pymod spostato in py
 if [[ "$1" == "pymod" ]]; then
     echo "[ERRORE] pymod spostato in py: usa py mod <modulo> [args]" >&2; exit 1
 fi
 
-# x rinominata in py
-if [[ "$1" == "x" ]]; then
-    echo "[ERRORE] direttiva x rinominata in py: usa py <comando>" >&2; exit 1
-fi
-
 # File esistente -> RUN
 if [ -f "$1" ]; then
-    if [ ! -x "$PY_CMD" ] && ! command -v "$PY_CMD" >/dev/null 2>&1; then echo "PYN: python non trovato: $PY_CMD" >&2; exit 1; fi
     echo "CLI: $PY_CMD $PAR1 $PAR2 $3 $4 $5 $6 $7 $8 $9"
     exec "$PY_CMD" "$PAR1" "$PAR2" "$3" "$4" "$5" "$6" "$7" "$8" "$9"
 fi
@@ -341,16 +336,16 @@ if [[ "$1" == "py" ]]; then
         env)
             if [ -z "$3" ]; then echo "Manca nome ambiente" >&2; exit 1; fi
             PY_ENV="$3"
-            ENV_DIR="$PY_PATH/$PY_ENV"
+            ENV_DIR="${HOME}/${PY_ENV}"
             if [ -d "$ENV_DIR" ]; then echo "Ambiente $PY_ENV trovato."; exit 0; fi
             echo "Ambiente $PY_ENV non trovato. Creazione in corso..."
-            exec "$SYS_PY" -m venv "$ENV_DIR"
+            exec "${PY_CMD}" -m venv "$ENV_DIR"
             ;;
         script)
             shift 2
             EXE="$1"; shift || true
             if [ -z "$EXE" ]; then echo "Manca exe" >&2; exit 1; fi
-            exec "$PY_PATH/$PY_ENV/bin/$EXE" "$@"
+            exec "${HOME}/${PY_ENV}/bin/$EXE" "$@"
             ;;
         mod) shift 2; exec $PY_CMD -m "$@" ;;
         pip|pip_*) echo "[ERRORE] py $SUB spostato in pip: usa pip <sub> (es. pip check)" >&2; exit 1 ;;
@@ -364,7 +359,7 @@ if [[ "$1" == "py" ]]; then
         pip) shift 2; exec $PY_CMD -m pip "$@" ;;
         version) exec $PY_CMD --version ;;
         pip_check) exec $PY_CMD -m pip check ;;
-        pip_dna) rm -rf "$PY_PATH/$PY_ENV/lib/python"*/site-packages/~dna 2>/dev/null; exit 0 ;;
+        pip_dna) rm -rf "${HOME}/${PY_ENV}/lib/python"*/site-packages/~dna 2>/dev/null; exit 0 ;;
         pip_pc) exec $PY_CMD -m pip cache purge ;;
         pip_pu) exec $PY_CMD -m pip install --upgrade pip ;;
         pip_i) shift 2; exec $PY_CMD -m pip install --upgrade --only-binary=:all: "$@" ;;
@@ -422,6 +417,26 @@ if [[ "$1" == "py" ]]; then
         upgrade)
             $PY_CMD -m pip install --upgrade pip
             $PY_CMD -m pip list --outdated
+            exit 0
+            ;;
+        path)
+            echo "PY_PATH=$PY_PATH"
+            echo "PY_ENV=${PY_ENV:-(nessuno)}"
+            echo "PY_CMD=$PY_CMD"
+            if [[ "$3" == "export" ]]; then
+                # Su Linux, export funziona solo per la sessione corrente
+                # Per renderlo persistente, l'utente deve aggiungerlo a ~/.bashrc o ~/.profile
+                {
+                    echo "export PY_PATH=\"$PY_PATH\""
+                    echo "export PY_ENV=\"${PY_ENV:-}\""
+                    echo "export PY_CMD=\"$PY_CMD\""
+                } >> ~/.bashrc
+                echo "[OK] Variabili aggiunte a ~/.bashrc (riavvia shell o fai 'source ~/.bashrc')"
+            fi
+            echo ""
+            echo "Uso: pyn py path [export]"
+            echo "  path        Mostra i path risolti"
+            echo "  path export Aggiunge PY_PATH a ~/.bashrc per persistenza"
             exit 0
             ;;
         "") echo "COMANDO ESTESO (py) NON INSERITO" >&2; exit 1 ;;

@@ -10561,3 +10561,2551 @@ PYT.START: ROBOCOPY 20261119:143307
 [20261119:143310]     Elaborazione: pyt.sh
 [20261119:143310]       COPIATO: pyt.sh
 [20261119:143310]     Elaborazione: pyt.log
+[20261119:143310]       COPIATO: pyt.log
+[20261119:143310]   Elaborazione: pyn.*
+[20261119:143310]     Trovati 2 file(s) per pattern: pyn.*
+[20261119:143310]     Elaborazione: pyn.cmd
+[20261119:143311]       COPIATO: pyn.cmd
+[20261119:143311]     Elaborazione: pyn.sh
+[20261119:143311]       COPIATO: pyn.sh
+[20261119:143311]   Elaborazione: pyt_report.*
+[20261119:143311]     Trovati 1 file(s) per pattern: pyt_report.*
+[20261119:143311]     Elaborazione: pyt_report.py
+[20261119:143311]       COPIATO: pyt_report.py
+[20261119:143311]   Elaborazione: pyt_form*.*
+[20261119:143311]     Trovati 2 file(s) per pattern: pyt_form*.*
+[20261119:143311]     Elaborazione: pyt_form.py
+[20261119:143311]       COPIATO: pyt_form.py
+[20261119:143311]     Elaborazione: pyt_form_man.md
+[20261119:143311]       COPIATO: pyt_form_man.md
+[20261119:143311]   Elaborazione: requirements*.*
+[20261119:143311]     Trovati 8 file(s) per pattern: requirements*.*
+[20261119:143311]     Elaborazione: requirements_X64.md
+[20261119:143311]       COPIATO: requirements_X64.md
+[20261119:143311]     Elaborazione: requirements_X64.txt
+[20261119:143311]       COPIATO: requirements_X64.txt
+[20261119:143311]     Elaborazione: requirements_mach0vdi.txt
+[20261119:143311]       COPIATO: requirements_mach0vdi.txt
+[20261119:143311]     Elaborazione: requirements_X64_LIGHT.txt
+[20261119:143311]       COPIATO: requirements_X64_LIGHT.txt
+[20261119:143311]     Elaborazione: requirements_X64_309.txt
+[20261119:143311]       COPIATO: requirements_X64_309.txt
+[20261119:143311]     Elaborazione: requirements_X64_309_LIGHT.txt
+[20261119:143312]       COPIATO: requirements_X64_309_LIGHT.txt
+[20261119:143312]     Elaborazione: requirements_x64_309.md
+[20261119:143312]       COPIATO: requirements_x64_309.md
+[20261119:143312]     Elaborazione: requirements_X32_309.txt
+[20261119:143312]       COPIATO: requirements_X32_309.txt
+[20261119:143312]   Elaborazione: x.cmd
+[20261119:143312]     COPIATO: x.cmd
+[20261119:143312] 
+============================================================
+[20261119:143312] AZIONE: copy_g
+[20261119:143312] ============================================================
+[20261119:143312]   path_source: G:\Il mio Drive\Progetti\pyt_pyn
+[20261119:143312]   path_dest:   v:\Scripts
+[20261119:143312]   mode:        overwrite
+[20261119:143312]   files:       6 file(s)
+[20261119:143312]   Elaborazione: pyt.*
+[20261119:143312]     Trovati 4 file(s) per pattern: pyt.*
+[20261119:143312]     Elaborazione: pyt.cmd
+[20261119:143312]       COPIATO: pyt.cmd
+[20261119:143312]     Elaborazione: pyt.py
+[20261119:143312]       COPIATO: pyt.py
+[20261119:143312]     Elaborazione: pyt.sh
+[20261119:143312]       COPIATO: pyt.sh
+[20261119:143312]     Elaborazione: pyt.log
+[20261119:143312]       COPIATO: pyt.log
+[20261119:143312]   Elaborazione: pyn.*
+[20261119:143312]     Trovati 2 file(s) per pattern: pyn.*
+[20261119:143312]     Elaborazione: pyn.cmd
+[20261119:143312]       COPIATO: pyn.cmd
+[20261119:143312]     Elaborazione: pyn.sh
+[20261119:143312]       COPIATO: pyn.sh
+[20261119:143312]   Elaborazione: pyy_report.*
+[20261119:143312]     SALTATO (nessun file corrispondente al pattern): pyy_report.*
+[20261119:143312]   Elaborazione: pyt_form*.*
+[20261119:143312]     Trovati 2 file(s) per pattern: pyt_form*.*
+[20261119:143312]     Elaborazione: pyt_form.py
+[20261119:143312]       COPIATO: pyt_form.py
+[20261119:143312]     Elaborazione: pyt_form_man.md
+[20261119:143313]       COPIATO: pyt_form_man.md
+[20261119:143313]   Elaborazione: requirements*.*
+[20261119:143313]     Trovati 8 file(s) per pattern: requirements*.*
+[20261119:143313]     Elaborazione: requirements_X64.md
+[20261119:143313]       COPIATO: requirements_X64.md
+[20261119:143313]     Elaborazione: requirements_X64.txt
+[20261119:143313]       COPIATO: requirements_X64.txt
+[20261119:143313]     Elaborazione: requirements_mach0vdi.txt
+[20261119:143313]       COPIATO: requirements_mach0vdi.txt
+[20261119:143313]     Elaborazione: requirements_X64_LIGHT.txt
+[20261119:143313]       COPIATO: requirements_X64_LIGHT.txt
+[20261119:143313]     Elaborazione: requirements_X64_309.txt
+[20261119:143313]       COPIATO: requirements_X64_309.txt
+[20261119:143313]     Elaborazione: requirements_X64_309_LIGHT.txt
+[20261119:143313]       COPIATO: requirements_X64_309_LIGHT.txt
+[20261119:143313]     Elaborazione: requirements_x64_309.md
+[20261119:143313]       COPIATO: requirements_x64_309.md
+[20261119:143313]     Elaborazione: requirements_X32_309.txt
+[20261119:143313]       COPIATO: requirements_X32_309.txt
+[20261119:143313]   Elaborazione: x.cmd
+[20261119:143313]     COPIATO: x.cmd
+[20261119:143313] 
+============================================================
+[20261119:143313] RIEPILOGO FINALE
+[20261119:143313] ============================================================
+[20261119:143313] File copiati   : 71
+[20261119:143313] File aggiornati: 0
+[20261119:143313] File saltati   : 1
+[20261119:143313] Errori         : 0
+[20261119:143313] Operazione completata senza errori.
+PYT.END: ROBOCOPY 20261119:143313
+END: 20261119:143313
+PYT.START: 20261118 20261119:143706
+PYT.START: BKH 20261119:143706
+[20261119:143706] START: bkh homepage
+[20261119:143706] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_full_config.json
+[20261119:143706] Fase 1: Lettura bookmark
+[20261119:143706] Fase 2: Ordinamento bookmark (mode=normal)
+[20261119:143706] Fase Icons: Associazione icone (4 voci)
+[20261119:143706] ICONA (icons config (URL)): Example -> icons\custom_example.ico
+[20261119:143706] ICONA (icogeneric): Test Site -> icons\generic.ico
+[20261119:143706] ICONA (icons config (URL)): Standalone URL -> icons\custom_standalone.ico
+[20261119:143706] Alias: 'Example' -> 'Example (Alias)'
+[20261119:143706] Alias: 'Test Site' -> 'Test Site Renamed'
+[20261119:143706] Alias applicati: 2 regole
+[20261119:143706] Fase 3: Generazione HTML homepage
+[20261119:143706] Fase 3: Generazione HTML homepage
+[20261119:143706] Homepage generata: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_test_full.html
+[20261119:143706] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_test_full.html
+PYT.END: BKH 20261119:143706
+END: 20261119:143706
+PYT.START: 20261118 20261119:143850
+PYT.START: BKH 20261119:143850
+[20261119:143850] START: bkh homepage
+[20261119:143851] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_full_config.json
+[20261119:143851] Fase 1: Lettura bookmark
+[20261119:143851] Fase 2: Ordinamento bookmark (mode=normal)
+[20261119:143851] Fase Icons: Associazione icone (4 voci)
+[20261119:143851] ICONA (icons config (URL)): Example -> icons\custom_example.ico
+[20261119:143851] ICONA (icogeneric): Test Site -> icons\generic.ico
+[20261119:143851] ICONA (icons config (URL)): Standalone URL -> icons\custom_standalone.ico
+[20261119:143851] Alias: 'Example' -> 'Example (Alias)'
+[20261119:143851] Alias: 'Test Site' -> 'Test Site Renamed'
+[20261119:143851] Alias applicati: 2 regole
+[20261119:143851] Fase 3: Generazione HTML homepage
+[20261119:143851] Fase 3: Generazione HTML homepage
+[20261119:143851] Homepage generata: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_test_full.html
+[20261119:143851] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_test_full.html
+PYT.END: BKH 20261119:143851
+END: 20261119:143851
+PYT.START: 20261118 20261119:143905
+PYT.START: BKH 20261119:143905
+[20261119:143905] START: bkh merge
+[20261119:143905] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_add.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_out.html
+[20261119:143906] Fase 1: Lettura file base G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html
+[20261119:143906] Fase 2: Lettura file da aggiungere G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_add.html
+[20261119:143906] Fase 3: Unione alberi
+[20261119:143906] Fase 4: Scrittura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_out.html
+[20261119:143906] Merge completato: 2 aggiunte, 0 rinominate
+[20261119:143906] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_out.html
+PYT.END: BKH 20261119:143906
+END: 20261119:143906
+PYT.START: 20261118 20261119:143913
+PYT.START: BKH 20261119:143913
+[20261119:143913] START: bkh delete
+[20261119:143913] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_del.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_out.html
+[20261119:143913] Fase 1: Lettura file base G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html
+[20261119:143913] Fase 2: Lettura file da eliminare G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_del.html
+[20261119:143913] Trovati 2 URL da eliminare
+[20261119:143913] Fase 3: Rimozione URL
+[20261119:143913] Fase 4: Scrittura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_out.html
+[20261119:143913] Delete completato
+[20261119:143913] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_out.html
+PYT.END: BKH 20261119:143913
+END: 20261119:143913
+PYT.START: 20261118 20261119:143921
+PYT.START: BKH 20261119:143921
+[20261119:143921] START: bkh check
+[20261119:143921] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\check_out.html
+[20261119:143921] Fase 1: Parsing file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html
+[20261119:143921] Fase 2: Verifica 3 URL unici
+[20261119:143921]   https://example.com/: FAIL (URL error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032))
+[20261119:143922]   https://test.com/: FAIL (URL error: [Errno 11001] getaddrinfo failed)
+[20261119:143922]   https://standalone.com/: OK (HEAD 200)
+[20261119:143922] Fase 3: Scrittura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\check_out.html
+[20261119:143922] Completato: 2 non accessibili su 3 totali
+[20261119:143922] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\check_out.html
+PYT.END: BKH 20261119:143922
+END: 20261119:143922
+PYT.START: 20261118 20261119:143930
+PYT.START: BKH 20261119:143930
+[20261119:143931] START: bkh order
+[20261119:143931] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_order_config.json
+[20261119:143931] Fase 1: Lettura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_cats.html
+[20261119:143931] Fase 2: Ordinamento (mode=normal)
+[20261119:143931] Fase 3: Scrittura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_ordered.html
+[20261119:143931] Ordinamento completato: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_ordered.html
+[20261119:143931] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_ordered.html
+PYT.END: BKH 20261119:143931
+END: 20261119:143931
+PYT.START: 20261118 20261120:195359
+PYT.START: BKH 20261120:195359
+[20261120:195400] START: bkh homepage
+[20261120:195400] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\bkh_homepage.json
+[20261120:195400] Fase 1: Lettura bookmark
+[20261120:195400] Fase 2: Ordinamento bookmark (mode=normal)
+[20261120:195400] Fase Icons: Associazione icone (263 voci)
+[20261120:195400] ICONA (cache): A -> images\A.ico
+[20261120:195400] ICONA (cache): AE -> images\AE.ico
+[20261120:195400] ICONA (cache): AGE -> images\AGE.gif
+[20261120:195400] ICONA (icogeneric): AGE.C -> images\M0oqhi51.gif
+[20261120:195400] ICONA (icogeneric): AiTools -> images\M0oqhi51.gif
+[20261120:195400] ICONA (cache): ALI -> images\ALI.gif
+[20261120:195400] ICONA (icogeneric): ALI.4U -> images\M0oqhi51.gif
+[20261120:195400] ICONA (icogeneric): AN.B -> images\M0oqhi51.gif
+[20261120:195400] ICONA (cache): BC -> images\BC.ico
+[20261120:195400] ICONA (cache): BCB -> images\BCB.gif
+[20261120:195400] ICONA (cache): BS -> images\BS.ico
+[20261120:195400] ICONA (cache): BY.EU -> images\BY.EU.ico
+[20261120:195400] ICONA (cache): C -> images\C.ico
+[20261120:195400] ICONA (cache): C.AI -> images\C.AI.ico
+[20261120:195400] ICONA (cache): CT -> images\CT.ico
+[20261120:195400] ICONA (cache): CUP -> images\CUP.gif
+[20261120:195400] ICONA (cache): D -> images\D.ico
+[20261120:195400] ICONA (cache): DAY -> images\DAY.gif
+[20261120:195400] ICONA (cache): DE -> images\DE.gif
+[20261120:195400] ICONA (cache): DinamoTech -> images\DinamoTech.gif
+[20261120:195400] ICONA (cache): DS -> images\DS.ico
+[20261120:195400] ICONA (cache): F -> images\F.png
+[20261120:195401] ICONA (cache): G -> images\G.ico
+[20261120:195401] ICONA (cache): GC -> images\GC.png
+[20261120:195401] ICONA (cache): GG -> images\GG.png
+[20261120:195401] ICONA (cache): GK -> images\GK.gif
+[20261120:195401] ICONA (cache): GN -> images\GN.ico
+[20261120:195401] ICONA (cache): GPT -> images\GPT.png
+[20261120:195401] ICONA (cache): GSE -> images\GSE.ico
+[20261120:195401] ICONA (cache): Hoppscotch -> images\Hoppscotch.ico
+[20261120:195401] ICONA (icogeneric): i -> images\M0oqhi51.gif
+[20261120:195401] ICONA (cache): I.CTX -> images\I.CTX.ico
+[20261120:195401] ICONA (cache): I.H -> images\I.H.ico
+[20261120:195401] ICONA (icogeneric): I.L -> images\M0oqhi51.gif
+[20261120:195401] ICONA (cache): I.P -> images\I.P.ico
+[20261120:195401] ICONA (cache): I.P -> images\I.P.ico
+[20261120:195401] ICONA (icogeneric): I.PN -> images\M0oqhi51.gif
+[20261120:195401] ICONA (icogeneric): I.VPN -> images\M0oqhi51.gif
+[20261120:195401] ICONA (icogeneric): I.W -> images\M0oqhi51.gif
+[20261120:195401] ICONA (icogeneric): I.W -> images\M0oqhi51.gif
+[20261120:195401] ICONA (cache): INPS -> images\INPS.gif
+[20261120:195401] ICONA (cache): INV -> images\INV.ico
+[20261120:195401] ICONA (cache): IO -> images\IO.ico
+[20261120:195401] ICONA (icogeneric): IO.W -> images\M0oqhi51.gif
+[20261120:195401] ICONA (icogeneric): ISP -> images\M0oqhi51.gif
+[20261120:195401] ICONA (cache): IV -> images\IV.ico
+[20261120:195401] ICONA (cache): KG -> images\KG.png
+[20261120:195401] ICONA (cache): KYCNOT.ME -> images\KYCNOT.ME.ico
+[20261120:195401] ICONA (cache): Linkedin -> images\Linkedin.gif
+[20261120:195401] ICONA (cache): M -> images\M.ico
+[20261120:195401] ICONA (cache): M.I -> images\M.I.ico
+[20261120:195401] ICONA (cache): M.ISP -> images\M.ISP.ico
+[20261120:195402] ICONA (cache): Maps -> images\Maps.ico
+[20261120:195402] ICONA (cache): MAPY -> images\MAPY.ico
+[20261120:195402] ICONA (cache): MBP -> images\MBP.gif
+[20261120:195402] ICONA (cache): MIC -> images\MIC.png
+[20261120:195402] ICONA (cache): N -> images\N.ico
+[20261120:195402] ICONA (cache): N -> images\N.ico
+[20261120:195402] ICONA (icogeneric): N.2 -> images\M0oqhi51.gif
+[20261120:195402] ICONA (cache): N1 -> images\N1.ico
+[20261120:195402] ICONA (cache): N2 -> images\N2.ico
+[20261120:195402] ICONA (icogeneric): NAS.E -> images\M0oqhi51.gif
+[20261120:195402] ICONA (cache): NO -> images\NO.gif
+[20261120:195402] ICONA (cache): O -> images\O.ico
+[20261120:195402] ICONA (cache): O -> images\O.ico
+[20261120:195402] ICONA (icogeneric): OLK -> images\M0oqhi51.gif
+[20261120:195402] ICONA (cache): OR -> images\OR.ico
+[20261120:195402] ICONA (cache): P -> images\P.ico
+[20261120:195402] ICONA (cache): QWC -> images\QWC.ico
+[20261120:195402] ICONA (cache): R -> images\R.gif
+[20261120:195402] ICONA (cache): SC -> images\SC.ico
+[20261120:195402] ICONA (cache): SH -> images\SH.png
+[20261120:195402] ICONA (icogeneric): SHOP OCTOPUS -> images\M0oqhi51.gif
+[20261120:195402] ICONA (cache): SyncThing -> images\SyncThing.gif
+[20261120:195402] ICONA (cache): T -> images\T.png
+[20261120:195403] ICONA (icogeneric): T.W -> images\M0oqhi51.gif
+[20261120:195403] ICONA (cache): tg -> images\tg.png
+[20261120:195403] ICONA (icogeneric): TRADE.XYZ -> images\M0oqhi51.gif
+[20261120:195403] ICONA (cache): TrueNas -> images\TrueNas.gif
+[20261120:195403] ICONA (cache): U -> images\U.gif
+[20261120:195403] ICONA (icogeneric): U.BTC -> images\M0oqhi51.gif
+[20261120:195403] ICONA (cache): US -> images\US.gif
+[20261120:195403] ICONA (icogeneric): VDI.P -> images\M0oqhi51.gif
+[20261120:195403] ICONA (icogeneric): VE.S -> images\M0oqhi51.gif
+[20261120:195403] ICONA (cache): W -> images\W.ico
+[20261120:195403] ICONA (cache): CONCORSI PUBBLICI -> images\CONCORSI PUBBLICI.ico
+[20261120:195403] ICONA (icogeneric): ECONS.FSP -> images\M0oqhi51.gif
+[20261120:195403] ICONA (cache): Facebook Concorsi Pubblici -> images\Facebook Concorsi Pubblici.png
+[20261120:195403] ICONA (icogeneric): Fondi Comuni e Risparmio Gestito - SoldiOnline -> images\M0oqhi51.gif
+[20261120:195403] ICONA (icogeneric): Fondo Pensione a Contribuzione Definita del Gruppo ISP – Insediati i Nuovi Organi Collegiali | Falcri Intesa Sanpaolo -> images\M0oqhi51.gif
+[20261120:195403] ICONA (cache): Free email marketing software -> images\Free email marketing software.ico
+[20261120:195403] ICONA (icogeneric): I.UI -> images\M0oqhi51.gif
+[20261120:195403] ICONA (icogeneric): Il mio mondo eBay - coluccinig -> images\M0oqhi51.gif
+[20261120:195403] ICONA (cache): Negozi eBay - MONDO ELETTRONICO, Video, Accessori PC, Radiocomandi su eBay.it -> images\Negozi eBay - MONDO ELETTRONICO, Video, Accessori PC, Radiocomandi su eBay.it.ico
+[20261120:195403] ICONA (icogeneric): NTGCORP -> images\M0oqhi51.gif
+[20261120:195403] ICONA (cache): ntgcorp download link -> images\ntgcorp download link.ico
+[20261120:195403] ICONA (icogeneric): Olio LE MACINE Bottiglia da Cl. 75 ANNATA 2020/21. Terra Maiorum - Store -> images\M0oqhi51.gif
+[20261120:195403] ICONA (icogeneric): PACKLINK -> images\M0oqhi51.gif
+[20261120:195403] ICONA (cache): Poste Cerca -> images\Poste Cerca.ico
+[20261120:195403] ICONA (cache): aiPDF - Your AI-Powered PDF Chat App -> images\aiPDF - Your AI-Powered PDF Chat App.ico
+[20261120:195403] ICONA (icogeneric): HOAS -> images\M0oqhi51.gif
+[20261120:195403] ICONA (cache): Best 8 free & open source Virtual Desktop Infrastructure Software -> images\Best 8 free & open source Virtual Desktop Infrastructure Software.ico
+[20261120:195403] ICONA (icogeneric): Ebook su Email e Digital Marketing Gratuiti in PDF | MailUp Academy -> images\M0oqhi51.gif
+[20261120:195403] ICONA (cache): isync cSetup Guide for Google Drive accounts | Insync Help Center -> images\isync cSetup Guide for Google Drive accounts _ Insync Help Center.png
+[20261120:195403] ICONA (cache): K -> images\K.png
+[20261120:195403] ICONA (cache): Kingex -> images\Kingex.ico
+[20261120:195403] ICONA (icogeneric): ntgpx - Proxmox Virtual Environment -> images\M0oqhi51.gif
+[20261120:195404] ICONA (icogeneric): AE.CASSETTO -> images\M0oqhi51.gif
+[20261120:195404] ICONA (cache): aiesec.org -> images\aiesec.org.ico
+[20261120:195404] ICONA (cache): Algoritmica - Trading systems automatici, formazione IT finanza quantitativa -> images\Algoritmica - Trading systems automatici, formazione IT finanza quantitativa.ico
+[20261120:195404] ICONA (icogeneric): APX.DEX -> images\M0oqhi51.gif
+[20261120:195404] ICONA (icogeneric): Balancer -> images\M0oqhi51.gif
+[20261120:195404] ICONA (icogeneric): Banca Fineco: Conti, carte, investimenti e trading - Fineco -> images\M0oqhi51.gif
+[20261120:195404] ICONA (cache): BuyOn: Cashback dai tuoi acquisti online -> images\BuyOn_ Cashback dai tuoi acquisti online.ico
+[20261120:195404] ICONA (cache): CGK -> images\CGK.ico
+[20261120:195404] ICONA (cache): CGL -> images\CGL.ico
+[20261120:195404] ICONA (cache): CIAOELSA -> images\CIAOELSA.ico
+[20261120:195404] ICONA (cache): COINGLASS -> images\COINGLASS.ico
+[20261120:195404] ICONA (icogeneric): COINTELEGRAPH -> images\M0oqhi51.gif
+[20261120:195404] ICONA (cache): Comprare criptovalute | Carta di credito, bonifico istantaneo -> images\Comprare criptovalute _ Carta di credito, bonifico istantaneo.ico
+[20261120:195404] ICONA (cache): CROWLEND MACLEAR -> images\CROWLEND MACLEAR.ico
+[20261120:195404] ICONA (icogeneric): Crypto Debit Card -> images\M0oqhi51.gif
+[20261120:195404] ICONA (cache): Cryptocurrency Portfolio Tracker with Python | Medium -> images\Cryptocurrency Portfolio Tracker with Python _ Medium.ico
+[20261120:195404] ICONA (icogeneric): Daily Crypto News, Insights & Market Analysis | TimesCrypto -> images\M0oqhi51.gif
+[20261120:195404] ICONA (cache): Dashboard - Trading Lab -> images\Dashboard - Trading Lab.ico
+[20261120:195404] ICONA (icogeneric): DECRYPTO Oltre la finanza tradizionale – Investimenti in Bitcoin, Crypto, Digital Asset -> images\M0oqhi51.gif
+[20261120:195404] ICONA (cache): DeFi crypto trading bot: Features, Benefits & Top 7 Contenders -> images\DeFi crypto trading bot_ Features, Benefits & Top 7 Contenders.ico
+[20261120:195404] ICONA (cache): DEFI.Euler -> images\DEFI.Euler.ico
+[20261120:195404] ICONA (icogeneric): defi.ita -> images\M0oqhi51.gif
+[20261120:195404] ICONA (cache): DETRAZIONI -> images\DETRAZIONI.ico
+[20261120:195404] ICONA (cache): Developing a Python Library for Analyzing Cryptocurrency Blockchain Data - DEV Community -> images\Developing a Python Library for Analyzing Cryptocurrency Blockchain Data - DEV Community.png
+[20261120:195404] ICONA (cache): Exchange Crypto Autorizzati MiCA (CASP) | Registro ESMA -> images\Exchange Crypto Autorizzati MiCA (CASP) _ Registro ESMA.ico
+[20261120:195404] ICONA (cache): F24 -> images\F24.png
+[20261120:195404] ICONA (cache): Forex Trading with Pepperstone - Australia's Fastest Growing Forex Broker -> images\Forex Trading with Pepperstone - Australia's Fastest Growing Forex Broker.png
+[20261120:195404] ICONA (icogeneric): fulcrum compensation -> images\M0oqhi51.gif
+[20261120:195404] ICONA (cache): Get Crypto Data Using a Python API for Cryptocurrency -> images\Get Crypto Data Using a Python API for Cryptocurrency.ico
+[20261120:195404] ICONA (cache): Ghostfolio – Open Source Wealth Management Software -> images\Ghostfolio – Open Source Wealth Management Software.ico
+[20261120:195404] ICONA (icogeneric): Gilded - Crypto Payments and Accounting -> images\M0oqhi51.gif
+[20261120:195405] ICONA (icogeneric): Harvest Finance -> images\M0oqhi51.gif
+[20261120:195405] ICONA (icogeneric): holder -> images\M0oqhi51.gif
+[20261120:195405] ICONA (icogeneric): Hummingbot - the open source framework for crypto market makers - Hummingbot -> images\M0oqhi51.gif
+[20261120:195405] ICONA (icogeneric): Il risparmio tradito - il blog di Beppe Scienza -> images\M0oqhi51.gif
+[20261120:195405] ICONA (icogeneric): INV.BIZ -> images\M0oqhi51.gif
+[20261120:195405] ICONA (icogeneric): KU -> images\M0oqhi51.gif
+[20261120:195405] ICONA (icogeneric): Moon FAQ - Frequently Asked Questions - Pay with Moon -> images\M0oqhi51.gif
+[20261120:195405] ICONA (icogeneric): NASPI ALINA -> images\M0oqhi51.gif
+[20261120:195405] ICONA (icogeneric): P2PIT -> images\M0oqhi51.gif
+[20261120:195405] ICONA (icogeneric): PagineArancioBtc -> images\M0oqhi51.gif
+[20261120:195405] ICONA (cache): Platform Pricing & Features | ActiveCampaign -> images\Platform Pricing & Features _ ActiveCampaign.png
+[20261120:195405] ICONA (cache): Pricing | Merlin AI -> images\Pricing _ Merlin AI.ico
+[20261120:195405] ICONA (cache): QUICKEX -> images\QUICKEX.ico
+[20261120:195405] ICONA (cache): SimpleSwap -> images\SimpleSwap.ico
+[20261120:195405] ICONA (cache): SolCard | $SOLC Token -> images\SolCard _ $SOLC Token.ico
+[20261120:195405] ICONA (cache): The Easy Way to Earn on Blockchains— No Bridging, No Gas Tokens | DeGate Wallet -> images\The Easy Way to Earn on Blockchains— No Bridging, No Gas Tokens _ DeGate Wallet.ico
+[20261120:195405] ICONA (cache): TradeCopyFlow -> images\TradeCopyFlow.ico
+[20261120:195405] ICONA (cache): Trading Robot - La piattaforma di Algoritmica.pro -> images\Trading Robot - La piattaforma di Algoritmica.pro.ico
+[20261120:195405] ICONA (cache): WOOFi | Decentralized crypto exchange | Swap, stake, and earn | Trade perp -> images\WOOFi _ Decentralized crypto exchange _ Swap, stake, and earn _ Trade perp.ico
+[20261120:195405] ICONA (cache): WOOX -> images\WOOX.ico
+[20261120:195405] ICONA (cache): WX -> images\WX.ico
+[20261120:195405] ICONA (icogeneric): XAUT0 - Token Tether Gold Tokens, TVL, Prezzo dal vivo e Grafico, crypto | WhatToFarm -> images\M0oqhi51.gif
+[20261120:195405] ICONA (icogeneric): Xkard -> images\M0oqhi51.gif
+[20261120:195405] ICONA (cache): Yahoo-ticker-downloader · PyPI -> images\Yahoo-ticker-downloader · PyPI.ico
+[20261120:195405] ICONA (cache): ZOOMEX -> images\ZOOMEX.png
+[20261120:195405] ICONA (icogeneric): Energiasolare100 - Il Futuro dell'Energia Solare: Pannelli, Impianti e Batterie di Qualità -> images\M0oqhi51.gif
+[20261120:195405] ICONA (icogeneric): Impianti fotovoltaici Padova e Veneto | GLOBAL SOLAR -> images\M0oqhi51.gif
+[20261120:195405] ICONA (icogeneric): AlienPC -> images\M0oqhi51.gif
+[20261120:195405] ICONA (cache): Best Python Courses + Tutorials | Codecademy -> images\Best Python Courses + Tutorials _ Codecademy.ico
+[20261120:195405] ICONA (cache): Browse VBA Code Examples -> images\Browse VBA Code Examples.ico
+[20261120:195405] ICONA (cache): Code Generators, Code Validators, Object Browsers and other developers' tools -> images\Code Generators, Code Validators, Object Browsers and other developers' tools.ico
+[20261120:195405] ICONA (cache): Compiler - Goblin Tools -> images\Compiler - Goblin Tools.ico
+[20261120:195405] ICONA (cache): CustomGuide -> images\CustomGuide.ico
+[20261120:195405] ICONA (cache): DevTools -> images\DevTools.png
+[20261120:195406] ICONA (cache): DOS - Script Snippets -> images\DOS - Script Snippets.ico
+[20261120:195406] ICONA (cache): DOS - String Manipulation -> images\DOS - String Manipulation.ico
+[20261120:195406] ICONA (cache): eBooks :: Easy2Boot -> images\eBooks __ Easy2Boot.ico
+[20261120:195406] ICONA (icogeneric): How To Install and Use Docker on Debian 10 | DigitalOcean -> images\M0oqhi51.gif
+[20261120:195406] ICONA (cache): HTML_DOM -> images\HTML_DOM.ico
+[20261120:195406] ICONA (icogeneric): ndeleche/clickbot_py: Python script that simulates a click bot. It uses the pyautogui library to automate mouse movements and clicks on the screen -> images\M0oqhi51.gif
+[20261120:195406] ICONA (cache): Quickstart — Flask-RESTful 0.3.8 documentation -> images\Quickstart — Flask-RESTful 0.3.8 documentation.ico
+[20261120:195406] ICONA (icogeneric): REPLIT -> images\M0oqhi51.gif
+[20261120:195406] ICONA (cache): SDKs | Firecrawl -> images\SDKs _ Firecrawl.ico
+[20261120:195406] ICONA (cache): Top 15 Best Python REST API Frameworks (2022) | RapidAPI -> images\Top 15 Best Python REST API Frameworks (2022) _ RapidAPI.png
+[20261120:195406] ICONA (cache): 10 Open-Source Libraries for Fine-Tuning LLMs - Big Data Analytics News -> images\10 Open-Source Libraries for Fine-Tuning LLMs - Big Data Analytics News.png
+[20261120:195406] ICONA (cache): AI.HF -> images\AI.HF.ico
+[20261120:195406] ICONA (icogeneric): aiTools -> images\M0oqhi51.gif
+[20261120:195406] ICONA (icogeneric): Alternative AI per Ricerca e Documenti - Google Gemini -> images\M0oqhi51.gif
+[20261120:195406] ICONA (icogeneric): Decision Platform | Parsewise -> images\M0oqhi51.gif
+[20261120:195406] ICONA (cache): Explainable AI in Python | Build trustworthy AI systems Course | DataCamp -> images\Explainable AI in Python _ Build trustworthy AI systems Course _ DataCamp.ico
+[20261120:195406] ICONA (cache): H -> images\H.ico
+[20261120:195406] ICONA (icogeneric): LangSmith Studio - Docs by LangChain -> images\M0oqhi51.gif
+[20261120:195406] ICONA (cache): OR.COMPARE -> images\OR.COMPARE.ico
+[20261120:195406] ICONA (cache): Rizzo AI Academy - Rizzo AI Academy -> images\Rizzo AI Academy - Rizzo AI Academy.png
+[20261120:195406] ICONA (icogeneric): Unsloth Docs | Unsloth Documentation -> images\M0oqhi51.gif
+[20261120:195406] ICONA (icogeneric): 48V Bike Aluminium Cased Battery With Charger | Electric Motor Kits | Bike Engine KITS -> images\M0oqhi51.gif
+[20261120:195406] ICONA (icogeneric): Banner creazione -> images\M0oqhi51.gif
+[20261120:195406] ICONA (icogeneric): Bootstrap Code Editor -> images\M0oqhi51.gif
+[20261120:195406] ICONA (cache): Bootstrap snippets, code examples and editor -> images\Bootstrap snippets, code examples and editor.png
+[20261120:195406] ICONA (icogeneric): ChatMaker.NET - Make your own chat room -> images\M0oqhi51.gif
+[20261120:195406] ICONA (icogeneric): CMS Open Source Libero di provarli ! -> images\M0oqhi51.gif
+[20261120:195406] ICONA (cache): email: Examples — Python 3.10.6 documentation -> images\email_ Examples — Python 3.10.6 documentation.ico
+[20261120:195406] ICONA (cache): GC -> images\GC.png
+[20261120:195406] ICONA (cache): IMAP Examples for Visual Basic 6.0 -> images\IMAP Examples for Visual Basic 6.0.ico
+[20261120:195406] ICONA (cache): IONOS -> images\IONOS.ico
+[20261120:195407] ICONA (icogeneric): PHPnews.it - Corsi, guide, articoli, tutorials e news sul PHP -> images\M0oqhi51.gif
+[20261120:195407] ICONA (cache): Send automated email with the analysis results using python -> images\Send automated email with the analysis results using python.ico
+[20261120:195407] ICONA (cache): Auto difettosa: come ottenere il risarcimento danni o la sostituzione -> images\Auto difettosa_ come ottenere il risarcimento danni o la sostituzione.ico
+[20261120:195407] ICONA (cache): Battery Parts | eBay Stores -> images\Battery Parts _ eBay Stores.ico
+[20261120:195407] ICONA (cache): BluCiolli Ford and EV Service | Facebook -> images\BluCiolli Ford and EV Service _ Facebook.png
+[20261120:195407] ICONA (cache): Chi siamo - Pannelli Solari e Fotovoltaici -> images\Chi siamo - Pannelli Solari e Fotovoltaici.png
+[20261120:195407] ICONA (cache): Contatti – Reato Automotive -> images\Contatti – Reato Automotive.png
+[20261120:195407] ICONA (icogeneric): FOTOVOLTAICO LOW-COST – Il tuo portale per tutto ciò che riguarda il fotovoltaico -> images\M0oqhi51.gif
+[20261120:195407] ICONA (icogeneric): Golden Motor Lithium Iron Battery Pack with BMS/Charger – 48V/10AH – | Future eBike -> images\M0oqhi51.gif
+[20261120:195407] ICONA (icogeneric): Guida alla costruzione di una batteria al litio, di Luca Cassioli - Leggi gratis i primi capitoli - ilmiolibro.it -> images\M0oqhi51.gif
+[20261120:195407] ICONA (icogeneric): HiNelson | Attrezzatura e accessori di qualità per la nautica -> images\M0oqhi51.gif
+[20261120:195407] ICONA (cache): IBWT Reggio Emilia - Batterie Litio, Accumulo Fotovoltaico e Espansione Tesla Powerwall -> images\IBWT Reggio Emilia - Batterie Litio, Accumulo Fotovoltaico e Espansione Tesla Powerwall.ico
+[20261120:195407] ICONA (icogeneric): Il Ricambio Perfetto -> images\M0oqhi51.gif
+[20261120:195407] ICONA (cache): MANYI -> images\MANYI.ico
+[20261120:195407] ICONA (icogeneric): MARSTEK Accumulo fotovoltaico, Marstek Venus-E 3.0, AC, 5120 Wh | Inverter solare/accumulatore di energia a prezzi molto vantaggiosi | reichelt elektronik -> images\M0oqhi51.gif
+[20261120:195407] ICONA (cache): Richieste Rimborso Pedaggio -> images\Richieste Rimborso Pedaggio.png
+[20261120:195407] ICONA (icogeneric): Robinsun Assistenza -> images\M0oqhi51.gif
+[20261120:195407] ICONA (cache): Shelly EM: monitoraggio, controllo e gestione carichi prioritari e fotovoltaico -> images\Shelly EM_ monitoraggio, controllo e gestione carichi prioritari e fotovoltaico.ico
+[20261120:195407] ICONA (icogeneric): Victron Energy – Orion-Tr DC-DC Converter Isolato 24V | NauticWeb -> images\M0oqhi51.gif
+[20261120:195407] ICONA (icogeneric): Whoolt | Manutenzione Auto Elettriche e Ibride -> images\M0oqhi51.gif
+[20261120:195407] ICONA (cache): AIRCHINA -> images\AIRCHINA.ico
+[20261120:195407] ICONA (icogeneric): ALI-NORDEST -> images\M0oqhi51.gif
+[20261120:195407] ICONA (cache): Argine ciclabile canale - Cycle Routes and Map | Komoot -> images\Argine ciclabile canale - Cycle Routes and Map _ Komoot.ico
+[20261120:195407] ICONA (cache): CrociereOnline -> images\CrociereOnline.ico
+[20261120:195407] ICONA (icogeneric): Ischia primavera 2026 - Comunicati - Unisin - Falcri Gruppo Intesa Sanpaolo -> images\M0oqhi51.gif
+[20261120:195407] ICONA (cache): Lidl Viaggi - Anch'io! -> images\Lidl Viaggi - Anch'io!.ico
+[20261120:195407] ICONA (icogeneric): Noleggio bici elettriche Fano, Pesaro, Urbino -> images\M0oqhi51.gif
+[20261120:195407] ICONA (cache): Polesine -> images\Polesine.ico
+[20261120:195407] ICONA (icogeneric): Recoaro Terme -> images\M0oqhi51.gif
+[20261120:195407] ICONA (icogeneric): Travel Cloud -> images\M0oqhi51.gif
+[20261120:195407] ICONA (cache): Turismo Padova - Terme Euganee -> images\Turismo Padova - Terme Euganee.ico
+[20261120:195407] ICONA (icogeneric): Vagabondo Il sito dei Viaggiatori Indipendenti e fai da te -> images\M0oqhi51.gif
+[20261120:195408] ICONA (cache): Viaggia con noi Deal del Giorno | Groupon -> images\Viaggia con noi Deal del Giorno _ Groupon.ico
+[20261120:195408] ICONA (icogeneric): ViaMichelin -> images\M0oqhi51.gif
+[20261120:195408] ICONA (icogeneric): Ville Venete - Associazione Ville Venete -> images\M0oqhi51.gif
+[20261120:195408] ICONA (cache): WS -> images\WS.ico
+[20261120:195408] ICONA (icogeneric): BOARA -> images\M0oqhi51.gif
+[20261120:195408] ICONA (cache): Flow Launcher - Open Collective -> images\Flow Launcher - Open Collective.png
+[20261120:195408] ICONA (cache): Flow-Launcher -> images\Flow-Launcher.ico
+[20261120:195408] ICONA (icogeneric): ionos frontend -> images\M0oqhi51.gif
+[20261120:195408] ICONA (icogeneric): ionos_ntrobot -> images\M0oqhi51.gif
+[20261120:195408] ICONA (icogeneric): odysseus -> images\M0oqhi51.gif
+[20261120:195408] ICONA (cache): Portale Via: La sua chiave digitale per e-vignette e TFTP -> images\Portale Via_ La sua chiave digitale per e-vignette e TFTP.ico
+[20261120:195408] ICONA (cache): PUN -> images\PUN.ico
+[20261120:195408] ICONA (cache): Skool: Discover Communities or Create Your Own -> images\Skool_ Discover Communities or Create Your Own.ico
+[20261120:195408] ICONA (cache): WEBEC -> images\WEBEC.ico
+[20261120:195408] ICONA (icogeneric): Webmin -> images\M0oqhi51.gif
+[20261120:195408] Alias: 'AE' -> 'AliExpress'
+[20261120:195408] Alias: 'AGE' -> 'Agenzia Entrate'
+[20261120:195408] Alias: 'AGE.C' -> 'Agenzia Entrate: Cassetto Fiscale'
+[20261120:195408] Alias: 'ALI' -> 'ALI Intesa SanPaolo'
+[20261120:195408] Alias: 'ALI.4U' -> 'ALI Intesa SanPaolo - 4U Travel'
+[20261120:195408] Alias: 'AN.B' -> 'AlphaNode Bot'
+[20261120:195408] Alias: 'BC' -> 'BuyOn Cashback'
+[20261120:195408] Alias: 'BCB' -> 'BitCashBack'
+[20261120:195408] Alias: 'BS' -> 'BestShopping'
+[20261120:195408] Alias: 'C' -> 'CoinMarketCap'
+[20261120:195408] Alias: 'C.AI' -> 'Cloude Ai Chat'
+[20261120:195408] Alias: 'CT' -> 'CoinTelegraph'
+[20261120:195408] Alias: 'CUP' -> 'CUP Rovigo Prentoazioni'
+[20261120:195408] Alias: 'D' -> 'DuckDuckGo'
+[20261120:195408] Alias: 'DAY' -> 'Day Buoni Pasto'
+[20261120:195408] Alias: 'DE' -> 'DEFI Earn'
+[20261120:195408] Alias: 'F' -> 'Facebook'
+[20261120:195408] Alias: 'G' -> 'Google'
+[20261120:195409] Alias: 'GG' -> 'Gemini'
+[20261120:195409] Alias: 'GK' -> 'Google Keep'
+[20261120:195409] Alias: 'GN' -> 'Google Nootebook'
+[20261120:195409] Alias: 'GPT' -> 'ChatGpt'
+[20261120:195409] Alias: 'GSE' -> 'GSE Sito Monitor'
+[20261120:195409] Alias: 'I.H' -> 'ISP H4U'
+[20261120:195409] Alias: 'I.L' -> 'ISP Learn'
+[20261120:195409] Alias: 'I.P' -> 'ISP People'
+[20261120:195409] Alias: 'I.P' -> 'ISP People'
+[20261120:195409] Alias: 'I.PN' -> 'ISP POUN'
+[20261120:195409] Alias: 'I.VPN' -> 'ISP WebVpnStrong'
+[20261120:195409] Alias: 'I.W' -> 'ISP WebInterface Citrix'
+[20261120:195409] Alias: 'I.W' -> 'ISP WebInterface Citrix'
+[20261120:195409] Alias: 'INV' -> 'Investing.com'
+[20261120:195409] Alias: 'IO' -> 'IONOS Provider'
+[20261120:195409] Alias: 'IO.W' -> 'IONOS WebMin AlienUS'
+[20261120:195409] Alias: 'M' -> 'Meteo.It'
+[20261120:195409] Alias: 'MBP' -> 'Meteo Boara Pisani'
+[20261120:195409] Alias: 'N' -> 'Nexo'
+[20261120:195409] Alias: 'N' -> 'Nexo'
+[20261120:195409] Alias: 'N1' -> 'NTGDSNAS 1 Synology'
+[20261120:195409] Alias: 'N2' -> 'NTGDSNAS 2 Synology'
+[20261120:195409] Alias: 'NO' -> 'Notion Dash'
+[20261120:195409] Alias: 'OR' -> 'OpenRouter'
+[20261120:195409] Alias: 'P' -> 'Proton'
+[20261120:195409] Alias: 'QWC' -> 'Qwen Chat'
+[20261120:195409] Alias: 'SH' -> 'Shelly DashBoard Monitor'
+[20261120:195409] Alias: 'T' -> 'Telegram'
+[20261120:195409] Alias: 'U' -> 'Umbrel Locale'
+[20261120:195409] Alias: 'U.BTC' -> 'Umbrel BTC'
+[20261120:195409] Alias: 'US' -> 'AlienUS'
+[20261120:195409] Alias: 'VDI.P' -> 'ISP VDI Produzione'
+[20261120:195409] Alias: 'VE.S' -> 'Regione Veneto Salute Pronto Soccorso'
+[20261120:195409] Alias: 'W' -> 'Whatsapp Web'
+[20261120:195409] Alias: 'K' -> 'Kindle'
+[20261120:195410] Alias: 'KU' -> 'Kucoin'
+[20261120:195410] Alias applicati: 63 regole
+[20261120:195410] Fase 3: Generazione HTML homepage
+[20261120:195410] Fase 3: Generazione HTML homepage
+[20261120:195410] Homepage generata: G:\Il mio Drive\Progetti\pyt_pyn\bookmark_homepage.html
+[20261120:195410] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\bookmark_homepage.html
+PYT.END: BKH 20261120:195410
+END: 20261120:195410
+PYT.START: 20261118 20261120:195727
+PYT.START: BKH 20261120:195727
+[20261120:195727] START: bkh homepage
+[20261120:195727] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\bkh_homepage.json
+[20261120:195727] Fase 1: Lettura bookmark
+[20261120:195727] Fase 2: Ordinamento bookmark (mode=normal)
+[20261120:195727] Fase Icons: Associazione icone (263 voci)
+[20261120:195727] ICONA (cache): P -> images\P.ico
+[20261120:195727] ICONA (cache): W -> images\W.ico
+[20261120:195727] ICONA (cache): NO -> images\NO.gif
+[20261120:195727] ICONA (cache): G -> images\G.ico
+[20261120:195727] ICONA (cache): GK -> images\GK.gif
+[20261120:195727] ICONA (cache): C -> images\C.ico
+[20261120:195727] ICONA (cache): CT -> images\CT.ico
+[20261120:195727] ICONA (cache): A -> images\A.ico
+[20261120:195727] ICONA (cache): AE -> images\AE.ico
+[20261120:195727] ICONA (cache): M -> images\M.ico
+[20261120:195727] ICONA (cache): SH -> images\SH.png
+[20261120:195727] ICONA (cache): BS -> images\BS.ico
+[20261120:195727] ICONA (cache): I.P -> images\I.P.ico
+[20261120:195727] ICONA (cache): I.P -> images\I.P.ico
+[20261120:195727] ICONA (cache): T -> images\T.png
+[20261120:195727] ICONA (cache): N1 -> images\N1.ico
+[20261120:195727] ICONA (cache): AGE -> images\AGE.gif
+[20261120:195727] ICONA (icogeneric): AGE.C -> images\M0oqhi51.gif
+[20261120:195727] ICONA (icogeneric): AiTools -> images\M0oqhi51.gif
+[20261120:195727] ICONA (cache): ALI -> images\ALI.gif
+[20261120:195727] ICONA (icogeneric): ALI.4U -> images\M0oqhi51.gif
+[20261120:195727] ICONA (icogeneric): AN.B -> images\M0oqhi51.gif
+[20261120:195727] ICONA (cache): BC -> images\BC.ico
+[20261120:195727] ICONA (cache): BCB -> images\BCB.gif
+[20261120:195728] ICONA (cache): BY.EU -> images\BY.EU.ico
+[20261120:195728] ICONA (cache): C.AI -> images\C.AI.ico
+[20261120:195728] ICONA (cache): CUP -> images\CUP.gif
+[20261120:195728] ICONA (cache): D -> images\D.ico
+[20261120:195728] ICONA (cache): DAY -> images\DAY.gif
+[20261120:195728] ICONA (cache): DE -> images\DE.gif
+[20261120:195728] ICONA (cache): DinamoTech -> images\DinamoTech.gif
+[20261120:195728] ICONA (cache): DS -> images\DS.ico
+[20261120:195728] ICONA (cache): F -> images\F.png
+[20261120:195728] ICONA (cache): GC -> images\GC.png
+[20261120:195728] ICONA (cache): GG -> images\GG.png
+[20261120:195728] ICONA (cache): GN -> images\GN.ico
+[20261120:195728] ICONA (cache): GPT -> images\GPT.png
+[20261120:195728] ICONA (cache): GSE -> images\GSE.ico
+[20261120:195728] ICONA (cache): Hoppscotch -> images\Hoppscotch.ico
+[20261120:195728] ICONA (icogeneric): i -> images\M0oqhi51.gif
+[20261120:195728] ICONA (cache): I.CTX -> images\I.CTX.ico
+[20261120:195728] ICONA (cache): I.H -> images\I.H.ico
+[20261120:195728] ICONA (icogeneric): I.L -> images\M0oqhi51.gif
+[20261120:195728] ICONA (icogeneric): I.PN -> images\M0oqhi51.gif
+[20261120:195728] ICONA (icogeneric): I.VPN -> images\M0oqhi51.gif
+[20261120:195728] ICONA (icogeneric): I.W -> images\M0oqhi51.gif
+[20261120:195728] ICONA (icogeneric): I.W -> images\M0oqhi51.gif
+[20261120:195728] ICONA (cache): INPS -> images\INPS.gif
+[20261120:195728] ICONA (cache): INV -> images\INV.ico
+[20261120:195728] ICONA (cache): IO -> images\IO.ico
+[20261120:195728] ICONA (icogeneric): IO.W -> images\M0oqhi51.gif
+[20261120:195728] ICONA (icogeneric): ISP -> images\M0oqhi51.gif
+[20261120:195728] ICONA (cache): IV -> images\IV.ico
+[20261120:195728] ICONA (cache): KG -> images\KG.png
+[20261120:195728] ICONA (cache): KYCNOT.ME -> images\KYCNOT.ME.ico
+[20261120:195728] ICONA (cache): Linkedin -> images\Linkedin.gif
+[20261120:195728] ICONA (cache): M.I -> images\M.I.ico
+[20261120:195728] ICONA (cache): M.ISP -> images\M.ISP.ico
+[20261120:195728] ICONA (cache): Maps -> images\Maps.ico
+[20261120:195728] ICONA (cache): MAPY -> images\MAPY.ico
+[20261120:195728] ICONA (cache): MBP -> images\MBP.gif
+[20261120:195728] ICONA (cache): MIC -> images\MIC.png
+[20261120:195728] ICONA (cache): N -> images\N.ico
+[20261120:195728] ICONA (cache): N -> images\N.ico
+[20261120:195729] ICONA (icogeneric): N.2 -> images\M0oqhi51.gif
+[20261120:195729] ICONA (cache): N2 -> images\N2.ico
+[20261120:195729] ICONA (icogeneric): NAS.E -> images\M0oqhi51.gif
+[20261120:195729] ICONA (cache): O -> images\O.ico
+[20261120:195729] ICONA (cache): O -> images\O.ico
+[20261120:195729] ICONA (icogeneric): OLK -> images\M0oqhi51.gif
+[20261120:195729] ICONA (cache): OR -> images\OR.ico
+[20261120:195729] ICONA (cache): QWC -> images\QWC.ico
+[20261120:195729] ICONA (cache): R -> images\R.gif
+[20261120:195729] ICONA (cache): SC -> images\SC.ico
+[20261120:195729] ICONA (icogeneric): SHOP OCTOPUS -> images\M0oqhi51.gif
+[20261120:195729] ICONA (cache): SyncThing -> images\SyncThing.gif
+[20261120:195729] ICONA (icogeneric): T.W -> images\M0oqhi51.gif
+[20261120:195729] ICONA (cache): tg -> images\tg.png
+[20261120:195729] ICONA (icogeneric): TRADE.XYZ -> images\M0oqhi51.gif
+[20261120:195729] ICONA (cache): TrueNas -> images\TrueNas.gif
+[20261120:195729] ICONA (cache): U -> images\U.gif
+[20261120:195729] ICONA (icogeneric): U.BTC -> images\M0oqhi51.gif
+[20261120:195729] ICONA (cache): US -> images\US.gif
+[20261120:195729] ICONA (icogeneric): VDI.P -> images\M0oqhi51.gif
+[20261120:195729] ICONA (icogeneric): VE.S -> images\M0oqhi51.gif
+[20261120:195729] ICONA (cache): CONCORSI PUBBLICI -> images\CONCORSI PUBBLICI.ico
+[20261120:195729] ICONA (icogeneric): ECONS.FSP -> images\M0oqhi51.gif
+[20261120:195729] ICONA (cache): Facebook Concorsi Pubblici -> images\Facebook Concorsi Pubblici.png
+[20261120:195729] ICONA (icogeneric): Fondi Comuni e Risparmio Gestito - SoldiOnline -> images\M0oqhi51.gif
+[20261120:195729] ICONA (icogeneric): Fondo Pensione a Contribuzione Definita del Gruppo ISP – Insediati i Nuovi Organi Collegiali | Falcri Intesa Sanpaolo -> images\M0oqhi51.gif
+[20261120:195729] ICONA (cache): Free email marketing software -> images\Free email marketing software.ico
+[20261120:195729] ICONA (icogeneric): I.UI -> images\M0oqhi51.gif
+[20261120:195729] ICONA (icogeneric): Il mio mondo eBay - coluccinig -> images\M0oqhi51.gif
+[20261120:195729] ICONA (cache): Negozi eBay - MONDO ELETTRONICO, Video, Accessori PC, Radiocomandi su eBay.it -> images\Negozi eBay - MONDO ELETTRONICO, Video, Accessori PC, Radiocomandi su eBay.it.ico
+[20261120:195729] ICONA (icogeneric): NTGCORP -> images\M0oqhi51.gif
+[20261120:195730] ICONA (cache): ntgcorp download link -> images\ntgcorp download link.ico
+[20261120:195730] ICONA (icogeneric): Olio LE MACINE Bottiglia da Cl. 75 ANNATA 2020/21. Terra Maiorum - Store -> images\M0oqhi51.gif
+[20261120:195730] ICONA (icogeneric): PACKLINK -> images\M0oqhi51.gif
+[20261120:195730] ICONA (cache): Poste Cerca -> images\Poste Cerca.ico
+[20261120:195730] ICONA (cache): aiPDF - Your AI-Powered PDF Chat App -> images\aiPDF - Your AI-Powered PDF Chat App.ico
+[20261120:195730] ICONA (icogeneric): HOAS -> images\M0oqhi51.gif
+[20261120:195730] ICONA (cache): Best 8 free & open source Virtual Desktop Infrastructure Software -> images\Best 8 free & open source Virtual Desktop Infrastructure Software.ico
+[20261120:195730] ICONA (icogeneric): Ebook su Email e Digital Marketing Gratuiti in PDF | MailUp Academy -> images\M0oqhi51.gif
+[20261120:195730] ICONA (cache): isync cSetup Guide for Google Drive accounts | Insync Help Center -> images\isync cSetup Guide for Google Drive accounts _ Insync Help Center.png
+[20261120:195730] ICONA (cache): K -> images\K.png
+[20261120:195730] ICONA (cache): Kingex -> images\Kingex.ico
+[20261120:195730] ICONA (icogeneric): ntgpx - Proxmox Virtual Environment -> images\M0oqhi51.gif
+[20261120:195730] ICONA (icogeneric): AE.CASSETTO -> images\M0oqhi51.gif
+[20261120:195730] ICONA (cache): aiesec.org -> images\aiesec.org.ico
+[20261120:195730] ICONA (cache): Algoritmica - Trading systems automatici, formazione IT finanza quantitativa -> images\Algoritmica - Trading systems automatici, formazione IT finanza quantitativa.ico
+[20261120:195730] ICONA (icogeneric): APX.DEX -> images\M0oqhi51.gif
+[20261120:195730] ICONA (icogeneric): Balancer -> images\M0oqhi51.gif
+[20261120:195730] ICONA (icogeneric): Banca Fineco: Conti, carte, investimenti e trading - Fineco -> images\M0oqhi51.gif
+[20261120:195730] ICONA (cache): BuyOn: Cashback dai tuoi acquisti online -> images\BuyOn_ Cashback dai tuoi acquisti online.ico
+[20261120:195730] ICONA (cache): CGK -> images\CGK.ico
+[20261120:195730] ICONA (cache): CGL -> images\CGL.ico
+[20261120:195730] ICONA (cache): CIAOELSA -> images\CIAOELSA.ico
+[20261120:195730] ICONA (cache): COINGLASS -> images\COINGLASS.ico
+[20261120:195730] ICONA (icogeneric): COINTELEGRAPH -> images\M0oqhi51.gif
+[20261120:195730] ICONA (cache): Comprare criptovalute | Carta di credito, bonifico istantaneo -> images\Comprare criptovalute _ Carta di credito, bonifico istantaneo.ico
+[20261120:195730] ICONA (cache): CROWLEND MACLEAR -> images\CROWLEND MACLEAR.ico
+[20261120:195730] ICONA (icogeneric): Crypto Debit Card -> images\M0oqhi51.gif
+[20261120:195730] ICONA (cache): Cryptocurrency Portfolio Tracker with Python | Medium -> images\Cryptocurrency Portfolio Tracker with Python _ Medium.ico
+[20261120:195730] ICONA (icogeneric): Daily Crypto News, Insights & Market Analysis | TimesCrypto -> images\M0oqhi51.gif
+[20261120:195730] ICONA (cache): Dashboard - Trading Lab -> images\Dashboard - Trading Lab.ico
+[20261120:195730] ICONA (icogeneric): DECRYPTO Oltre la finanza tradizionale – Investimenti in Bitcoin, Crypto, Digital Asset -> images\M0oqhi51.gif
+[20261120:195730] ICONA (cache): DeFi crypto trading bot: Features, Benefits & Top 7 Contenders -> images\DeFi crypto trading bot_ Features, Benefits & Top 7 Contenders.ico
+[20261120:195730] ICONA (cache): DEFI.Euler -> images\DEFI.Euler.ico
+[20261120:195730] ICONA (icogeneric): defi.ita -> images\M0oqhi51.gif
+[20261120:195730] ICONA (cache): DETRAZIONI -> images\DETRAZIONI.ico
+[20261120:195731] ICONA (cache): Developing a Python Library for Analyzing Cryptocurrency Blockchain Data - DEV Community -> images\Developing a Python Library for Analyzing Cryptocurrency Blockchain Data - DEV Community.png
+[20261120:195731] ICONA (cache): Exchange Crypto Autorizzati MiCA (CASP) | Registro ESMA -> images\Exchange Crypto Autorizzati MiCA (CASP) _ Registro ESMA.ico
+[20261120:195731] ICONA (cache): F24 -> images\F24.png
+[20261120:195731] ICONA (cache): Forex Trading with Pepperstone - Australia's Fastest Growing Forex Broker -> images\Forex Trading with Pepperstone - Australia's Fastest Growing Forex Broker.png
+[20261120:195731] ICONA (icogeneric): fulcrum compensation -> images\M0oqhi51.gif
+[20261120:195731] ICONA (cache): Get Crypto Data Using a Python API for Cryptocurrency -> images\Get Crypto Data Using a Python API for Cryptocurrency.ico
+[20261120:195731] ICONA (cache): Ghostfolio – Open Source Wealth Management Software -> images\Ghostfolio – Open Source Wealth Management Software.ico
+[20261120:195731] ICONA (icogeneric): Gilded - Crypto Payments and Accounting -> images\M0oqhi51.gif
+[20261120:195731] ICONA (icogeneric): Harvest Finance -> images\M0oqhi51.gif
+[20261120:195731] ICONA (icogeneric): holder -> images\M0oqhi51.gif
+[20261120:195731] ICONA (icogeneric): Hummingbot - the open source framework for crypto market makers - Hummingbot -> images\M0oqhi51.gif
+[20261120:195731] ICONA (icogeneric): Il risparmio tradito - il blog di Beppe Scienza -> images\M0oqhi51.gif
+[20261120:195731] ICONA (icogeneric): INV.BIZ -> images\M0oqhi51.gif
+[20261120:195731] ICONA (icogeneric): KU -> images\M0oqhi51.gif
+[20261120:195731] ICONA (icogeneric): Moon FAQ - Frequently Asked Questions - Pay with Moon -> images\M0oqhi51.gif
+[20261120:195731] ICONA (icogeneric): NASPI ALINA -> images\M0oqhi51.gif
+[20261120:195731] ICONA (icogeneric): P2PIT -> images\M0oqhi51.gif
+[20261120:195731] ICONA (icogeneric): PagineArancioBtc -> images\M0oqhi51.gif
+[20261120:195731] ICONA (cache): Platform Pricing & Features | ActiveCampaign -> images\Platform Pricing & Features _ ActiveCampaign.png
+[20261120:195731] ICONA (cache): Pricing | Merlin AI -> images\Pricing _ Merlin AI.ico
+[20261120:195731] ICONA (cache): QUICKEX -> images\QUICKEX.ico
+[20261120:195731] ICONA (cache): SimpleSwap -> images\SimpleSwap.ico
+[20261120:195731] ICONA (cache): SolCard | $SOLC Token -> images\SolCard _ $SOLC Token.ico
+[20261120:195731] ICONA (cache): The Easy Way to Earn on Blockchains— No Bridging, No Gas Tokens | DeGate Wallet -> images\The Easy Way to Earn on Blockchains— No Bridging, No Gas Tokens _ DeGate Wallet.ico
+[20261120:195731] ICONA (cache): TradeCopyFlow -> images\TradeCopyFlow.ico
+[20261120:195731] ICONA (cache): Trading Robot - La piattaforma di Algoritmica.pro -> images\Trading Robot - La piattaforma di Algoritmica.pro.ico
+[20261120:195731] ICONA (cache): WOOFi | Decentralized crypto exchange | Swap, stake, and earn | Trade perp -> images\WOOFi _ Decentralized crypto exchange _ Swap, stake, and earn _ Trade perp.ico
+[20261120:195731] ICONA (cache): WOOX -> images\WOOX.ico
+[20261120:195731] ICONA (cache): WX -> images\WX.ico
+[20261120:195731] ICONA (icogeneric): XAUT0 - Token Tether Gold Tokens, TVL, Prezzo dal vivo e Grafico, crypto | WhatToFarm -> images\M0oqhi51.gif
+[20261120:195731] ICONA (icogeneric): Xkard -> images\M0oqhi51.gif
+[20261120:195731] ICONA (cache): Yahoo-ticker-downloader · PyPI -> images\Yahoo-ticker-downloader · PyPI.ico
+[20261120:195731] ICONA (cache): ZOOMEX -> images\ZOOMEX.png
+[20261120:195731] ICONA (icogeneric): Energiasolare100 - Il Futuro dell'Energia Solare: Pannelli, Impianti e Batterie di Qualità -> images\M0oqhi51.gif
+[20261120:195731] ICONA (icogeneric): Impianti fotovoltaici Padova e Veneto | GLOBAL SOLAR -> images\M0oqhi51.gif
+[20261120:195732] ICONA (icogeneric): AlienPC -> images\M0oqhi51.gif
+[20261120:195732] ICONA (cache): Best Python Courses + Tutorials | Codecademy -> images\Best Python Courses + Tutorials _ Codecademy.ico
+[20261120:195732] ICONA (cache): Browse VBA Code Examples -> images\Browse VBA Code Examples.ico
+[20261120:195732] ICONA (cache): Code Generators, Code Validators, Object Browsers and other developers' tools -> images\Code Generators, Code Validators, Object Browsers and other developers' tools.ico
+[20261120:195732] ICONA (cache): Compiler - Goblin Tools -> images\Compiler - Goblin Tools.ico
+[20261120:195732] ICONA (cache): CustomGuide -> images\CustomGuide.ico
+[20261120:195732] ICONA (cache): DevTools -> images\DevTools.png
+[20261120:195732] ICONA (cache): DOS - Script Snippets -> images\DOS - Script Snippets.ico
+[20261120:195732] ICONA (cache): DOS - String Manipulation -> images\DOS - String Manipulation.ico
+[20261120:195732] ICONA (cache): eBooks :: Easy2Boot -> images\eBooks __ Easy2Boot.ico
+[20261120:195732] ICONA (icogeneric): How To Install and Use Docker on Debian 10 | DigitalOcean -> images\M0oqhi51.gif
+[20261120:195732] ICONA (cache): HTML_DOM -> images\HTML_DOM.ico
+[20261120:195732] ICONA (icogeneric): ndeleche/clickbot_py: Python script that simulates a click bot. It uses the pyautogui library to automate mouse movements and clicks on the screen -> images\M0oqhi51.gif
+[20261120:195732] ICONA (cache): Quickstart — Flask-RESTful 0.3.8 documentation -> images\Quickstart — Flask-RESTful 0.3.8 documentation.ico
+[20261120:195732] ICONA (icogeneric): REPLIT -> images\M0oqhi51.gif
+[20261120:195732] ICONA (cache): SDKs | Firecrawl -> images\SDKs _ Firecrawl.ico
+[20261120:195732] ICONA (cache): Top 15 Best Python REST API Frameworks (2022) | RapidAPI -> images\Top 15 Best Python REST API Frameworks (2022) _ RapidAPI.png
+[20261120:195732] ICONA (cache): 10 Open-Source Libraries for Fine-Tuning LLMs - Big Data Analytics News -> images\10 Open-Source Libraries for Fine-Tuning LLMs - Big Data Analytics News.png
+[20261120:195732] ICONA (cache): AI.HF -> images\AI.HF.ico
+[20261120:195732] ICONA (icogeneric): aiTools -> images\M0oqhi51.gif
+[20261120:195732] ICONA (icogeneric): Alternative AI per Ricerca e Documenti - Google Gemini -> images\M0oqhi51.gif
+[20261120:195732] ICONA (icogeneric): Decision Platform | Parsewise -> images\M0oqhi51.gif
+[20261120:195732] ICONA (cache): Explainable AI in Python | Build trustworthy AI systems Course | DataCamp -> images\Explainable AI in Python _ Build trustworthy AI systems Course _ DataCamp.ico
+[20261120:195732] ICONA (cache): H -> images\H.ico
+[20261120:195732] ICONA (icogeneric): LangSmith Studio - Docs by LangChain -> images\M0oqhi51.gif
+[20261120:195732] ICONA (cache): OR.COMPARE -> images\OR.COMPARE.ico
+[20261120:195732] ICONA (cache): Rizzo AI Academy - Rizzo AI Academy -> images\Rizzo AI Academy - Rizzo AI Academy.png
+[20261120:195732] ICONA (icogeneric): Unsloth Docs | Unsloth Documentation -> images\M0oqhi51.gif
+[20261120:195732] ICONA (icogeneric): 48V Bike Aluminium Cased Battery With Charger | Electric Motor Kits | Bike Engine KITS -> images\M0oqhi51.gif
+[20261120:195732] ICONA (icogeneric): Banner creazione -> images\M0oqhi51.gif
+[20261120:195732] ICONA (icogeneric): Bootstrap Code Editor -> images\M0oqhi51.gif
+[20261120:195732] ICONA (cache): Bootstrap snippets, code examples and editor -> images\Bootstrap snippets, code examples and editor.png
+[20261120:195732] ICONA (icogeneric): ChatMaker.NET - Make your own chat room -> images\M0oqhi51.gif
+[20261120:195732] ICONA (icogeneric): CMS Open Source Libero di provarli ! -> images\M0oqhi51.gif
+[20261120:195732] ICONA (cache): email: Examples — Python 3.10.6 documentation -> images\email_ Examples — Python 3.10.6 documentation.ico
+[20261120:195732] ICONA (cache): GC -> images\GC.png
+[20261120:195733] ICONA (cache): IMAP Examples for Visual Basic 6.0 -> images\IMAP Examples for Visual Basic 6.0.ico
+[20261120:195733] ICONA (cache): IONOS -> images\IONOS.ico
+[20261120:195733] ICONA (icogeneric): PHPnews.it - Corsi, guide, articoli, tutorials e news sul PHP -> images\M0oqhi51.gif
+[20261120:195733] ICONA (cache): Send automated email with the analysis results using python -> images\Send automated email with the analysis results using python.ico
+[20261120:195733] ICONA (cache): Auto difettosa: come ottenere il risarcimento danni o la sostituzione -> images\Auto difettosa_ come ottenere il risarcimento danni o la sostituzione.ico
+[20261120:195733] ICONA (cache): Battery Parts | eBay Stores -> images\Battery Parts _ eBay Stores.ico
+[20261120:195733] ICONA (cache): BluCiolli Ford and EV Service | Facebook -> images\BluCiolli Ford and EV Service _ Facebook.png
+[20261120:195733] ICONA (cache): Chi siamo - Pannelli Solari e Fotovoltaici -> images\Chi siamo - Pannelli Solari e Fotovoltaici.png
+[20261120:195733] ICONA (cache): Contatti – Reato Automotive -> images\Contatti – Reato Automotive.png
+[20261120:195733] ICONA (icogeneric): FOTOVOLTAICO LOW-COST – Il tuo portale per tutto ciò che riguarda il fotovoltaico -> images\M0oqhi51.gif
+[20261120:195733] ICONA (icogeneric): Golden Motor Lithium Iron Battery Pack with BMS/Charger – 48V/10AH – | Future eBike -> images\M0oqhi51.gif
+[20261120:195733] ICONA (icogeneric): Guida alla costruzione di una batteria al litio, di Luca Cassioli - Leggi gratis i primi capitoli - ilmiolibro.it -> images\M0oqhi51.gif
+[20261120:195733] ICONA (icogeneric): HiNelson | Attrezzatura e accessori di qualità per la nautica -> images\M0oqhi51.gif
+[20261120:195733] ICONA (cache): IBWT Reggio Emilia - Batterie Litio, Accumulo Fotovoltaico e Espansione Tesla Powerwall -> images\IBWT Reggio Emilia - Batterie Litio, Accumulo Fotovoltaico e Espansione Tesla Powerwall.ico
+[20261120:195733] ICONA (icogeneric): Il Ricambio Perfetto -> images\M0oqhi51.gif
+[20261120:195733] ICONA (cache): MANYI -> images\MANYI.ico
+[20261120:195733] ICONA (icogeneric): MARSTEK Accumulo fotovoltaico, Marstek Venus-E 3.0, AC, 5120 Wh | Inverter solare/accumulatore di energia a prezzi molto vantaggiosi | reichelt elektronik -> images\M0oqhi51.gif
+[20261120:195733] ICONA (cache): Richieste Rimborso Pedaggio -> images\Richieste Rimborso Pedaggio.png
+[20261120:195733] ICONA (icogeneric): Robinsun Assistenza -> images\M0oqhi51.gif
+[20261120:195733] ICONA (cache): Shelly EM: monitoraggio, controllo e gestione carichi prioritari e fotovoltaico -> images\Shelly EM_ monitoraggio, controllo e gestione carichi prioritari e fotovoltaico.ico
+[20261120:195733] ICONA (icogeneric): Victron Energy – Orion-Tr DC-DC Converter Isolato 24V | NauticWeb -> images\M0oqhi51.gif
+[20261120:195733] ICONA (icogeneric): Whoolt | Manutenzione Auto Elettriche e Ibride -> images\M0oqhi51.gif
+[20261120:195733] ICONA (cache): AIRCHINA -> images\AIRCHINA.ico
+[20261120:195733] ICONA (icogeneric): ALI-NORDEST -> images\M0oqhi51.gif
+[20261120:195733] ICONA (cache): Argine ciclabile canale - Cycle Routes and Map | Komoot -> images\Argine ciclabile canale - Cycle Routes and Map _ Komoot.ico
+[20261120:195733] ICONA (cache): CrociereOnline -> images\CrociereOnline.ico
+[20261120:195733] ICONA (icogeneric): Ischia primavera 2026 - Comunicati - Unisin - Falcri Gruppo Intesa Sanpaolo -> images\M0oqhi51.gif
+[20261120:195733] ICONA (cache): Lidl Viaggi - Anch'io! -> images\Lidl Viaggi - Anch'io!.ico
+[20261120:195733] ICONA (icogeneric): Noleggio bici elettriche Fano, Pesaro, Urbino -> images\M0oqhi51.gif
+[20261120:195733] ICONA (cache): Polesine -> images\Polesine.ico
+[20261120:195733] ICONA (icogeneric): Recoaro Terme -> images\M0oqhi51.gif
+[20261120:195733] ICONA (icogeneric): Travel Cloud -> images\M0oqhi51.gif
+[20261120:195733] ICONA (cache): Turismo Padova - Terme Euganee -> images\Turismo Padova - Terme Euganee.ico
+[20261120:195733] ICONA (icogeneric): Vagabondo Il sito dei Viaggiatori Indipendenti e fai da te -> images\M0oqhi51.gif
+[20261120:195733] ICONA (cache): Viaggia con noi Deal del Giorno | Groupon -> images\Viaggia con noi Deal del Giorno _ Groupon.ico
+[20261120:195733] ICONA (icogeneric): ViaMichelin -> images\M0oqhi51.gif
+[20261120:195733] ICONA (icogeneric): Ville Venete - Associazione Ville Venete -> images\M0oqhi51.gif
+[20261120:195734] ICONA (cache): WS -> images\WS.ico
+[20261120:195734] ICONA (icogeneric): BOARA -> images\M0oqhi51.gif
+[20261120:195734] ICONA (cache): Flow Launcher - Open Collective -> images\Flow Launcher - Open Collective.png
+[20261120:195734] ICONA (cache): Flow-Launcher -> images\Flow-Launcher.ico
+[20261120:195734] ICONA (icogeneric): ionos frontend -> images\M0oqhi51.gif
+[20261120:195734] ICONA (icogeneric): ionos_ntrobot -> images\M0oqhi51.gif
+[20261120:195734] ICONA (icogeneric): odysseus -> images\M0oqhi51.gif
+[20261120:195734] ICONA (cache): Portale Via: La sua chiave digitale per e-vignette e TFTP -> images\Portale Via_ La sua chiave digitale per e-vignette e TFTP.ico
+[20261120:195734] ICONA (cache): PUN -> images\PUN.ico
+[20261120:195734] ICONA (cache): Skool: Discover Communities or Create Your Own -> images\Skool_ Discover Communities or Create Your Own.ico
+[20261120:195734] ICONA (cache): WEBEC -> images\WEBEC.ico
+[20261120:195734] ICONA (icogeneric): Webmin -> images\M0oqhi51.gif
+[20261120:195734] Alias: 'P' -> 'Proton'
+[20261120:195734] Alias: 'W' -> 'Whatsapp Web'
+[20261120:195734] Alias: 'NO' -> 'Notion Dash'
+[20261120:195734] Alias: 'G' -> 'Google'
+[20261120:195734] Alias: 'GK' -> 'Google Keep'
+[20261120:195734] Alias: 'C' -> 'CoinMarketCap'
+[20261120:195734] Alias: 'CT' -> 'CoinTelegraph'
+[20261120:195734] Alias: 'AE' -> 'AliExpress'
+[20261120:195734] Alias: 'M' -> 'Meteo.It'
+[20261120:195734] Alias: 'SH' -> 'Shelly DashBoard Monitor'
+[20261120:195734] Alias: 'BS' -> 'BestShopping'
+[20261120:195734] Alias: 'I.P' -> 'ISP People'
+[20261120:195734] Alias: 'I.P' -> 'ISP People'
+[20261120:195734] Alias: 'T' -> 'Telegram'
+[20261120:195734] Alias: 'N1' -> 'NTGDSNAS 1 Synology'
+[20261120:195734] Alias: 'AGE' -> 'Agenzia Entrate'
+[20261120:195734] Alias: 'AGE.C' -> 'Agenzia Entrate: Cassetto Fiscale'
+[20261120:195734] Alias: 'ALI' -> 'ALI Intesa SanPaolo'
+[20261120:195734] Alias: 'ALI.4U' -> 'ALI Intesa SanPaolo - 4U Travel'
+[20261120:195734] Alias: 'AN.B' -> 'AlphaNode Bot'
+[20261120:195734] Alias: 'BC' -> 'BuyOn Cashback'
+[20261120:195734] Alias: 'BCB' -> 'BitCashBack'
+[20261120:195734] Alias: 'C.AI' -> 'Cloude Ai Chat'
+[20261120:195734] Alias: 'CUP' -> 'CUP Rovigo Prentoazioni'
+[20261120:195734] Alias: 'D' -> 'DuckDuckGo'
+[20261120:195734] Alias: 'DAY' -> 'Day Buoni Pasto'
+[20261120:195735] Alias: 'DE' -> 'DEFI Earn'
+[20261120:195735] Alias: 'F' -> 'Facebook'
+[20261120:195735] Alias: 'GG' -> 'Gemini'
+[20261120:195735] Alias: 'GN' -> 'Google Nootebook'
+[20261120:195735] Alias: 'GPT' -> 'ChatGpt'
+[20261120:195735] Alias: 'GSE' -> 'GSE Sito Monitor'
+[20261120:195735] Alias: 'I.H' -> 'ISP H4U'
+[20261120:195735] Alias: 'I.L' -> 'ISP Learn'
+[20261120:195735] Alias: 'I.PN' -> 'ISP POUN'
+[20261120:195735] Alias: 'I.VPN' -> 'ISP WebVpnStrong'
+[20261120:195735] Alias: 'I.W' -> 'ISP WebInterface Citrix'
+[20261120:195735] Alias: 'I.W' -> 'ISP WebInterface Citrix'
+[20261120:195735] Alias: 'INV' -> 'Investing.com'
+[20261120:195735] Alias: 'IO' -> 'IONOS Provider'
+[20261120:195735] Alias: 'IO.W' -> 'IONOS WebMin AlienUS'
+[20261120:195735] Alias: 'MBP' -> 'Meteo Boara Pisani'
+[20261120:195735] Alias: 'N' -> 'Nexo'
+[20261120:195735] Alias: 'N' -> 'Nexo'
+[20261120:195735] Alias: 'N2' -> 'NTGDSNAS 2 Synology'
+[20261120:195735] Alias: 'OR' -> 'OpenRouter'
+[20261120:195735] Alias: 'QWC' -> 'Qwen Chat'
+[20261120:195735] Alias: 'U' -> 'Umbrel Locale'
+[20261120:195735] Alias: 'U.BTC' -> 'Umbrel BTC'
+[20261120:195735] Alias: 'US' -> 'AlienUS'
+[20261120:195735] Alias: 'VDI.P' -> 'ISP VDI Produzione'
+[20261120:195735] Alias: 'VE.S' -> 'Regione Veneto Salute Pronto Soccorso'
+[20261120:195735] Alias: 'K' -> 'Kindle'
+[20261120:195735] Alias: 'KU' -> 'Kucoin'
+[20261120:195735] Alias applicati: 63 regole
+[20261120:195735] Fase 3: Generazione HTML homepage
+[20261120:195735] Fase 3: Generazione HTML homepage
+[20261120:195735] Homepage generata: G:\Il mio Drive\Progetti\pyt_pyn\bookmark_homepage.html
+[20261120:195735] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\bookmark_homepage.html
+PYT.END: BKH 20261120:195735
+END: 20261120:195736
+PYT.START: 20261118 20261120:195810
+PYT.START: BKH 20261120:195810
+[20261120:195810] START: bkh merge
+[20261120:195810] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_add.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_out.html
+[20261120:195810] Fase 1: Lettura file base G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html
+[20261120:195810] Fase 2: Lettura file da aggiungere G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_add.html
+[20261120:195810] Fase 3: Unione alberi
+[20261120:195810] Fase 4: Scrittura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_out.html
+[20261120:195810] Merge completato: 2 aggiunte, 0 rinominate
+[20261120:195810] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_out.html
+PYT.END: BKH 20261120:195810
+END: 20261120:195810
+PYT.START: 20261118 20261120:195821
+PYT.START: BKH 20261120:195821
+[20261120:195821] START: bkh delete
+[20261120:195821] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_del.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_out.html
+[20261120:195821] Fase 1: Lettura file base G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html
+[20261120:195821] Fase 2: Lettura file da eliminare G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_del.html
+[20261120:195821] Trovati 2 URL da eliminare
+[20261120:195821] Fase 3: Rimozione URL
+[20261120:195821] Fase 4: Scrittura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_out.html
+[20261120:195821] Delete completato
+[20261120:195821] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_out.html
+PYT.END: BKH 20261120:195821
+END: 20261120:195821
+PYT.START: 20261118 20261120:195831
+PYT.START: BKH 20261120:195831
+[20261120:195831] START: bkh check
+[20261120:195831] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\check_out.html
+[20261120:195831] Fase 1: Parsing file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html
+[20261120:195831] Fase 2: Verifica 3 URL unici
+[20261120:195832]   https://example.com/: FAIL (URL error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032))
+[20261120:195832]   https://test.com/: FAIL (URL error: [Errno 11001] getaddrinfo failed)
+[20261120:195832]   https://standalone.com/: OK (HEAD 200)
+[20261120:195832] Fase 3: Scrittura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\check_out.html
+[20261120:195832] Completato: 2 non accessibili su 3 totali
+[20261120:195832] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\check_out.html
+PYT.END: BKH 20261120:195832
+END: 20261120:195833
+PYT.START: 20261118 20261120:195842
+PYT.START: BKH 20261120:195842
+[20261120:195842] START: bkh order
+[20261120:195842] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_order_config.json
+[20261120:195842] Fase 1: Lettura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_cats.html
+[20261120:195843] Fase 2: Ordinamento (mode=normal)
+[20261120:195843] Fase 3: Scrittura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_ordered.html
+[20261120:195843] Ordinamento completato: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_ordered.html
+[20261120:195843] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_ordered.html
+PYT.END: BKH 20261120:195843
+END: 20261120:195843
+PYT.START: 20261118 20261120:195853
+PYT.START: BKH 20261120:195853
+[20261120:195853] START: bkh homepage
+[20261120:195853] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_full_config.json
+[20261120:195853] Fase 1: Lettura bookmark
+[20261120:195853] Fase 2: Ordinamento bookmark (mode=normal)
+[20261120:195853] Fase Icons: Associazione icone (4 voci)
+[20261120:195853] ICONA (icons config (URL)): Example -> icons\custom_example.ico
+[20261120:195853] ICONA (icogeneric): Test Site -> icons\generic.ico
+[20261120:195853] ICONA (icons config (URL)): Standalone URL -> icons\custom_standalone.ico
+[20261120:195853] Alias: 'Example' -> 'Example (Alias)'
+[20261120:195853] Alias: 'Test Site' -> 'Test Site Renamed'
+[20261120:195853] Alias applicati: 2 regole
+[20261120:195853] Fase 3: Generazione HTML homepage
+[20261120:195853] Fase 3: Generazione HTML homepage
+[20261120:195853] Homepage generata: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_test_full.html
+[20261120:195853] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_test_full.html
+PYT.END: BKH 20261120:195853
+END: 20261120:195853
+PYT.START: 20261118 20261120:202022
+PYT.START: BKH 20261120:202022
+ERRORE [bkh]: Sottocomando bkh sconosciuto: bkh_homepage.json. Usare: export, url, order, homepage, check, merge, delete, help
+PYT.END: BKH 20261120:202023
+END: 20261120:202023
+PYT.START: 20261118 20261120:202041
+PYT.START: BKH 20261120:202041
+[20261120:202041] START: bkh homepage
+[20261120:202041] ARGS: bkh_homepage.json
+[20261120:202041] Fase 1: Lettura bookmark
+[20261120:202041] Fase 2: Ordinamento bookmark (mode=normal)
+[20261120:202041] Fase Icons: Associazione icone (263 voci)
+[20261120:202041] ICONA (cache): P -> images\P.ico
+[20261120:202041] ICONA (cache): W -> images\W.ico
+[20261120:202041] ICONA (cache): NO -> images\NO.gif
+[20261120:202041] ICONA (cache): G -> images\G.ico
+[20261120:202042] ICONA (cache): GK -> images\GK.gif
+[20261120:202042] ICONA (cache): C -> images\C.ico
+[20261120:202042] ICONA (cache): CT -> images\CT.ico
+[20261120:202042] ICONA (cache): A -> images\A.ico
+[20261120:202042] ICONA (cache): AE -> images\AE.ico
+[20261120:202042] ICONA (cache): M -> images\M.ico
+[20261120:202042] ICONA (cache): SH -> images\SH.png
+[20261120:202042] ICONA (cache): BS -> images\BS.ico
+[20261120:202042] ICONA (cache): I.P -> images\I.P.ico
+[20261120:202042] ICONA (cache): I.P -> images\I.P.ico
+[20261120:202042] ICONA (cache): T -> images\T.png
+[20261120:202042] ICONA (cache): N1 -> images\N1.ico
+[20261120:202042] ICONA (cache): AGE -> images\AGE.gif
+[20261120:202042] ICONA (icogeneric): AGE.C -> images\M0oqhi51.gif
+[20261120:202042] ICONA (icogeneric): AiTools -> images\M0oqhi51.gif
+[20261120:202042] ICONA (cache): ALI -> images\ALI.gif
+[20261120:202042] ICONA (icogeneric): ALI.4U -> images\M0oqhi51.gif
+[20261120:202042] ICONA (icogeneric): AN.B -> images\M0oqhi51.gif
+[20261120:202042] ICONA (cache): BC -> images\BC.ico
+[20261120:202042] ICONA (cache): BCB -> images\BCB.gif
+[20261120:202042] ICONA (cache): BY.EU -> images\BY.EU.ico
+[20261120:202042] ICONA (cache): C.AI -> images\C.AI.ico
+[20261120:202042] ICONA (cache): CUP -> images\CUP.gif
+[20261120:202042] ICONA (cache): D -> images\D.ico
+[20261120:202042] ICONA (cache): DAY -> images\DAY.gif
+[20261120:202042] ICONA (cache): DE -> images\DE.gif
+[20261120:202042] ICONA (cache): DinamoTech -> images\DinamoTech.gif
+[20261120:202042] ICONA (cache): DS -> images\DS.ico
+[20261120:202042] ICONA (cache): F -> images\F.png
+[20261120:202042] ICONA (cache): GC -> images\GC.png
+[20261120:202042] ICONA (cache): GG -> images\GG.png
+[20261120:202042] ICONA (cache): GN -> images\GN.ico
+[20261120:202042] ICONA (cache): GPT -> images\GPT.png
+[20261120:202042] ICONA (cache): GSE -> images\GSE.ico
+[20261120:202042] ICONA (cache): Hoppscotch -> images\Hoppscotch.ico
+[20261120:202042] ICONA (icogeneric): i -> images\M0oqhi51.gif
+[20261120:202042] ICONA (cache): I.CTX -> images\I.CTX.ico
+[20261120:202042] ICONA (cache): I.H -> images\I.H.ico
+[20261120:202042] ICONA (icogeneric): I.L -> images\M0oqhi51.gif
+[20261120:202043] ICONA (icogeneric): I.PN -> images\M0oqhi51.gif
+[20261120:202043] ICONA (icogeneric): I.VPN -> images\M0oqhi51.gif
+[20261120:202043] ICONA (icogeneric): I.W -> images\M0oqhi51.gif
+[20261120:202043] ICONA (icogeneric): I.W -> images\M0oqhi51.gif
+[20261120:202043] ICONA (cache): INPS -> images\INPS.gif
+[20261120:202043] ICONA (cache): INV -> images\INV.ico
+[20261120:202043] ICONA (cache): IO -> images\IO.ico
+[20261120:202043] ICONA (icogeneric): IO.W -> images\M0oqhi51.gif
+[20261120:202043] ICONA (icogeneric): ISP -> images\M0oqhi51.gif
+[20261120:202043] ICONA (cache): IV -> images\IV.ico
+[20261120:202043] ICONA (cache): KG -> images\KG.png
+[20261120:202043] ICONA (cache): KYCNOT.ME -> images\KYCNOT.ME.ico
+[20261120:202043] ICONA (cache): Linkedin -> images\Linkedin.gif
+[20261120:202043] ICONA (cache): M.I -> images\M.I.ico
+[20261120:202043] ICONA (cache): M.ISP -> images\M.ISP.ico
+[20261120:202043] ICONA (cache): Maps -> images\Maps.ico
+[20261120:202043] ICONA (cache): MAPY -> images\MAPY.ico
+[20261120:202043] ICONA (cache): MBP -> images\MBP.gif
+[20261120:202043] ICONA (cache): MIC -> images\MIC.png
+[20261120:202043] ICONA (cache): N -> images\N.ico
+[20261120:202043] ICONA (cache): N -> images\N.ico
+[20261120:202043] ICONA (icogeneric): N.2 -> images\M0oqhi51.gif
+[20261120:202043] ICONA (cache): N2 -> images\N2.ico
+[20261120:202043] ICONA (icogeneric): NAS.E -> images\M0oqhi51.gif
+[20261120:202043] ICONA (cache): O -> images\O.ico
+[20261120:202043] ICONA (cache): O -> images\O.ico
+[20261120:202043] ICONA (icogeneric): OLK -> images\M0oqhi51.gif
+[20261120:202043] ICONA (cache): OR -> images\OR.ico
+[20261120:202043] ICONA (cache): QWC -> images\QWC.ico
+[20261120:202043] ICONA (cache): R -> images\R.gif
+[20261120:202043] ICONA (cache): SC -> images\SC.ico
+[20261120:202043] ICONA (icogeneric): SHOP OCTOPUS -> images\M0oqhi51.gif
+[20261120:202043] ICONA (cache): SyncThing -> images\SyncThing.gif
+[20261120:202043] ICONA (icogeneric): T.W -> images\M0oqhi51.gif
+[20261120:202043] ICONA (cache): tg -> images\tg.png
+[20261120:202043] ICONA (icogeneric): TRADE.XYZ -> images\M0oqhi51.gif
+[20261120:202043] ICONA (cache): TrueNas -> images\TrueNas.gif
+[20261120:202043] ICONA (cache): U -> images\U.gif
+[20261120:202043] ICONA (icogeneric): U.BTC -> images\M0oqhi51.gif
+[20261120:202043] ICONA (cache): US -> images\US.gif
+[20261120:202043] ICONA (icogeneric): VDI.P -> images\M0oqhi51.gif
+[20261120:202044] ICONA (icogeneric): VE.S -> images\M0oqhi51.gif
+[20261120:202044] ICONA (cache): CONCORSI PUBBLICI -> images\CONCORSI PUBBLICI.ico
+[20261120:202044] ICONA (icogeneric): ECONS.FSP -> images\M0oqhi51.gif
+[20261120:202044] ICONA (cache): Facebook Concorsi Pubblici -> images\Facebook Concorsi Pubblici.png
+[20261120:202044] ICONA (icogeneric): Fondi Comuni e Risparmio Gestito - SoldiOnline -> images\M0oqhi51.gif
+[20261120:202044] ICONA (icogeneric): Fondo Pensione a Contribuzione Definita del Gruppo ISP – Insediati i Nuovi Organi Collegiali | Falcri Intesa Sanpaolo -> images\M0oqhi51.gif
+[20261120:202044] ICONA (cache): Free email marketing software -> images\Free email marketing software.ico
+[20261120:202044] ICONA (icogeneric): I.UI -> images\M0oqhi51.gif
+[20261120:202044] ICONA (icogeneric): Il mio mondo eBay - coluccinig -> images\M0oqhi51.gif
+[20261120:202044] ICONA (cache): Negozi eBay - MONDO ELETTRONICO, Video, Accessori PC, Radiocomandi su eBay.it -> images\Negozi eBay - MONDO ELETTRONICO, Video, Accessori PC, Radiocomandi su eBay.it.ico
+[20261120:202044] ICONA (icogeneric): NTGCORP -> images\M0oqhi51.gif
+[20261120:202044] ICONA (cache): ntgcorp download link -> images\ntgcorp download link.ico
+[20261120:202044] ICONA (icogeneric): Olio LE MACINE Bottiglia da Cl. 75 ANNATA 2020/21. Terra Maiorum - Store -> images\M0oqhi51.gif
+[20261120:202044] ICONA (icogeneric): PACKLINK -> images\M0oqhi51.gif
+[20261120:202044] ICONA (cache): Poste Cerca -> images\Poste Cerca.ico
+[20261120:202044] ICONA (cache): aiPDF - Your AI-Powered PDF Chat App -> images\aiPDF - Your AI-Powered PDF Chat App.ico
+[20261120:202044] ICONA (icogeneric): HOAS -> images\M0oqhi51.gif
+[20261120:202044] ICONA (cache): Best 8 free & open source Virtual Desktop Infrastructure Software -> images\Best 8 free & open source Virtual Desktop Infrastructure Software.ico
+[20261120:202044] ICONA (icogeneric): Ebook su Email e Digital Marketing Gratuiti in PDF | MailUp Academy -> images\M0oqhi51.gif
+[20261120:202044] ICONA (cache): isync cSetup Guide for Google Drive accounts | Insync Help Center -> images\isync cSetup Guide for Google Drive accounts _ Insync Help Center.png
+[20261120:202044] ICONA (cache): K -> images\K.png
+[20261120:202044] ICONA (cache): Kingex -> images\Kingex.ico
+[20261120:202044] ICONA (icogeneric): ntgpx - Proxmox Virtual Environment -> images\M0oqhi51.gif
+[20261120:202044] ICONA (icogeneric): AE.CASSETTO -> images\M0oqhi51.gif
+[20261120:202044] ICONA (cache): aiesec.org -> images\aiesec.org.ico
+[20261120:202044] ICONA (cache): Algoritmica - Trading systems automatici, formazione IT finanza quantitativa -> images\Algoritmica - Trading systems automatici, formazione IT finanza quantitativa.ico
+[20261120:202044] ICONA (icogeneric): APX.DEX -> images\M0oqhi51.gif
+[20261120:202044] ICONA (icogeneric): Balancer -> images\M0oqhi51.gif
+[20261120:202044] ICONA (icogeneric): Banca Fineco: Conti, carte, investimenti e trading - Fineco -> images\M0oqhi51.gif
+[20261120:202044] ICONA (cache): BuyOn: Cashback dai tuoi acquisti online -> images\BuyOn_ Cashback dai tuoi acquisti online.ico
+[20261120:202044] ICONA (cache): CGK -> images\CGK.ico
+[20261120:202044] ICONA (cache): CGL -> images\CGL.ico
+[20261120:202044] ICONA (cache): CIAOELSA -> images\CIAOELSA.ico
+[20261120:202044] ICONA (cache): COINGLASS -> images\COINGLASS.ico
+[20261120:202044] ICONA (icogeneric): COINTELEGRAPH -> images\M0oqhi51.gif
+[20261120:202044] ICONA (cache): Comprare criptovalute | Carta di credito, bonifico istantaneo -> images\Comprare criptovalute _ Carta di credito, bonifico istantaneo.ico
+[20261120:202044] ICONA (cache): CROWLEND MACLEAR -> images\CROWLEND MACLEAR.ico
+[20261120:202044] ICONA (icogeneric): Crypto Debit Card -> images\M0oqhi51.gif
+[20261120:202044] ICONA (cache): Cryptocurrency Portfolio Tracker with Python | Medium -> images\Cryptocurrency Portfolio Tracker with Python _ Medium.ico
+[20261120:202044] ICONA (icogeneric): Daily Crypto News, Insights & Market Analysis | TimesCrypto -> images\M0oqhi51.gif
+[20261120:202044] ICONA (cache): Dashboard - Trading Lab -> images\Dashboard - Trading Lab.ico
+[20261120:202045] ICONA (icogeneric): DECRYPTO Oltre la finanza tradizionale – Investimenti in Bitcoin, Crypto, Digital Asset -> images\M0oqhi51.gif
+[20261120:202045] ICONA (cache): DeFi crypto trading bot: Features, Benefits & Top 7 Contenders -> images\DeFi crypto trading bot_ Features, Benefits & Top 7 Contenders.ico
+[20261120:202045] ICONA (cache): DEFI.Euler -> images\DEFI.Euler.ico
+[20261120:202045] ICONA (icogeneric): defi.ita -> images\M0oqhi51.gif
+[20261120:202045] ICONA (cache): DETRAZIONI -> images\DETRAZIONI.ico
+[20261120:202045] ICONA (cache): Developing a Python Library for Analyzing Cryptocurrency Blockchain Data - DEV Community -> images\Developing a Python Library for Analyzing Cryptocurrency Blockchain Data - DEV Community.png
+[20261120:202045] ICONA (cache): Exchange Crypto Autorizzati MiCA (CASP) | Registro ESMA -> images\Exchange Crypto Autorizzati MiCA (CASP) _ Registro ESMA.ico
+[20261120:202045] ICONA (cache): F24 -> images\F24.png
+[20261120:202045] ICONA (cache): Forex Trading with Pepperstone - Australia's Fastest Growing Forex Broker -> images\Forex Trading with Pepperstone - Australia's Fastest Growing Forex Broker.png
+[20261120:202045] ICONA (icogeneric): fulcrum compensation -> images\M0oqhi51.gif
+[20261120:202045] ICONA (cache): Get Crypto Data Using a Python API for Cryptocurrency -> images\Get Crypto Data Using a Python API for Cryptocurrency.ico
+[20261120:202045] ICONA (cache): Ghostfolio – Open Source Wealth Management Software -> images\Ghostfolio – Open Source Wealth Management Software.ico
+[20261120:202045] ICONA (icogeneric): Gilded - Crypto Payments and Accounting -> images\M0oqhi51.gif
+[20261120:202045] ICONA (icogeneric): Harvest Finance -> images\M0oqhi51.gif
+[20261120:202045] ICONA (icogeneric): holder -> images\M0oqhi51.gif
+[20261120:202045] ICONA (icogeneric): Hummingbot - the open source framework for crypto market makers - Hummingbot -> images\M0oqhi51.gif
+[20261120:202045] ICONA (icogeneric): Il risparmio tradito - il blog di Beppe Scienza -> images\M0oqhi51.gif
+[20261120:202045] ICONA (icogeneric): INV.BIZ -> images\M0oqhi51.gif
+[20261120:202045] ICONA (icogeneric): KU -> images\M0oqhi51.gif
+[20261120:202045] ICONA (icogeneric): Moon FAQ - Frequently Asked Questions - Pay with Moon -> images\M0oqhi51.gif
+[20261120:202045] ICONA (icogeneric): NASPI ALINA -> images\M0oqhi51.gif
+[20261120:202045] ICONA (icogeneric): P2PIT -> images\M0oqhi51.gif
+[20261120:202045] ICONA (icogeneric): PagineArancioBtc -> images\M0oqhi51.gif
+[20261120:202045] ICONA (cache): Platform Pricing & Features | ActiveCampaign -> images\Platform Pricing & Features _ ActiveCampaign.png
+[20261120:202045] ICONA (cache): Pricing | Merlin AI -> images\Pricing _ Merlin AI.ico
+[20261120:202045] ICONA (cache): QUICKEX -> images\QUICKEX.ico
+[20261120:202045] ICONA (cache): SimpleSwap -> images\SimpleSwap.ico
+[20261120:202045] ICONA (cache): SolCard | $SOLC Token -> images\SolCard _ $SOLC Token.ico
+[20261120:202045] ICONA (cache): The Easy Way to Earn on Blockchains— No Bridging, No Gas Tokens | DeGate Wallet -> images\The Easy Way to Earn on Blockchains— No Bridging, No Gas Tokens _ DeGate Wallet.ico
+[20261120:202045] ICONA (cache): TradeCopyFlow -> images\TradeCopyFlow.ico
+[20261120:202045] ICONA (cache): Trading Robot - La piattaforma di Algoritmica.pro -> images\Trading Robot - La piattaforma di Algoritmica.pro.ico
+[20261120:202045] ICONA (cache): WOOFi | Decentralized crypto exchange | Swap, stake, and earn | Trade perp -> images\WOOFi _ Decentralized crypto exchange _ Swap, stake, and earn _ Trade perp.ico
+[20261120:202045] ICONA (cache): WOOX -> images\WOOX.ico
+[20261120:202045] ICONA (cache): WX -> images\WX.ico
+[20261120:202045] ICONA (icogeneric): XAUT0 - Token Tether Gold Tokens, TVL, Prezzo dal vivo e Grafico, crypto | WhatToFarm -> images\M0oqhi51.gif
+[20261120:202045] ICONA (icogeneric): Xkard -> images\M0oqhi51.gif
+[20261120:202045] ICONA (cache): Yahoo-ticker-downloader · PyPI -> images\Yahoo-ticker-downloader · PyPI.ico
+[20261120:202045] ICONA (cache): ZOOMEX -> images\ZOOMEX.png
+[20261120:202045] ICONA (icogeneric): Energiasolare100 - Il Futuro dell'Energia Solare: Pannelli, Impianti e Batterie di Qualità -> images\M0oqhi51.gif
+[20261120:202045] ICONA (icogeneric): Impianti fotovoltaici Padova e Veneto | GLOBAL SOLAR -> images\M0oqhi51.gif
+[20261120:202045] ICONA (icogeneric): AlienPC -> images\M0oqhi51.gif
+[20261120:202046] ICONA (cache): Best Python Courses + Tutorials | Codecademy -> images\Best Python Courses + Tutorials _ Codecademy.ico
+[20261120:202046] ICONA (cache): Browse VBA Code Examples -> images\Browse VBA Code Examples.ico
+[20261120:202046] ICONA (cache): Code Generators, Code Validators, Object Browsers and other developers' tools -> images\Code Generators, Code Validators, Object Browsers and other developers' tools.ico
+[20261120:202046] ICONA (cache): Compiler - Goblin Tools -> images\Compiler - Goblin Tools.ico
+[20261120:202046] ICONA (cache): CustomGuide -> images\CustomGuide.ico
+[20261120:202046] ICONA (cache): DevTools -> images\DevTools.png
+[20261120:202046] ICONA (cache): DOS - Script Snippets -> images\DOS - Script Snippets.ico
+[20261120:202046] ICONA (cache): DOS - String Manipulation -> images\DOS - String Manipulation.ico
+[20261120:202046] ICONA (cache): eBooks :: Easy2Boot -> images\eBooks __ Easy2Boot.ico
+[20261120:202046] ICONA (icogeneric): How To Install and Use Docker on Debian 10 | DigitalOcean -> images\M0oqhi51.gif
+[20261120:202046] ICONA (cache): HTML_DOM -> images\HTML_DOM.ico
+[20261120:202046] ICONA (icogeneric): ndeleche/clickbot_py: Python script that simulates a click bot. It uses the pyautogui library to automate mouse movements and clicks on the screen -> images\M0oqhi51.gif
+[20261120:202046] ICONA (cache): Quickstart — Flask-RESTful 0.3.8 documentation -> images\Quickstart — Flask-RESTful 0.3.8 documentation.ico
+[20261120:202046] ICONA (icogeneric): REPLIT -> images\M0oqhi51.gif
+[20261120:202046] ICONA (cache): SDKs | Firecrawl -> images\SDKs _ Firecrawl.ico
+[20261120:202046] ICONA (cache): Top 15 Best Python REST API Frameworks (2022) | RapidAPI -> images\Top 15 Best Python REST API Frameworks (2022) _ RapidAPI.png
+[20261120:202046] ICONA (cache): 10 Open-Source Libraries for Fine-Tuning LLMs - Big Data Analytics News -> images\10 Open-Source Libraries for Fine-Tuning LLMs - Big Data Analytics News.png
+[20261120:202046] ICONA (cache): AI.HF -> images\AI.HF.ico
+[20261120:202046] ICONA (icogeneric): aiTools -> images\M0oqhi51.gif
+[20261120:202046] ICONA (icogeneric): Alternative AI per Ricerca e Documenti - Google Gemini -> images\M0oqhi51.gif
+[20261120:202046] ICONA (icogeneric): Decision Platform | Parsewise -> images\M0oqhi51.gif
+[20261120:202046] ICONA (cache): Explainable AI in Python | Build trustworthy AI systems Course | DataCamp -> images\Explainable AI in Python _ Build trustworthy AI systems Course _ DataCamp.ico
+[20261120:202046] ICONA (cache): H -> images\H.ico
+[20261120:202046] ICONA (icogeneric): LangSmith Studio - Docs by LangChain -> images\M0oqhi51.gif
+[20261120:202046] ICONA (cache): OR.COMPARE -> images\OR.COMPARE.ico
+[20261120:202046] ICONA (cache): Rizzo AI Academy - Rizzo AI Academy -> images\Rizzo AI Academy - Rizzo AI Academy.png
+[20261120:202046] ICONA (icogeneric): Unsloth Docs | Unsloth Documentation -> images\M0oqhi51.gif
+[20261120:202046] ICONA (icogeneric): 48V Bike Aluminium Cased Battery With Charger | Electric Motor Kits | Bike Engine KITS -> images\M0oqhi51.gif
+[20261120:202046] ICONA (icogeneric): Banner creazione -> images\M0oqhi51.gif
+[20261120:202046] ICONA (icogeneric): Bootstrap Code Editor -> images\M0oqhi51.gif
+[20261120:202046] ICONA (cache): Bootstrap snippets, code examples and editor -> images\Bootstrap snippets, code examples and editor.png
+[20261120:202046] ICONA (icogeneric): ChatMaker.NET - Make your own chat room -> images\M0oqhi51.gif
+[20261120:202046] ICONA (icogeneric): CMS Open Source Libero di provarli ! -> images\M0oqhi51.gif
+[20261120:202046] ICONA (cache): email: Examples — Python 3.10.6 documentation -> images\email_ Examples — Python 3.10.6 documentation.ico
+[20261120:202046] ICONA (cache): GC -> images\GC.png
+[20261120:202046] ICONA (cache): IMAP Examples for Visual Basic 6.0 -> images\IMAP Examples for Visual Basic 6.0.ico
+[20261120:202046] ICONA (cache): IONOS -> images\IONOS.ico
+[20261120:202046] ICONA (icogeneric): PHPnews.it - Corsi, guide, articoli, tutorials e news sul PHP -> images\M0oqhi51.gif
+[20261120:202046] ICONA (cache): Send automated email with the analysis results using python -> images\Send automated email with the analysis results using python.ico
+[20261120:202046] ICONA (cache): Auto difettosa: come ottenere il risarcimento danni o la sostituzione -> images\Auto difettosa_ come ottenere il risarcimento danni o la sostituzione.ico
+[20261120:202046] ICONA (cache): Battery Parts | eBay Stores -> images\Battery Parts _ eBay Stores.ico
+[20261120:202046] ICONA (cache): BluCiolli Ford and EV Service | Facebook -> images\BluCiolli Ford and EV Service _ Facebook.png
+[20261120:202047] ICONA (cache): Chi siamo - Pannelli Solari e Fotovoltaici -> images\Chi siamo - Pannelli Solari e Fotovoltaici.png
+[20261120:202047] ICONA (cache): Contatti – Reato Automotive -> images\Contatti – Reato Automotive.png
+[20261120:202047] ICONA (icogeneric): FOTOVOLTAICO LOW-COST – Il tuo portale per tutto ciò che riguarda il fotovoltaico -> images\M0oqhi51.gif
+[20261120:202047] ICONA (icogeneric): Golden Motor Lithium Iron Battery Pack with BMS/Charger – 48V/10AH – | Future eBike -> images\M0oqhi51.gif
+[20261120:202047] ICONA (icogeneric): Guida alla costruzione di una batteria al litio, di Luca Cassioli - Leggi gratis i primi capitoli - ilmiolibro.it -> images\M0oqhi51.gif
+[20261120:202047] ICONA (icogeneric): HiNelson | Attrezzatura e accessori di qualità per la nautica -> images\M0oqhi51.gif
+[20261120:202047] ICONA (cache): IBWT Reggio Emilia - Batterie Litio, Accumulo Fotovoltaico e Espansione Tesla Powerwall -> images\IBWT Reggio Emilia - Batterie Litio, Accumulo Fotovoltaico e Espansione Tesla Powerwall.ico
+[20261120:202047] ICONA (icogeneric): Il Ricambio Perfetto -> images\M0oqhi51.gif
+[20261120:202047] ICONA (cache): MANYI -> images\MANYI.ico
+[20261120:202047] ICONA (icogeneric): MARSTEK Accumulo fotovoltaico, Marstek Venus-E 3.0, AC, 5120 Wh | Inverter solare/accumulatore di energia a prezzi molto vantaggiosi | reichelt elektronik -> images\M0oqhi51.gif
+[20261120:202047] ICONA (cache): Richieste Rimborso Pedaggio -> images\Richieste Rimborso Pedaggio.png
+[20261120:202047] ICONA (icogeneric): Robinsun Assistenza -> images\M0oqhi51.gif
+[20261120:202047] ICONA (cache): Shelly EM: monitoraggio, controllo e gestione carichi prioritari e fotovoltaico -> images\Shelly EM_ monitoraggio, controllo e gestione carichi prioritari e fotovoltaico.ico
+[20261120:202047] ICONA (icogeneric): Victron Energy – Orion-Tr DC-DC Converter Isolato 24V | NauticWeb -> images\M0oqhi51.gif
+[20261120:202047] ICONA (icogeneric): Whoolt | Manutenzione Auto Elettriche e Ibride -> images\M0oqhi51.gif
+[20261120:202047] ICONA (cache): AIRCHINA -> images\AIRCHINA.ico
+[20261120:202047] ICONA (icogeneric): ALI-NORDEST -> images\M0oqhi51.gif
+[20261120:202047] ICONA (cache): Argine ciclabile canale - Cycle Routes and Map | Komoot -> images\Argine ciclabile canale - Cycle Routes and Map _ Komoot.ico
+[20261120:202047] ICONA (cache): CrociereOnline -> images\CrociereOnline.ico
+[20261120:202047] ICONA (icogeneric): Ischia primavera 2026 - Comunicati - Unisin - Falcri Gruppo Intesa Sanpaolo -> images\M0oqhi51.gif
+[20261120:202047] ICONA (cache): Lidl Viaggi - Anch'io! -> images\Lidl Viaggi - Anch'io!.ico
+[20261120:202047] ICONA (icogeneric): Noleggio bici elettriche Fano, Pesaro, Urbino -> images\M0oqhi51.gif
+[20261120:202047] ICONA (cache): Polesine -> images\Polesine.ico
+[20261120:202047] ICONA (icogeneric): Recoaro Terme -> images\M0oqhi51.gif
+[20261120:202047] ICONA (icogeneric): Travel Cloud -> images\M0oqhi51.gif
+[20261120:202047] ICONA (cache): Turismo Padova - Terme Euganee -> images\Turismo Padova - Terme Euganee.ico
+[20261120:202047] ICONA (icogeneric): Vagabondo Il sito dei Viaggiatori Indipendenti e fai da te -> images\M0oqhi51.gif
+[20261120:202047] ICONA (cache): Viaggia con noi Deal del Giorno | Groupon -> images\Viaggia con noi Deal del Giorno _ Groupon.ico
+[20261120:202047] ICONA (icogeneric): ViaMichelin -> images\M0oqhi51.gif
+[20261120:202047] ICONA (icogeneric): Ville Venete - Associazione Ville Venete -> images\M0oqhi51.gif
+[20261120:202047] ICONA (cache): WS -> images\WS.ico
+[20261120:202047] ICONA (icogeneric): BOARA -> images\M0oqhi51.gif
+[20261120:202047] ICONA (cache): Flow Launcher - Open Collective -> images\Flow Launcher - Open Collective.png
+[20261120:202047] ICONA (cache): Flow-Launcher -> images\Flow-Launcher.ico
+[20261120:202047] ICONA (icogeneric): ionos frontend -> images\M0oqhi51.gif
+[20261120:202047] ICONA (icogeneric): ionos_ntrobot -> images\M0oqhi51.gif
+[20261120:202047] ICONA (icogeneric): odysseus -> images\M0oqhi51.gif
+[20261120:202047] ICONA (cache): Portale Via: La sua chiave digitale per e-vignette e TFTP -> images\Portale Via_ La sua chiave digitale per e-vignette e TFTP.ico
+[20261120:202047] ICONA (cache): PUN -> images\PUN.ico
+[20261120:202047] ICONA (cache): Skool: Discover Communities or Create Your Own -> images\Skool_ Discover Communities or Create Your Own.ico
+[20261120:202047] ICONA (cache): WEBEC -> images\WEBEC.ico
+[20261120:202048] ICONA (icogeneric): Webmin -> images\M0oqhi51.gif
+[20261120:202048] Alias: 'P' -> 'Proton'
+[20261120:202048] Alias: 'W' -> 'Whatsapp Web'
+[20261120:202048] Alias: 'NO' -> 'Notion Dash'
+[20261120:202048] Alias: 'G' -> 'Google'
+[20261120:202048] Alias: 'GK' -> 'Google Keep'
+[20261120:202048] Alias: 'C' -> 'CoinMarketCap'
+[20261120:202048] Alias: 'CT' -> 'CoinTelegraph'
+[20261120:202048] Alias: 'AE' -> 'AliExpress'
+[20261120:202048] Alias: 'M' -> 'Meteo.It'
+[20261120:202048] Alias: 'SH' -> 'Shelly DashBoard Monitor'
+[20261120:202048] Alias: 'BS' -> 'BestShopping'
+[20261120:202048] Alias: 'I.P' -> 'ISP People'
+[20261120:202048] Alias: 'I.P' -> 'ISP People'
+[20261120:202048] Alias: 'T' -> 'Telegram'
+[20261120:202048] Alias: 'N1' -> 'NTGDSNAS 1 Synology'
+[20261120:202048] Alias: 'AGE' -> 'Agenzia Entrate'
+[20261120:202048] Alias: 'AGE.C' -> 'Agenzia Entrate: Cassetto Fiscale'
+[20261120:202048] Alias: 'ALI' -> 'ALI Intesa SanPaolo'
+[20261120:202048] Alias: 'ALI.4U' -> 'ALI Intesa SanPaolo - 4U Travel'
+[20261120:202048] Alias: 'AN.B' -> 'AlphaNode Bot'
+[20261120:202048] Alias: 'BC' -> 'BuyOn Cashback'
+[20261120:202048] Alias: 'BCB' -> 'BitCashBack'
+[20261120:202048] Alias: 'C.AI' -> 'Cloude Ai Chat'
+[20261120:202048] Alias: 'CUP' -> 'CUP Rovigo Prentoazioni'
+[20261120:202048] Alias: 'D' -> 'DuckDuckGo'
+[20261120:202048] Alias: 'DAY' -> 'Day Buoni Pasto'
+[20261120:202048] Alias: 'DE' -> 'DEFI Earn'
+[20261120:202048] Alias: 'F' -> 'Facebook'
+[20261120:202048] Alias: 'GG' -> 'Gemini'
+[20261120:202048] Alias: 'GN' -> 'Google Nootebook'
+[20261120:202048] Alias: 'GPT' -> 'ChatGpt'
+[20261120:202048] Alias: 'GSE' -> 'GSE Sito Monitor'
+[20261120:202048] Alias: 'I.H' -> 'ISP H4U'
+[20261120:202048] Alias: 'I.L' -> 'ISP Learn'
+[20261120:202048] Alias: 'I.PN' -> 'ISP POUN'
+[20261120:202048] Alias: 'I.VPN' -> 'ISP WebVpnStrong'
+[20261120:202048] Alias: 'I.W' -> 'ISP WebInterface Citrix'
+[20261120:202048] Alias: 'I.W' -> 'ISP WebInterface Citrix'
+[20261120:202048] Alias: 'INV' -> 'Investing.com'
+[20261120:202048] Alias: 'IO' -> 'IONOS Provider'
+[20261120:202048] Alias: 'IO.W' -> 'IONOS WebMin AlienUS'
+[20261120:202048] Alias: 'MBP' -> 'Meteo Boara Pisani'
+[20261120:202048] Alias: 'N' -> 'Nexo'
+[20261120:202048] Alias: 'N' -> 'Nexo'
+[20261120:202049] Alias: 'N2' -> 'NTGDSNAS 2 Synology'
+[20261120:202049] Alias: 'OR' -> 'OpenRouter'
+[20261120:202049] Alias: 'QWC' -> 'Qwen Chat'
+[20261120:202049] Alias: 'U' -> 'Umbrel Locale'
+[20261120:202049] Alias: 'U.BTC' -> 'Umbrel BTC'
+[20261120:202049] Alias: 'US' -> 'AlienUS'
+[20261120:202049] Alias: 'VDI.P' -> 'ISP VDI Produzione'
+[20261120:202049] Alias: 'VE.S' -> 'Regione Veneto Salute Pronto Soccorso'
+[20261120:202049] Alias: 'K' -> 'Kindle'
+[20261120:202049] Alias: 'KU' -> 'Kucoin'
+[20261120:202049] Alias applicati: 63 regole
+[20261120:202049] Fase 3: Generazione HTML homepage
+[20261120:202049] Fase 3: Generazione HTML homepage
+[20261120:202049] Homepage generata: G:\Il mio Drive\Progetti\pyt_pyn\bookmark_homepage.html
+[20261120:202049] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\bookmark_homepage.html
+PYT.END: BKH 20261120:202049
+END: 20261120:202049
+PYT.START: 20261118 20261120:204138
+PYT.START: BKH 20261120:204138
+[20261120:204138] START: bkh homepage
+[20261120:204138] ARGS: bkh_homepage.json
+[20261120:204138] Fase 1: Lettura bookmark
+[20261120:204138] Fase 2: Ordinamento bookmark (mode=normal)
+[20261120:204138] Fase Icons: Associazione icone (263 voci)
+[20261120:204138] ICONA (cache): P -> images\P.ico
+[20261120:204138] ICONA (cache): W -> images\W.ico
+[20261120:204138] ICONA (cache): NO -> images\NO.gif
+[20261120:204138] ICONA (cache): G -> images\G.ico
+[20261120:204138] ICONA (cache): GK -> images\GK.gif
+[20261120:204138] ICONA (cache): C -> images\C.ico
+[20261120:204138] ICONA (cache): CT -> images\CT.ico
+[20261120:204138] ICONA (cache): A -> images\A.ico
+[20261120:204138] ICONA (cache): AE -> images\AE.ico
+[20261120:204138] ICONA (cache): M -> images\M.ico
+[20261120:204138] ICONA (cache): SH -> images\SH.png
+[20261120:204138] ICONA (cache): BS -> images\BS.ico
+[20261120:204138] ICONA (cache): I.P -> images\I.P.ico
+[20261120:204138] ICONA (cache): I.P -> images\I.P.ico
+[20261120:204138] ICONA (cache): T -> images\T.ico
+[20261120:204138] ICONA (cache): N1 -> images\N1.ico
+[20261120:204138] ICONA (cache): AGE -> images\AGE.gif
+[20261120:204139] ICONA (icogeneric): AGE.C -> images\M0oqhi51.gif
+[20261120:204139] ICONA (icogeneric): AiTools -> images\M0oqhi51.gif
+[20261120:204139] ICONA (cache): ALI -> images\ALI.gif
+[20261120:204139] ICONA (icogeneric): ALI.4U -> images\M0oqhi51.gif
+[20261120:204139] ICONA (icogeneric): AN.B -> images\M0oqhi51.gif
+[20261120:204139] ICONA (cache): BC -> images\BC.ico
+[20261120:204139] ICONA (cache): BCB -> images\BCB.gif
+[20261120:204139] ICONA (cache): BY.EU -> images\BY.EU.ico
+[20261120:204139] ICONA (cache): C.AI -> images\C.AI.ico
+[20261120:204139] ICONA (cache): CUP -> images\CUP.gif
+[20261120:204139] ICONA (cache): D -> images\D.ico
+[20261120:204139] ICONA (cache): DAY -> images\DAY.gif
+[20261120:204139] ICONA (cache): DE -> images\DE.gif
+[20261120:204139] ICONA (cache): DinamoTech -> images\DinamoTech.gif
+[20261120:204139] ICONA (cache): DS -> images\DS.ico
+[20261120:204139] ICONA (cache): F -> images\F.png
+[20261120:204139] ICONA (cache): GC -> images\GC.png
+[20261120:204139] ICONA (cache): GG -> images\GG.png
+[20261120:204139] ICONA (cache): GN -> images\GN.ico
+[20261120:204139] ICONA (cache): GPT -> images\GPT.png
+[20261120:204139] ICONA (cache): GSE -> images\GSE.ico
+[20261120:204139] ICONA (cache): Hoppscotch -> images\Hoppscotch.ico
+[20261120:204139] ICONA (icogeneric): i -> images\M0oqhi51.gif
+[20261120:204139] ICONA (cache): I.CTX -> images\I.CTX.ico
+[20261120:204139] ICONA (cache): I.H -> images\I.H.ico
+[20261120:204139] ICONA (icogeneric): I.L -> images\M0oqhi51.gif
+[20261120:204139] ICONA (icogeneric): I.PN -> images\M0oqhi51.gif
+[20261120:204139] ICONA (icogeneric): I.VPN -> images\M0oqhi51.gif
+[20261120:204139] ICONA (icogeneric): I.W -> images\M0oqhi51.gif
+[20261120:204139] ICONA (icogeneric): I.W -> images\M0oqhi51.gif
+[20261120:204139] ICONA (cache): INPS -> images\INPS.gif
+[20261120:204139] ICONA (cache): INV -> images\INV.ico
+[20261120:204139] ICONA (cache): IO -> images\IO.ico
+[20261120:204139] ICONA (icogeneric): IO.W -> images\M0oqhi51.gif
+[20261120:204139] ICONA (icogeneric): ISP -> images\M0oqhi51.gif
+[20261120:204139] ICONA (cache): IV -> images\IV.ico
+[20261120:204139] ICONA (cache): KG -> images\KG.png
+[20261120:204139] ICONA (cache): KYCNOT.ME -> images\KYCNOT.ME.ico
+[20261120:204139] ICONA (cache): Linkedin -> images\Linkedin.gif
+[20261120:204139] ICONA (cache): M.I -> images\M.I.ico
+[20261120:204139] ICONA (cache): M.ISP -> images\M.ISP.ico
+[20261120:204139] ICONA (cache): Maps -> images\Maps.ico
+[20261120:204139] ICONA (cache): MAPY -> images\MAPY.ico
+[20261120:204140] ICONA (cache): MBP -> images\MBP.gif
+[20261120:204140] ICONA (cache): MIC -> images\MIC.png
+[20261120:204140] ICONA (cache): N -> images\N.ico
+[20261120:204140] ICONA (cache): N -> images\N.ico
+[20261120:204140] ICONA (icogeneric): N.2 -> images\M0oqhi51.gif
+[20261120:204140] ICONA (cache): N2 -> images\N2.ico
+[20261120:204140] ICONA (icogeneric): NAS.E -> images\M0oqhi51.gif
+[20261120:204140] ICONA (cache): O -> images\O.ico
+[20261120:204140] ICONA (cache): O -> images\O.ico
+[20261120:204140] ICONA (icogeneric): OLK -> images\M0oqhi51.gif
+[20261120:204140] ICONA (cache): OR -> images\OR.ico
+[20261120:204140] ICONA (cache): QWC -> images\QWC.ico
+[20261120:204140] ICONA (cache): R -> images\R.gif
+[20261120:204140] ICONA (cache): SC -> images\SC.ico
+[20261120:204140] ICONA (icogeneric): SHOP OCTOPUS -> images\M0oqhi51.gif
+[20261120:204140] ICONA (cache): SyncThing -> images\SyncThing.gif
+[20261120:204140] ICONA (icogeneric): T.W -> images\M0oqhi51.gif
+[20261120:204140] ICONA (cache): tg -> images\tg.png
+[20261120:204140] ICONA (icogeneric): TRADE.XYZ -> images\M0oqhi51.gif
+[20261120:204140] ICONA (cache): TrueNas -> images\TrueNas.gif
+[20261120:204140] ICONA (cache): U -> images\U.gif
+[20261120:204140] ICONA (icogeneric): U.BTC -> images\M0oqhi51.gif
+[20261120:204140] ICONA (cache): US -> images\US.gif
+[20261120:204140] ICONA (icogeneric): VDI.P -> images\M0oqhi51.gif
+[20261120:204140] ICONA (icogeneric): VE.S -> images\M0oqhi51.gif
+[20261120:204140] ICONA (cache): CONCORSI PUBBLICI -> images\CONCORSI PUBBLICI.ico
+[20261120:204140] ICONA (icogeneric): ECONS.FSP -> images\M0oqhi51.gif
+[20261120:204140] ICONA (cache): Facebook Concorsi Pubblici -> images\Facebook Concorsi Pubblici.png
+[20261120:204140] ICONA (icogeneric): Fondi Comuni e Risparmio Gestito - SoldiOnline -> images\M0oqhi51.gif
+[20261120:204140] ICONA (icogeneric): Fondo Pensione a Contribuzione Definita del Gruppo ISP – Insediati i Nuovi Organi Collegiali | Falcri Intesa Sanpaolo -> images\M0oqhi51.gif
+[20261120:204140] ICONA (cache): Free email marketing software -> images\Free email marketing software.ico
+[20261120:204140] ICONA (icogeneric): I.UI -> images\M0oqhi51.gif
+[20261120:204140] ICONA (icogeneric): Il mio mondo eBay - coluccinig -> images\M0oqhi51.gif
+[20261120:204140] ICONA (cache): Negozi eBay - MONDO ELETTRONICO, Video, Accessori PC, Radiocomandi su eBay.it -> images\Negozi eBay - MONDO ELETTRONICO, Video, Accessori PC, Radiocomandi su eBay.it.ico
+[20261120:204140] ICONA (icogeneric): NTGCORP -> images\M0oqhi51.gif
+[20261120:204140] ICONA (cache): ntgcorp download link -> images\ntgcorp download link.ico
+[20261120:204140] ICONA (icogeneric): Olio LE MACINE Bottiglia da Cl. 75 ANNATA 2020/21. Terra Maiorum - Store -> images\M0oqhi51.gif
+[20261120:204140] ICONA (icogeneric): PACKLINK -> images\M0oqhi51.gif
+[20261120:204140] ICONA (cache): Poste Cerca -> images\Poste Cerca.ico
+[20261120:204140] ICONA (cache): aiPDF - Your AI-Powered PDF Chat App -> images\aiPDF - Your AI-Powered PDF Chat App.ico
+[20261120:204140] ICONA (icogeneric): HOAS -> images\M0oqhi51.gif
+[20261120:204140] ICONA (cache): Best 8 free & open source Virtual Desktop Infrastructure Software -> images\Best 8 free & open source Virtual Desktop Infrastructure Software.ico
+[20261120:204140] ICONA (icogeneric): Ebook su Email e Digital Marketing Gratuiti in PDF | MailUp Academy -> images\M0oqhi51.gif
+[20261120:204140] ICONA (cache): isync cSetup Guide for Google Drive accounts | Insync Help Center -> images\isync cSetup Guide for Google Drive accounts _ Insync Help Center.png
+[20261120:204141] ICONA (cache): K -> images\K.png
+[20261120:204141] ICONA (cache): Kingex -> images\Kingex.ico
+[20261120:204141] ICONA (icogeneric): ntgpx - Proxmox Virtual Environment -> images\M0oqhi51.gif
+[20261120:204141] ICONA (icogeneric): AE.CASSETTO -> images\M0oqhi51.gif
+[20261120:204141] ICONA (cache): aiesec.org -> images\aiesec.org.ico
+[20261120:204141] ICONA (cache): Algoritmica - Trading systems automatici, formazione IT finanza quantitativa -> images\Algoritmica - Trading systems automatici, formazione IT finanza quantitativa.ico
+[20261120:204141] ICONA (icogeneric): APX.DEX -> images\M0oqhi51.gif
+[20261120:204141] ICONA (icogeneric): Balancer -> images\M0oqhi51.gif
+[20261120:204141] ICONA (icogeneric): Banca Fineco: Conti, carte, investimenti e trading - Fineco -> images\M0oqhi51.gif
+[20261120:204141] ICONA (cache): BuyOn: Cashback dai tuoi acquisti online -> images\BuyOn_ Cashback dai tuoi acquisti online.ico
+[20261120:204141] ICONA (cache): CGK -> images\CGK.ico
+[20261120:204141] ICONA (cache): CGL -> images\CGL.ico
+[20261120:204141] ICONA (cache): CIAOELSA -> images\CIAOELSA.ico
+[20261120:204141] ICONA (cache): COINGLASS -> images\COINGLASS.ico
+[20261120:204141] ICONA (icogeneric): COINTELEGRAPH -> images\M0oqhi51.gif
+[20261120:204141] ICONA (cache): Comprare criptovalute | Carta di credito, bonifico istantaneo -> images\Comprare criptovalute _ Carta di credito, bonifico istantaneo.ico
+[20261120:204141] ICONA (cache): CROWLEND MACLEAR -> images\CROWLEND MACLEAR.ico
+[20261120:204141] ICONA (icogeneric): Crypto Debit Card -> images\M0oqhi51.gif
+[20261120:204141] ICONA (cache): Cryptocurrency Portfolio Tracker with Python | Medium -> images\Cryptocurrency Portfolio Tracker with Python _ Medium.ico
+[20261120:204141] ICONA (icogeneric): Daily Crypto News, Insights & Market Analysis | TimesCrypto -> images\M0oqhi51.gif
+[20261120:204141] ICONA (cache): Dashboard - Trading Lab -> images\Dashboard - Trading Lab.ico
+[20261120:204141] ICONA (icogeneric): DECRYPTO Oltre la finanza tradizionale – Investimenti in Bitcoin, Crypto, Digital Asset -> images\M0oqhi51.gif
+[20261120:204141] ICONA (cache): DeFi crypto trading bot: Features, Benefits & Top 7 Contenders -> images\DeFi crypto trading bot_ Features, Benefits & Top 7 Contenders.ico
+[20261120:204141] ICONA (cache): DEFI.Euler -> images\DEFI.Euler.ico
+[20261120:204141] ICONA (icogeneric): defi.ita -> images\M0oqhi51.gif
+[20261120:204141] ICONA (cache): DETRAZIONI -> images\DETRAZIONI.ico
+[20261120:204141] ICONA (cache): Developing a Python Library for Analyzing Cryptocurrency Blockchain Data - DEV Community -> images\Developing a Python Library for Analyzing Cryptocurrency Blockchain Data - DEV Community.png
+[20261120:204141] ICONA (cache): Exchange Crypto Autorizzati MiCA (CASP) | Registro ESMA -> images\Exchange Crypto Autorizzati MiCA (CASP) _ Registro ESMA.ico
+[20261120:204141] ICONA (cache): F24 -> images\F24.png
+[20261120:204141] ICONA (cache): Forex Trading with Pepperstone - Australia's Fastest Growing Forex Broker -> images\Forex Trading with Pepperstone - Australia's Fastest Growing Forex Broker.png
+[20261120:204141] ICONA (icogeneric): fulcrum compensation -> images\M0oqhi51.gif
+[20261120:204141] ICONA (cache): Get Crypto Data Using a Python API for Cryptocurrency -> images\Get Crypto Data Using a Python API for Cryptocurrency.ico
+[20261120:204141] ICONA (cache): Ghostfolio – Open Source Wealth Management Software -> images\Ghostfolio – Open Source Wealth Management Software.ico
+[20261120:204141] ICONA (icogeneric): Gilded - Crypto Payments and Accounting -> images\M0oqhi51.gif
+[20261120:204141] ICONA (icogeneric): Harvest Finance -> images\M0oqhi51.gif
+[20261120:204141] ICONA (icogeneric): holder -> images\M0oqhi51.gif
+[20261120:204141] ICONA (icogeneric): Hummingbot - the open source framework for crypto market makers - Hummingbot -> images\M0oqhi51.gif
+[20261120:204141] ICONA (icogeneric): Il risparmio tradito - il blog di Beppe Scienza -> images\M0oqhi51.gif
+[20261120:204141] ICONA (icogeneric): INV.BIZ -> images\M0oqhi51.gif
+[20261120:204141] ICONA (icogeneric): KU -> images\M0oqhi51.gif
+[20261120:204141] ICONA (icogeneric): Moon FAQ - Frequently Asked Questions - Pay with Moon -> images\M0oqhi51.gif
+[20261120:204141] ICONA (icogeneric): NASPI ALINA -> images\M0oqhi51.gif
+[20261120:204141] ICONA (icogeneric): P2PIT -> images\M0oqhi51.gif
+[20261120:204142] ICONA (icogeneric): PagineArancioBtc -> images\M0oqhi51.gif
+[20261120:204142] ICONA (cache): Platform Pricing & Features | ActiveCampaign -> images\Platform Pricing & Features _ ActiveCampaign.png
+[20261120:204142] ICONA (cache): Pricing | Merlin AI -> images\Pricing _ Merlin AI.ico
+[20261120:204142] ICONA (cache): QUICKEX -> images\QUICKEX.ico
+[20261120:204142] ICONA (cache): SimpleSwap -> images\SimpleSwap.ico
+[20261120:204142] ICONA (cache): SolCard | $SOLC Token -> images\SolCard _ $SOLC Token.ico
+[20261120:204142] ICONA (cache): The Easy Way to Earn on Blockchains— No Bridging, No Gas Tokens | DeGate Wallet -> images\The Easy Way to Earn on Blockchains— No Bridging, No Gas Tokens _ DeGate Wallet.ico
+[20261120:204142] ICONA (cache): TradeCopyFlow -> images\TradeCopyFlow.ico
+[20261120:204142] ICONA (cache): Trading Robot - La piattaforma di Algoritmica.pro -> images\Trading Robot - La piattaforma di Algoritmica.pro.ico
+[20261120:204142] ICONA (cache): WOOFi | Decentralized crypto exchange | Swap, stake, and earn | Trade perp -> images\WOOFi _ Decentralized crypto exchange _ Swap, stake, and earn _ Trade perp.ico
+[20261120:204142] ICONA (cache): WOOX -> images\WOOX.ico
+[20261120:204142] ICONA (cache): WX -> images\WX.ico
+[20261120:204142] ICONA (icogeneric): XAUT0 - Token Tether Gold Tokens, TVL, Prezzo dal vivo e Grafico, crypto | WhatToFarm -> images\M0oqhi51.gif
+[20261120:204142] ICONA (icogeneric): Xkard -> images\M0oqhi51.gif
+[20261120:204142] ICONA (cache): Yahoo-ticker-downloader · PyPI -> images\Yahoo-ticker-downloader · PyPI.ico
+[20261120:204142] ICONA (cache): ZOOMEX -> images\ZOOMEX.png
+[20261120:204142] ICONA (icogeneric): Energiasolare100 - Il Futuro dell'Energia Solare: Pannelli, Impianti e Batterie di Qualità -> images\M0oqhi51.gif
+[20261120:204142] ICONA (icogeneric): Impianti fotovoltaici Padova e Veneto | GLOBAL SOLAR -> images\M0oqhi51.gif
+[20261120:204142] ICONA (icogeneric): AlienPC -> images\M0oqhi51.gif
+[20261120:204142] ICONA (cache): Best Python Courses + Tutorials | Codecademy -> images\Best Python Courses + Tutorials _ Codecademy.ico
+[20261120:204142] ICONA (cache): Browse VBA Code Examples -> images\Browse VBA Code Examples.ico
+[20261120:204142] ICONA (cache): Code Generators, Code Validators, Object Browsers and other developers' tools -> images\Code Generators, Code Validators, Object Browsers and other developers' tools.ico
+[20261120:204142] ICONA (cache): Compiler - Goblin Tools -> images\Compiler - Goblin Tools.ico
+[20261120:204142] ICONA (cache): CustomGuide -> images\CustomGuide.ico
+[20261120:204142] ICONA (cache): DevTools -> images\DevTools.png
+[20261120:204142] ICONA (cache): DOS - Script Snippets -> images\DOS - Script Snippets.ico
+[20261120:204142] ICONA (cache): DOS - String Manipulation -> images\DOS - String Manipulation.ico
+[20261120:204142] ICONA (cache): eBooks :: Easy2Boot -> images\eBooks __ Easy2Boot.ico
+[20261120:204142] ICONA (icogeneric): How To Install and Use Docker on Debian 10 | DigitalOcean -> images\M0oqhi51.gif
+[20261120:204142] ICONA (cache): HTML_DOM -> images\HTML_DOM.ico
+[20261120:204142] ICONA (icogeneric): ndeleche/clickbot_py: Python script that simulates a click bot. It uses the pyautogui library to automate mouse movements and clicks on the screen -> images\M0oqhi51.gif
+[20261120:204142] ICONA (cache): Quickstart — Flask-RESTful 0.3.8 documentation -> images\Quickstart — Flask-RESTful 0.3.8 documentation.ico
+[20261120:204142] ICONA (icogeneric): REPLIT -> images\M0oqhi51.gif
+[20261120:204142] ICONA (cache): SDKs | Firecrawl -> images\SDKs _ Firecrawl.ico
+[20261120:204142] ICONA (cache): Top 15 Best Python REST API Frameworks (2022) | RapidAPI -> images\Top 15 Best Python REST API Frameworks (2022) _ RapidAPI.png
+[20261120:204142] ICONA (cache): 10 Open-Source Libraries for Fine-Tuning LLMs - Big Data Analytics News -> images\10 Open-Source Libraries for Fine-Tuning LLMs - Big Data Analytics News.png
+[20261120:204142] ICONA (cache): AI.HF -> images\AI.HF.ico
+[20261120:204142] ICONA (icogeneric): aiTools -> images\M0oqhi51.gif
+[20261120:204142] ICONA (icogeneric): Alternative AI per Ricerca e Documenti - Google Gemini -> images\M0oqhi51.gif
+[20261120:204143] ICONA (icogeneric): Decision Platform | Parsewise -> images\M0oqhi51.gif
+[20261120:204143] ICONA (cache): Explainable AI in Python | Build trustworthy AI systems Course | DataCamp -> images\Explainable AI in Python _ Build trustworthy AI systems Course _ DataCamp.ico
+[20261120:204143] ICONA (cache): H -> images\H.ico
+[20261120:204143] ICONA (icogeneric): LangSmith Studio - Docs by LangChain -> images\M0oqhi51.gif
+[20261120:204143] ICONA (cache): OR.COMPARE -> images\OR.COMPARE.ico
+[20261120:204143] ICONA (cache): Rizzo AI Academy - Rizzo AI Academy -> images\Rizzo AI Academy - Rizzo AI Academy.png
+[20261120:204143] ICONA (icogeneric): Unsloth Docs | Unsloth Documentation -> images\M0oqhi51.gif
+[20261120:204143] ICONA (icogeneric): 48V Bike Aluminium Cased Battery With Charger | Electric Motor Kits | Bike Engine KITS -> images\M0oqhi51.gif
+[20261120:204143] ICONA (icogeneric): Banner creazione -> images\M0oqhi51.gif
+[20261120:204143] ICONA (icogeneric): Bootstrap Code Editor -> images\M0oqhi51.gif
+[20261120:204143] ICONA (cache): Bootstrap snippets, code examples and editor -> images\Bootstrap snippets, code examples and editor.png
+[20261120:204143] ICONA (icogeneric): ChatMaker.NET - Make your own chat room -> images\M0oqhi51.gif
+[20261120:204143] ICONA (icogeneric): CMS Open Source Libero di provarli ! -> images\M0oqhi51.gif
+[20261120:204143] ICONA (cache): email: Examples — Python 3.10.6 documentation -> images\email_ Examples — Python 3.10.6 documentation.ico
+[20261120:204143] ICONA (cache): GC -> images\GC.png
+[20261120:204143] ICONA (cache): IMAP Examples for Visual Basic 6.0 -> images\IMAP Examples for Visual Basic 6.0.ico
+[20261120:204143] ICONA (cache): IONOS -> images\IONOS.ico
+[20261120:204143] ICONA (icogeneric): PHPnews.it - Corsi, guide, articoli, tutorials e news sul PHP -> images\M0oqhi51.gif
+[20261120:204143] ICONA (cache): Send automated email with the analysis results using python -> images\Send automated email with the analysis results using python.ico
+[20261120:204143] ICONA (cache): Auto difettosa: come ottenere il risarcimento danni o la sostituzione -> images\Auto difettosa_ come ottenere il risarcimento danni o la sostituzione.ico
+[20261120:204143] ICONA (cache): Battery Parts | eBay Stores -> images\Battery Parts _ eBay Stores.ico
+[20261120:204143] ICONA (cache): BluCiolli Ford and EV Service | Facebook -> images\BluCiolli Ford and EV Service _ Facebook.png
+[20261120:204143] ICONA (cache): Chi siamo - Pannelli Solari e Fotovoltaici -> images\Chi siamo - Pannelli Solari e Fotovoltaici.png
+[20261120:204143] ICONA (cache): Contatti – Reato Automotive -> images\Contatti – Reato Automotive.png
+[20261120:204143] ICONA (icogeneric): FOTOVOLTAICO LOW-COST – Il tuo portale per tutto ciò che riguarda il fotovoltaico -> images\M0oqhi51.gif
+[20261120:204143] ICONA (icogeneric): Golden Motor Lithium Iron Battery Pack with BMS/Charger – 48V/10AH – | Future eBike -> images\M0oqhi51.gif
+[20261120:204143] ICONA (icogeneric): Guida alla costruzione di una batteria al litio, di Luca Cassioli - Leggi gratis i primi capitoli - ilmiolibro.it -> images\M0oqhi51.gif
+[20261120:204143] ICONA (icogeneric): HiNelson | Attrezzatura e accessori di qualità per la nautica -> images\M0oqhi51.gif
+[20261120:204143] ICONA (cache): IBWT Reggio Emilia - Batterie Litio, Accumulo Fotovoltaico e Espansione Tesla Powerwall -> images\IBWT Reggio Emilia - Batterie Litio, Accumulo Fotovoltaico e Espansione Tesla Powerwall.ico
+[20261120:204143] ICONA (icogeneric): Il Ricambio Perfetto -> images\M0oqhi51.gif
+[20261120:204143] ICONA (cache): MANYI -> images\MANYI.ico
+[20261120:204143] ICONA (icogeneric): MARSTEK Accumulo fotovoltaico, Marstek Venus-E 3.0, AC, 5120 Wh | Inverter solare/accumulatore di energia a prezzi molto vantaggiosi | reichelt elektronik -> images\M0oqhi51.gif
+[20261120:204143] ICONA (cache): Richieste Rimborso Pedaggio -> images\Richieste Rimborso Pedaggio.png
+[20261120:204143] ICONA (icogeneric): Robinsun Assistenza -> images\M0oqhi51.gif
+[20261120:204143] ICONA (cache): Shelly EM: monitoraggio, controllo e gestione carichi prioritari e fotovoltaico -> images\Shelly EM_ monitoraggio, controllo e gestione carichi prioritari e fotovoltaico.ico
+[20261120:204143] ICONA (icogeneric): Victron Energy – Orion-Tr DC-DC Converter Isolato 24V | NauticWeb -> images\M0oqhi51.gif
+[20261120:204143] ICONA (icogeneric): Whoolt | Manutenzione Auto Elettriche e Ibride -> images\M0oqhi51.gif
+[20261120:204143] ICONA (cache): AIRCHINA -> images\AIRCHINA.ico
+[20261120:204143] ICONA (icogeneric): ALI-NORDEST -> images\M0oqhi51.gif
+[20261120:204143] ICONA (cache): Argine ciclabile canale - Cycle Routes and Map | Komoot -> images\Argine ciclabile canale - Cycle Routes and Map _ Komoot.ico
+[20261120:204143] ICONA (cache): CrociereOnline -> images\CrociereOnline.ico
+[20261120:204143] ICONA (icogeneric): Ischia primavera 2026 - Comunicati - Unisin - Falcri Gruppo Intesa Sanpaolo -> images\M0oqhi51.gif
+[20261120:204144] ICONA (cache): Lidl Viaggi - Anch'io! -> images\Lidl Viaggi - Anch'io!.ico
+[20261120:204144] ICONA (icogeneric): Noleggio bici elettriche Fano, Pesaro, Urbino -> images\M0oqhi51.gif
+[20261120:204144] ICONA (cache): Polesine -> images\Polesine.ico
+[20261120:204144] ICONA (icogeneric): Recoaro Terme -> images\M0oqhi51.gif
+[20261120:204144] ICONA (icogeneric): Travel Cloud -> images\M0oqhi51.gif
+[20261120:204144] ICONA (cache): Turismo Padova - Terme Euganee -> images\Turismo Padova - Terme Euganee.ico
+[20261120:204144] ICONA (icogeneric): Vagabondo Il sito dei Viaggiatori Indipendenti e fai da te -> images\M0oqhi51.gif
+[20261120:204144] ICONA (cache): Viaggia con noi Deal del Giorno | Groupon -> images\Viaggia con noi Deal del Giorno _ Groupon.ico
+[20261120:204144] ICONA (icogeneric): ViaMichelin -> images\M0oqhi51.gif
+[20261120:204144] ICONA (icogeneric): Ville Venete - Associazione Ville Venete -> images\M0oqhi51.gif
+[20261120:204144] ICONA (cache): WS -> images\WS.ico
+[20261120:204144] ICONA (icogeneric): BOARA -> images\M0oqhi51.gif
+[20261120:204144] ICONA (cache): Flow Launcher - Open Collective -> images\Flow Launcher - Open Collective.png
+[20261120:204144] ICONA (cache): Flow-Launcher -> images\Flow-Launcher.ico
+[20261120:204144] ICONA (icogeneric): ionos frontend -> images\M0oqhi51.gif
+[20261120:204144] ICONA (icogeneric): ionos_ntrobot -> images\M0oqhi51.gif
+[20261120:204144] ICONA (icogeneric): odysseus -> images\M0oqhi51.gif
+[20261120:204144] ICONA (cache): Portale Via: La sua chiave digitale per e-vignette e TFTP -> images\Portale Via_ La sua chiave digitale per e-vignette e TFTP.ico
+[20261120:204144] ICONA (cache): PUN -> images\PUN.ico
+[20261120:204144] ICONA (cache): Skool: Discover Communities or Create Your Own -> images\Skool_ Discover Communities or Create Your Own.ico
+[20261120:204144] ICONA (cache): WEBEC -> images\WEBEC.ico
+[20261120:204144] ICONA (icogeneric): Webmin -> images\M0oqhi51.gif
+[20261120:204144] Alias: 'P' -> 'Proton'
+[20261120:204144] Alias: 'W' -> 'Whatsapp Web'
+[20261120:204144] Alias: 'NO' -> 'Notion Dash'
+[20261120:204144] Alias: 'G' -> 'Google'
+[20261120:204144] Alias: 'GK' -> 'Google Keep'
+[20261120:204144] Alias: 'C' -> 'CoinMarketCap'
+[20261120:204144] Alias: 'CT' -> 'CoinTelegraph'
+[20261120:204144] Alias: 'AE' -> 'AliExpress'
+[20261120:204144] Alias: 'M' -> 'Meteo.It'
+[20261120:204144] Alias: 'SH' -> 'Shelly DashBoard Monitor'
+[20261120:204144] Alias: 'BS' -> 'BestShopping'
+[20261120:204144] Alias: 'I.P' -> 'ISP People'
+[20261120:204144] Alias: 'I.P' -> 'ISP People'
+[20261120:204144] Alias: 'T' -> 'Telegram'
+[20261120:204144] Alias: 'N1' -> 'NTGDSNAS 1 Synology'
+[20261120:204144] Alias: 'AGE' -> 'Agenzia Entrate'
+[20261120:204144] Alias: 'AGE.C' -> 'Agenzia Entrate: Cassetto Fiscale'
+[20261120:204144] Alias: 'ALI' -> 'ALI Intesa SanPaolo'
+[20261120:204144] Alias: 'ALI.4U' -> 'ALI Intesa SanPaolo - 4U Travel'
+[20261120:204144] Alias: 'AN.B' -> 'AlphaNode Bot'
+[20261120:204144] Alias: 'BC' -> 'BuyOn Cashback'
+[20261120:204144] Alias: 'BCB' -> 'BitCashBack'
+[20261120:204145] Alias: 'C.AI' -> 'Cloude Ai Chat'
+[20261120:204145] Alias: 'CUP' -> 'CUP Rovigo Prentoazioni'
+[20261120:204145] Alias: 'D' -> 'DuckDuckGo'
+[20261120:204145] Alias: 'DAY' -> 'Day Buoni Pasto'
+[20261120:204145] Alias: 'DE' -> 'DEFI Earn'
+[20261120:204145] Alias: 'F' -> 'Facebook'
+[20261120:204145] Alias: 'GG' -> 'Gemini'
+[20261120:204145] Alias: 'GN' -> 'Google Nootebook'
+[20261120:204145] Alias: 'GPT' -> 'ChatGpt'
+[20261120:204145] Alias: 'GSE' -> 'GSE Sito Monitor'
+[20261120:204145] Alias: 'I.H' -> 'ISP H4U'
+[20261120:204145] Alias: 'I.L' -> 'ISP Learn'
+[20261120:204145] Alias: 'I.PN' -> 'ISP POUN'
+[20261120:204145] Alias: 'I.VPN' -> 'ISP WebVpnStrong'
+[20261120:204145] Alias: 'I.W' -> 'ISP WebInterface Citrix'
+[20261120:204145] Alias: 'I.W' -> 'ISP WebInterface Citrix'
+[20261120:204145] Alias: 'INV' -> 'Investing.com'
+[20261120:204145] Alias: 'IO' -> 'IONOS Provider'
+[20261120:204145] Alias: 'IO.W' -> 'IONOS WebMin AlienUS'
+[20261120:204145] Alias: 'MBP' -> 'Meteo Boara Pisani'
+[20261120:204145] Alias: 'N' -> 'Nexo'
+[20261120:204145] Alias: 'N' -> 'Nexo'
+[20261120:204145] Alias: 'N2' -> 'NTGDSNAS 2 Synology'
+[20261120:204145] Alias: 'OR' -> 'OpenRouter'
+[20261120:204145] Alias: 'QWC' -> 'Qwen Chat'
+[20261120:204145] Alias: 'U' -> 'Umbrel Locale'
+[20261120:204145] Alias: 'U.BTC' -> 'Umbrel BTC'
+[20261120:204145] Alias: 'US' -> 'AlienUS'
+[20261120:204145] Alias: 'VDI.P' -> 'ISP VDI Produzione'
+[20261120:204145] Alias: 'VE.S' -> 'Regione Veneto Salute Pronto Soccorso'
+[20261120:204145] Alias: 'K' -> 'Kindle'
+[20261120:204145] Alias: 'KU' -> 'Kucoin'
+[20261120:204145] Alias applicati: 63 regole
+[20261120:204145] Fase 3: Generazione HTML homepage
+[20261120:204145] Fase 3: Generazione HTML homepage
+[20261120:204145] Homepage generata: G:\Il mio Drive\Progetti\pyt_pyn\bkh\bookmark_homepage.html
+[20261120:204145] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\bkh\bookmark_homepage.html
+PYT.END: BKH 20261120:204145
+END: 20261120:204145
+PYT.START: 20261118 20261120:205042
+PYT.START: BKH 20261120:205042
+[20261120:205042] START: bkh homepage
+[20261120:205042] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_full_config.json
+[20261120:205042] Fase 1: Lettura bookmark
+[20261120:205042] Fase 2: Ordinamento bookmark (mode=normal)
+[20261120:205042] Fase Icons: Associazione icone (4 voci)
+[20261120:205042] ICONA (icons config (URL)): Example -> icons\custom_example.ico
+[20261120:205042] ICONA (icogeneric): Test Site -> icons\generic.ico
+[20261120:205042] ICONA (icons config (URL)): Standalone URL -> icons\custom_standalone.ico
+[20261120:205042] Alias: 'Example' -> 'Example (Alias)'
+[20261120:205043] Alias: 'Test Site' -> 'Test Site Renamed'
+[20261120:205043] Alias applicati: 2 regole
+[20261120:205043] Fase 3: Generazione HTML homepage
+[20261120:205043] Fase 3: Generazione HTML homepage
+[20261120:205043] Homepage generata: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_test_full.html
+[20261120:205043] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_test_full.html
+PYT.END: BKH 20261120:205043
+END: 20261120:205043
+PYT.START: 20261118 20261120:205125
+PYT.START: BKH 20261120:205125
+[20261120:205125] START: bkh homepage
+[20261120:205125] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\bkh_homepage.json
+ERRORE [bkh]: File JSON G:\Il mio Drive\Progetti\pyt_pyn\bkh_homepage.json non trovato.
+PYT.END: BKH 20261120:205125
+END: 20261120:205125
+PYT.START: 20261118 20261120:205139
+PYT.START: BKH 20261120:205139
+[20261120:205139] START: bkh homepage
+[20261120:205139] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\bkh_homepage.json
+ERRORE [bkh]: File JSON G:\Il mio Drive\Progetti\pyt_pyn\bkh_homepage.json non trovato.
+PYT.END: BKH 20261120:205139
+END: 20261120:205139
+PYT.START: 20261118 20261120:205151
+PYT.START: BKH 20261120:205151
+[20261120:205151] START: bkh homepage
+[20261120:205151] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\bkh_homepage.json
+ERRORE [bkh]: File JSON G:\Il mio Drive\Progetti\pyt_pyn\bkh_homepage.json non trovato.
+PYT.END: BKH 20261120:205151
+END: 20261120:205151
+PYT.START: 20261118 20261120:205202
+PYT.START: BKH 20261120:205202
+[20261120:205202] START: bkh homepage
+[20261120:205202] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\bkh_homepage.json
+ERRORE [bkh]: File JSON G:\Il mio Drive\Progetti\pyt_pyn\bkh_homepage.json non trovato.
+PYT.END: BKH 20261120:205202
+END: 20261120:205202
+PYT.START: 20261118 20261120:205323
+PYT.START: BKH 20261120:205323
+[20261120:205323] START: bkh homepage
+[20261120:205323] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_full_config.json
+[20261120:205323] Fase 1: Lettura bookmark
+[20261120:205323] Fase 2: Ordinamento bookmark (mode=normal)
+[20261120:205323] Fase Icons: Associazione icone (4 voci)
+[20261120:205323] ICONA (icons config (URL)): Example -> icons\custom_example.ico
+[20261120:205323] ICONA (icogeneric): Test Site -> icons\generic.ico
+[20261120:205323] ICONA (icons config (URL)): Standalone URL -> icons\custom_standalone.ico
+[20261120:205323] Alias: 'Example' -> 'Example (Alias)'
+[20261120:205323] Alias: 'Test Site' -> 'Test Site Renamed'
+[20261120:205323] Alias applicati: 2 regole
+[20261120:205323] Fase 3: Generazione HTML homepage
+[20261120:205323] Fase 3: Generazione HTML homepage
+[20261120:205323] Homepage generata: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_test_full.html
+[20261120:205323] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_test_full.html
+PYT.END: BKH 20261120:205323
+END: 20261120:205323
+PYT.START: 20261118 20261120:205348
+PYT.START: BKH 20261120:205348
+[20261120:205348] START: bkh merge
+[20261120:205348] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_add.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_out.html
+[20261120:205348] Fase 1: Lettura file base G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html
+[20261120:205348] Fase 2: Lettura file da aggiungere G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_add.html
+[20261120:205348] Fase 3: Unione alberi
+[20261120:205348] Fase 4: Scrittura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_out.html
+[20261120:205348] Merge completato: 2 aggiunte, 0 rinominate
+[20261120:205348] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_out.html
+PYT.END: BKH 20261120:205348
+END: 20261120:205348
+PYT.START: 20261118 20261120:205404
+PYT.START: BKH 20261120:205404
+[20261120:205404] START: bkh delete
+[20261120:205404] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_del.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_out.html
+[20261120:205404] Fase 1: Lettura file base G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html
+[20261120:205404] Fase 2: Lettura file da eliminare G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_del.html
+[20261120:205404] Trovati 2 URL da eliminare
+[20261120:205404] Fase 3: Rimozione URL
+[20261120:205404] Fase 4: Scrittura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_out.html
+[20261120:205404] Delete completato
+[20261120:205404] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_out.html
+PYT.END: BKH 20261120:205405
+END: 20261120:205405
+PYT.START: 20261118 20261120:205422
+PYT.START: BKH 20261120:205422
+[20261120:205422] START: bkh check
+[20261120:205422] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\check_out.html
+[20261120:205422] Fase 1: Parsing file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html
+[20261120:205422] Fase 2: Verifica 3 URL unici
+[20261120:205422]   https://example.com/: FAIL (URL error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032))
+[20261120:205422]   https://test.com/: FAIL (URL error: [Errno 11001] getaddrinfo failed)
+[20261120:205423]   https://standalone.com/: OK (HEAD 200)
+[20261120:205423] Fase 3: Scrittura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\check_out.html
+[20261120:205423] Completato: 2 non accessibili su 3 totali
+[20261120:205423] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\check_out.html
+PYT.END: BKH 20261120:205423
+END: 20261120:205423
+PYT.START: 20261118 20261120:205433
+PYT.START: BKH 20261120:205433
+[20261120:205433] START: bkh order
+[20261120:205433] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_order_config.json
+[20261120:205433] Fase 1: Lettura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_cats.html
+[20261120:205433] Fase 2: Ordinamento (mode=normal)
+[20261120:205433] Fase 3: Scrittura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_ordered.html
+[20261120:205433] Ordinamento completato: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_ordered.html
+[20261120:205433] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_ordered.html
+PYT.END: BKH 20261120:205433
+END: 20261120:205433
+PYT.START: 20261118 20261120:210044
+PYT.START: BKH 20261120:210044
+[20261120:210044] START: bkh homepage
+[20261120:210044] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_full_config.json
+[20261120:210044] Fase 1: Lettura bookmark
+[20261120:210044] Fase 2: Ordinamento bookmark (mode=normal)
+[20261120:210044] Fase Icons: Associazione icone (4 voci)
+[20261120:210044] ICONA (icons config (URL)): Example -> icons\custom_example.ico
+[20261120:210044] ICONA (icogeneric): Test Site -> icons\generic.ico
+[20261120:210044] ICONA (icons config (URL)): Standalone URL -> icons\custom_standalone.ico
+[20261120:210044] Alias: 'Example' -> 'Example (Alias)'
+[20261120:210044] Alias: 'Test Site' -> 'Test Site Renamed'
+[20261120:210044] Alias applicati: 2 regole
+[20261120:210044] Fase 3: Generazione HTML homepage
+[20261120:210044] Fase 3: Generazione HTML homepage
+[20261120:210044] Homepage generata: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_test_full.html
+[20261120:210044] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_test_full.html
+PYT.END: BKH 20261120:210044
+END: 20261120:210044
+PYT.START: 20261118 20261120:210102
+PYT.START: BKH 20261120:210102
+[20261120:210102] START: bkh homepage
+[20261120:210102] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_bar_config.json
+[20261120:210102] Fase 1: Lettura bookmark
+[20261120:210102] Fase 2: Ordinamento bookmark (mode=normal)
+[20261120:210102] Fase Icons: Associazione icone (6 voci)
+[20261120:210102] ICONA (placeholder): Bar Example
+[20261120:210102] ICONA (placeholder): Bar Test
+[20261120:210103] ICONA (placeholder): Other
+[20261120:210103] ICONA (cache): Standalone URL -> icons\Standalone URL.ico
+[20261120:210103] Fase 3: Generazione HTML homepage
+[20261120:210103] Fase 3: Generazione HTML homepage
+[20261120:210103] Homepage generata: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_bar.html
+[20261120:210103] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_bar.html
+PYT.END: BKH 20261120:210103
+END: 20261120:210103
+PYT.START: 20261118 20261120:210116
+PYT.START: BKH 20261120:210116
+[20261120:210116] START: bkh homepage
+[20261120:210116] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_bar_config.json
+[20261120:210116] Fase 1: Lettura bookmark
+[20261120:210116] Fase 2: Ordinamento bookmark (mode=normal)
+[20261120:210116] Fase Icons: Associazione icone (6 voci)
+[20261120:210116] ICONA (placeholder): Bar Example
+[20261120:210116] ICONA (placeholder): Bar Test
+[20261120:210116] ICONA (placeholder): Other
+[20261120:210116] ICONA (cache): Standalone URL -> icons\Standalone URL.ico
+[20261120:210116] Fase 3: Generazione HTML homepage
+[20261120:210116] Fase 3: Generazione HTML homepage
+[20261120:210116] Homepage generata: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_bar.html
+[20261120:210116] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_bar.html
+PYT.END: BKH 20261120:210116
+END: 20261120:210116
+PYT.START: 20261118 20261120:210142
+PYT.START: BKH 20261120:210142
+[20261120:210142] START: bkh homepage
+[20261120:210142] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_bar_priority_config.json
+[20261120:210142] Fase 1: Lettura bookmark
+[20261120:210142] Fase 2: Ordinamento bookmark (mode=normal)
+[20261120:210142] Fase Icons: Associazione icone (6 voci)
+[20261120:210143] ICONA (placeholder): Bar Test
+[20261120:210143] ICONA (placeholder): Bar Example
+[20261120:210143] ICONA (placeholder): Other
+[20261120:210143] ICONA (cache): Standalone URL -> icons\Standalone URL.ico
+[20261120:210143] Fase 3: Generazione HTML homepage
+[20261120:210143] Fase 3: Generazione HTML homepage
+[20261120:210143] Homepage generata: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_bar.html
+[20261120:210143] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_bar.html
+PYT.END: BKH 20261120:210143
+END: 20261120:210143
+PYT.START: 20261118 20261120:210201
+PYT.START: BKH 20261120:210201
+[20261120:210201] START: bkh merge
+[20261120:210201] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_add.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_out.html
+[20261120:210201] Fase 1: Lettura file base G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html
+[20261120:210201] Fase 2: Lettura file da aggiungere G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_add.html
+[20261120:210201] Fase 3: Unione alberi
+[20261120:210201] Fase 4: Scrittura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_out.html
+[20261120:210201] Merge completato: 2 aggiunte, 0 rinominate
+[20261120:210201] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_out.html
+PYT.END: BKH 20261120:210201
+END: 20261120:210201
+PYT.START: 20261118 20261120:210214
+PYT.START: BKH 20261120:210214
+[20261120:210214] START: bkh delete
+[20261120:210214] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_del.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_out.html
+[20261120:210214] Fase 1: Lettura file base G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html
+[20261120:210214] Fase 2: Lettura file da eliminare G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_del.html
+[20261120:210214] Trovati 2 URL da eliminare
+[20261120:210214] Fase 3: Rimozione URL
+[20261120:210214] Fase 4: Scrittura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_out.html
+[20261120:210214] Delete completato
+[20261120:210214] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_out.html
+PYT.END: BKH 20261120:210214
+END: 20261120:210214
+PYT.START: 20261118 20261120:210224
+PYT.START: BKH 20261120:210224
+[20261120:210224] START: bkh check
+[20261120:210224] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\check_out.html
+[20261120:210224] Fase 1: Parsing file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html
+[20261120:210224] Fase 2: Verifica 3 URL unici
+[20261120:210224]   https://test.com/: FAIL (URL error: [Errno 11001] getaddrinfo failed)
+[20261120:210224]   https://example.com/: FAIL (URL error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032))
+[20261120:210225]   https://standalone.com/: OK (HEAD 200)
+[20261120:210225] Fase 3: Scrittura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\check_out.html
+[20261120:210225] Completato: 2 non accessibili su 3 totali
+[20261120:210225] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\check_out.html
+PYT.END: BKH 20261120:210225
+END: 20261120:210225
+PYT.START: 20261118 20261120:210234
+PYT.START: BKH 20261120:210234
+[20261120:210234] START: bkh order
+[20261120:210234] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_order_config.json
+[20261120:210234] Fase 1: Lettura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_cats.html
+[20261120:210234] Fase 2: Ordinamento (mode=normal)
+[20261120:210234] Fase 3: Scrittura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_ordered.html
+[20261120:210234] Ordinamento completato: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_ordered.html
+[20261120:210234] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_ordered.html
+PYT.END: BKH 20261120:210234
+END: 20261120:210234
+PYT.START: 20261118 20261120:210441
+PYT.START: BKH 20261120:210441
+[20261120:210441] START: bkh homepage
+[20261120:210441] ARGS: bkh_homepage.json
+ERRORE [bkh]: File JSON bkh_homepage.json non trovato.
+PYT.END: BKH 20261120:210441
+END: 20261120:210442
+PYT.START: 20261118 20261120:210455
+PYT.START: BKH 20261120:210455
+[20261120:210456] START: bkh homepage
+[20261120:210456] ARGS: bookmark_homepage.json
+[20261120:210456] Fase 1: Lettura bookmark
+[20261120:210456] Fase 2: Ordinamento bookmark (mode=normal)
+[20261120:210456] Fase Icons: Associazione icone (263 voci)
+[20261120:210456] ICONA (cache): P -> images\P.gif
+[20261120:210456] ICONA (cache): W -> images\W.gif
+[20261120:210456] ICONA (cache): NO -> images\NO.gif
+[20261120:210456] ICONA (cache): G -> images\G.gif
+[20261120:210456] ICONA (cache): GK -> images\GK.gif
+[20261120:210456] ICONA (cache): C -> images\C.gif
+[20261120:210456] ICONA (cache): CT -> images\CT.gif
+[20261120:210456] ICONA (cache): A -> images\A.gif
+[20261120:210456] ICONA (cache): AE -> images\AE.gif
+[20261120:210456] ICONA (cache): M -> images\M.gif
+[20261120:210456] ICONA (cache): SH -> images\SH.gif
+[20261120:210456] ICONA (cache): BS -> images\BS.gif
+[20261120:210456] ICONA (cache): I.P -> images\I.P.gif
+[20261120:210456] ICONA (cache): I.P -> images\I.P.gif
+[20261120:210456] ICONA (cache): T -> images\T.gif
+[20261120:210456] ICONA (cache): N1 -> images\N1.gif
+[20261120:210456] ICONA (cache): AGE -> images\AGE.gif
+[20261120:210456] ICONA (icogeneric): AGE.C -> images\M0oqhi51.gif
+[20261120:210456] ICONA (icogeneric): AiTools -> images\M0oqhi51.gif
+[20261120:210456] ICONA (cache): ALI -> images\ALI.gif
+[20261120:210456] ICONA (icogeneric): ALI.4U -> images\M0oqhi51.gif
+[20261120:210456] ICONA (icogeneric): AN.B -> images\M0oqhi51.gif
+[20261120:210456] ICONA (cache): BC -> images\BC.gif
+[20261120:210456] ICONA (cache): BCB -> images\BCB.gif
+[20261120:210456] ICONA (cache): BY.EU -> images\BY.EU.gif
+[20261120:210456] ICONA (cache): C.AI -> images\C.AI.gif
+[20261120:210456] ICONA (cache): CUP -> images\CUP.gif
+[20261120:210456] ICONA (cache): D -> images\D.gif
+[20261120:210456] ICONA (cache): DAY -> images\DAY.gif
+[20261120:210456] ICONA (cache): DE -> images\DE.gif
+[20261120:210456] ICONA (cache): DinamoTech -> images\DinamoTech.gif
+[20261120:210456] ICONA (cache): DS -> images\DS.gif
+[20261120:210456] ICONA (cache): F -> images\F.gif
+[20261120:210456] ICONA (cache): GC -> images\GC.gif
+[20261120:210456] ICONA (cache): GG -> images\GG.gif
+[20261120:210456] ICONA (cache): GN -> images\GN.gif
+[20261120:210457] ICONA (cache): GPT -> images\GPT.gif
+[20261120:210457] ICONA (cache): GSE -> images\GSE.gif
+[20261120:210457] ICONA (cache): Hoppscotch -> images\Hoppscotch.gif
+[20261120:210457] ICONA (icogeneric): i -> images\M0oqhi51.gif
+[20261120:210457] ICONA (cache): I.CTX -> images\I.CTX.ico
+[20261120:210457] ICONA (cache): I.H -> images\I.H.gif
+[20261120:210457] ICONA (icogeneric): I.L -> images\M0oqhi51.gif
+[20261120:210457] ICONA (icogeneric): I.PN -> images\M0oqhi51.gif
+[20261120:210457] ICONA (icogeneric): I.VPN -> images\M0oqhi51.gif
+[20261120:210457] ICONA (icogeneric): I.W -> images\M0oqhi51.gif
+[20261120:210457] ICONA (icogeneric): I.W -> images\M0oqhi51.gif
+[20261120:210457] ICONA (cache): INPS -> images\INPS.gif
+[20261120:210457] ICONA (cache): INV -> images\INV.gif
+[20261120:210457] ICONA (cache): IO -> images\IO.gif
+[20261120:210457] ICONA (icogeneric): IO.W -> images\M0oqhi51.gif
+[20261120:210457] ICONA (icogeneric): ISP -> images\M0oqhi51.gif
+[20261120:210457] ICONA (cache): IV -> images\IV.gif
+[20261120:210457] ICONA (cache): KG -> images\KG.gif
+[20261120:210457] ICONA (cache): KYCNOT.ME -> images\KYCNOT.ME.gif
+[20261120:210457] ICONA (cache): Linkedin -> images\Linkedin.gif
+[20261120:210457] ICONA (cache): M.I -> images\M.I.ico
+[20261120:210457] ICONA (cache): M.ISP -> images\M.ISP.ico
+[20261120:210457] ICONA (cache): Maps -> images\Maps.gif
+[20261120:210457] ICONA (cache): MAPY -> images\MAPY.gif
+[20261120:210457] ICONA (cache): MBP -> images\MBP.gif
+[20261120:210457] ICONA (cache): MIC -> images\MIC.gif
+[20261120:210457] ICONA (cache): N -> images\N.gif
+[20261120:210457] ICONA (cache): N -> images\N.gif
+[20261120:210457] ICONA (icogeneric): N.2 -> images\M0oqhi51.gif
+[20261120:210457] ICONA (cache): N2 -> images\N2.gif
+[20261120:210457] ICONA (icogeneric): NAS.E -> images\M0oqhi51.gif
+[20261120:210457] ICONA (cache): O -> images\O.gif
+[20261120:210457] ICONA (cache): O -> images\O.gif
+[20261120:210457] ICONA (icogeneric): OLK -> images\M0oqhi51.gif
+[20261120:210457] ICONA (cache): OR -> images\OR.gif
+[20261120:210457] ICONA (cache): QWC -> images\QWC.gif
+[20261120:210457] ICONA (cache): R -> images\R.gif
+[20261120:210457] ICONA (cache): SC -> images\SC.gif
+[20261120:210457] ICONA (icogeneric): SHOP OCTOPUS -> images\M0oqhi51.gif
+[20261120:210457] ICONA (cache): SyncThing -> images\SyncThing.gif
+[20261120:210457] ICONA (icogeneric): T.W -> images\M0oqhi51.gif
+[20261120:210457] ICONA (cache): tg -> images\tg.gif
+[20261120:210458] ICONA (icogeneric): TRADE.XYZ -> images\M0oqhi51.gif
+[20261120:210458] ICONA (cache): TrueNas -> images\TrueNas.gif
+[20261120:210458] ICONA (cache): U -> images\U.gif
+[20261120:210458] ICONA (icogeneric): U.BTC -> images\M0oqhi51.gif
+[20261120:210458] ICONA (cache): US -> images\US.gif
+[20261120:210458] ICONA (icogeneric): VDI.P -> images\M0oqhi51.gif
+[20261120:210458] ICONA (icogeneric): VE.S -> images\M0oqhi51.gif
+[20261120:210458] ICONA (cache): CONCORSI PUBBLICI -> images\CONCORSI PUBBLICI.gif
+[20261120:210458] ICONA (icogeneric): ECONS.FSP -> images\M0oqhi51.gif
+[20261120:210458] ICONA (cache): Facebook Concorsi Pubblici -> images\Facebook Concorsi Pubblici.gif
+[20261120:210458] ICONA (icogeneric): Fondi Comuni e Risparmio Gestito - SoldiOnline -> images\M0oqhi51.gif
+[20261120:210458] ICONA (icogeneric): Fondo Pensione a Contribuzione Definita del Gruppo ISP – Insediati i Nuovi Organi Collegiali | Falcri Intesa Sanpaolo -> images\M0oqhi51.gif
+[20261120:210458] ICONA (cache): Free email marketing software -> images\Free email marketing software.gif
+[20261120:210458] ICONA (icogeneric): I.UI -> images\M0oqhi51.gif
+[20261120:210458] ICONA (icogeneric): Il mio mondo eBay - coluccinig -> images\M0oqhi51.gif
+[20261120:210458] ICONA (cache): Negozi eBay - MONDO ELETTRONICO, Video, Accessori PC, Radiocomandi su eBay.it -> images\Negozi eBay - MONDO ELETTRONICO, Video, Accessori PC, Radiocomandi su eBay.it.gif
+[20261120:210458] ICONA (icogeneric): NTGCORP -> images\M0oqhi51.gif
+[20261120:210458] ICONA (cache): ntgcorp download link -> images\ntgcorp download link.ico
+[20261120:210458] ICONA (icogeneric): Olio LE MACINE Bottiglia da Cl. 75 ANNATA 2020/21. Terra Maiorum - Store -> images\M0oqhi51.gif
+[20261120:210458] ICONA (icogeneric): PACKLINK -> images\M0oqhi51.gif
+[20261120:210458] ICONA (cache): Poste Cerca -> images\Poste Cerca.gif
+[20261120:210458] ICONA (cache): aiPDF - Your AI-Powered PDF Chat App -> images\aiPDF - Your AI-Powered PDF Chat App.gif
+[20261120:210458] ICONA (icogeneric): HOAS -> images\M0oqhi51.gif
+[20261120:210458] ICONA (cache): Best 8 free & open source Virtual Desktop Infrastructure Software -> images\Best 8 free & open source Virtual Desktop Infrastructure Software.gif
+[20261120:210458] ICONA (icogeneric): Ebook su Email e Digital Marketing Gratuiti in PDF | MailUp Academy -> images\M0oqhi51.gif
+[20261120:210458] ICONA (cache): isync cSetup Guide for Google Drive accounts | Insync Help Center -> images\isync cSetup Guide for Google Drive accounts _ Insync Help Center.gif
+[20261120:210458] ICONA (cache): K -> images\K.gif
+[20261120:210458] ICONA (cache): Kingex -> images\Kingex.ico
+[20261120:210458] ICONA (icogeneric): ntgpx - Proxmox Virtual Environment -> images\M0oqhi51.gif
+[20261120:210458] ICONA (icogeneric): AE.CASSETTO -> images\M0oqhi51.gif
+[20261120:210458] ICONA (cache): aiesec.org -> images\aiesec.org.gif
+[20261120:210458] ICONA (cache): Algoritmica - Trading systems automatici, formazione IT finanza quantitativa -> images\Algoritmica - Trading systems automatici, formazione IT finanza quantitativa.gif
+[20261120:210458] ICONA (icogeneric): APX.DEX -> images\M0oqhi51.gif
+[20261120:210458] ICONA (icogeneric): Balancer -> images\M0oqhi51.gif
+[20261120:210458] ICONA (icogeneric): Banca Fineco: Conti, carte, investimenti e trading - Fineco -> images\M0oqhi51.gif
+[20261120:210458] ICONA (cache): BuyOn: Cashback dai tuoi acquisti online -> images\BuyOn_ Cashback dai tuoi acquisti online.gif
+[20261120:210458] ICONA (cache): CGK -> images\CGK.gif
+[20261120:210458] ICONA (cache): CGL -> images\CGL.gif
+[20261120:210458] ICONA (cache): CIAOELSA -> images\CIAOELSA.gif
+[20261120:210458] ICONA (cache): COINGLASS -> images\COINGLASS.gif
+[20261120:210458] ICONA (icogeneric): COINTELEGRAPH -> images\M0oqhi51.gif
+[20261120:210458] ICONA (cache): Comprare criptovalute | Carta di credito, bonifico istantaneo -> images\Comprare criptovalute _ Carta di credito, bonifico istantaneo.ico
+[20261120:210459] ICONA (cache): CROWLEND MACLEAR -> images\CROWLEND MACLEAR.gif
+[20261120:210459] ICONA (icogeneric): Crypto Debit Card -> images\M0oqhi51.gif
+[20261120:210459] ICONA (cache): Cryptocurrency Portfolio Tracker with Python | Medium -> images\Cryptocurrency Portfolio Tracker with Python _ Medium.gif
+[20261120:210459] ICONA (icogeneric): Daily Crypto News, Insights & Market Analysis | TimesCrypto -> images\M0oqhi51.gif
+[20261120:210459] ICONA (cache): Dashboard - Trading Lab -> images\Dashboard - Trading Lab.gif
+[20261120:210459] ICONA (icogeneric): DECRYPTO Oltre la finanza tradizionale – Investimenti in Bitcoin, Crypto, Digital Asset -> images\M0oqhi51.gif
+[20261120:210459] ICONA (cache): DeFi crypto trading bot: Features, Benefits & Top 7 Contenders -> images\DeFi crypto trading bot_ Features, Benefits & Top 7 Contenders.ico
+[20261120:210459] ICONA (cache): DEFI.Euler -> images\DEFI.Euler.ico
+[20261120:210459] ICONA (icogeneric): defi.ita -> images\M0oqhi51.gif
+[20261120:210459] ICONA (cache): DETRAZIONI -> images\DETRAZIONI.gif
+[20261120:210459] ICONA (cache): Developing a Python Library for Analyzing Cryptocurrency Blockchain Data - DEV Community -> images\Developing a Python Library for Analyzing Cryptocurrency Blockchain Data - DEV Community.gif
+[20261120:210459] ICONA (cache): Exchange Crypto Autorizzati MiCA (CASP) | Registro ESMA -> images\Exchange Crypto Autorizzati MiCA (CASP) _ Registro ESMA.ico
+[20261120:210459] ICONA (cache): F24 -> images\F24.gif
+[20261120:210459] ICONA (cache): Forex Trading with Pepperstone - Australia's Fastest Growing Forex Broker -> images\Forex Trading with Pepperstone - Australia's Fastest Growing Forex Broker.gif
+[20261120:210459] ICONA (icogeneric): fulcrum compensation -> images\M0oqhi51.gif
+[20261120:210459] ICONA (cache): Get Crypto Data Using a Python API for Cryptocurrency -> images\Get Crypto Data Using a Python API for Cryptocurrency.gif
+[20261120:210459] ICONA (cache): Ghostfolio – Open Source Wealth Management Software -> images\Ghostfolio – Open Source Wealth Management Software.gif
+[20261120:210459] ICONA (icogeneric): Gilded - Crypto Payments and Accounting -> images\M0oqhi51.gif
+[20261120:210459] ICONA (icogeneric): Harvest Finance -> images\M0oqhi51.gif
+[20261120:210459] ICONA (icogeneric): holder -> images\M0oqhi51.gif
+[20261120:210459] ICONA (icogeneric): Hummingbot - the open source framework for crypto market makers - Hummingbot -> images\M0oqhi51.gif
+[20261120:210459] ICONA (icogeneric): Il risparmio tradito - il blog di Beppe Scienza -> images\M0oqhi51.gif
+[20261120:210459] ICONA (icogeneric): INV.BIZ -> images\M0oqhi51.gif
+[20261120:210459] ICONA (icogeneric): KU -> images\M0oqhi51.gif
+[20261120:210459] ICONA (icogeneric): Moon FAQ - Frequently Asked Questions - Pay with Moon -> images\M0oqhi51.gif
+[20261120:210459] ICONA (icogeneric): NASPI ALINA -> images\M0oqhi51.gif
+[20261120:210459] ICONA (icogeneric): P2PIT -> images\M0oqhi51.gif
+[20261120:210459] ICONA (icogeneric): PagineArancioBtc -> images\M0oqhi51.gif
+[20261120:210459] ICONA (cache): Platform Pricing & Features | ActiveCampaign -> images\Platform Pricing & Features _ ActiveCampaign.gif
+[20261120:210459] ICONA (cache): Pricing | Merlin AI -> images\Pricing _ Merlin AI.gif
+[20261120:210459] ICONA (cache): QUICKEX -> images\QUICKEX.gif
+[20261120:210459] ICONA (cache): SimpleSwap -> images\SimpleSwap.gif
+[20261120:210459] ICONA (cache): SolCard | $SOLC Token -> images\SolCard _ $SOLC Token.gif
+[20261120:210459] ICONA (cache): The Easy Way to Earn on Blockchains— No Bridging, No Gas Tokens | DeGate Wallet -> images\The Easy Way to Earn on Blockchains— No Bridging, No Gas Tokens _ DeGate Wallet.gif
+[20261120:210459] ICONA (cache): TradeCopyFlow -> images\TradeCopyFlow.gif
+[20261120:210459] ICONA (cache): Trading Robot - La piattaforma di Algoritmica.pro -> images\Trading Robot - La piattaforma di Algoritmica.pro.gif
+[20261120:210459] ICONA (cache): WOOFi | Decentralized crypto exchange | Swap, stake, and earn | Trade perp -> images\WOOFi _ Decentralized crypto exchange _ Swap, stake, and earn _ Trade perp.ico
+[20261120:210459] ICONA (cache): WOOX -> images\WOOX.gif
+[20261120:210459] ICONA (cache): WX -> images\WX.gif
+[20261120:210459] ICONA (icogeneric): XAUT0 - Token Tether Gold Tokens, TVL, Prezzo dal vivo e Grafico, crypto | WhatToFarm -> images\M0oqhi51.gif
+[20261120:210459] ICONA (icogeneric): Xkard -> images\M0oqhi51.gif
+[20261120:210459] ICONA (cache): Yahoo-ticker-downloader · PyPI -> images\Yahoo-ticker-downloader · PyPI.gif
+[20261120:210459] ICONA (cache): ZOOMEX -> images\ZOOMEX.gif
+[20261120:210500] ICONA (icogeneric): Energiasolare100 - Il Futuro dell'Energia Solare: Pannelli, Impianti e Batterie di Qualità -> images\M0oqhi51.gif
+[20261120:210500] ICONA (icogeneric): Impianti fotovoltaici Padova e Veneto | GLOBAL SOLAR -> images\M0oqhi51.gif
+[20261120:210500] ICONA (icogeneric): AlienPC -> images\M0oqhi51.gif
+[20261120:210500] ICONA (cache): Best Python Courses + Tutorials | Codecademy -> images\Best Python Courses + Tutorials _ Codecademy.gif
+[20261120:210500] ICONA (cache): Browse VBA Code Examples -> images\Browse VBA Code Examples.ico
+[20261120:210500] ICONA (cache): Code Generators, Code Validators, Object Browsers and other developers' tools -> images\Code Generators, Code Validators, Object Browsers and other developers' tools.gif
+[20261120:210500] ICONA (cache): Compiler - Goblin Tools -> images\Compiler - Goblin Tools.gif
+[20261120:210500] ICONA (cache): CustomGuide -> images\CustomGuide.gif
+[20261120:210500] ICONA (cache): DevTools -> images\DevTools.gif
+[20261120:210500] ICONA (cache): DOS - Script Snippets -> images\DOS - Script Snippets.gif
+[20261120:210500] ICONA (cache): DOS - String Manipulation -> images\DOS - String Manipulation.gif
+[20261120:210500] ICONA (cache): eBooks :: Easy2Boot -> images\eBooks __ Easy2Boot.ico
+[20261120:210500] ICONA (icogeneric): How To Install and Use Docker on Debian 10 | DigitalOcean -> images\M0oqhi51.gif
+[20261120:210500] ICONA (cache): HTML_DOM -> images\HTML_DOM.gif
+[20261120:210500] ICONA (icogeneric): ndeleche/clickbot_py: Python script that simulates a click bot. It uses the pyautogui library to automate mouse movements and clicks on the screen -> images\M0oqhi51.gif
+[20261120:210500] ICONA (cache): Quickstart — Flask-RESTful 0.3.8 documentation -> images\Quickstart — Flask-RESTful 0.3.8 documentation.gif
+[20261120:210500] ICONA (icogeneric): REPLIT -> images\M0oqhi51.gif
+[20261120:210500] ICONA (cache): SDKs | Firecrawl -> images\SDKs _ Firecrawl.gif
+[20261120:210500] ICONA (cache): Top 15 Best Python REST API Frameworks (2022) | RapidAPI -> images\Top 15 Best Python REST API Frameworks (2022) _ RapidAPI.gif
+[20261120:210500] ICONA (cache): 10 Open-Source Libraries for Fine-Tuning LLMs - Big Data Analytics News -> images\10 Open-Source Libraries for Fine-Tuning LLMs - Big Data Analytics News.gif
+[20261120:210500] ICONA (cache): AI.HF -> images\AI.HF.gif
+[20261120:210500] ICONA (icogeneric): aiTools -> images\M0oqhi51.gif
+[20261120:210500] ICONA (icogeneric): Alternative AI per Ricerca e Documenti - Google Gemini -> images\M0oqhi51.gif
+[20261120:210500] ICONA (icogeneric): Decision Platform | Parsewise -> images\M0oqhi51.gif
+[20261120:210500] ICONA (cache): Explainable AI in Python | Build trustworthy AI systems Course | DataCamp -> images\Explainable AI in Python _ Build trustworthy AI systems Course _ DataCamp.gif
+[20261120:210500] ICONA (cache): H -> images\H.gif
+[20261120:210500] ICONA (icogeneric): LangSmith Studio - Docs by LangChain -> images\M0oqhi51.gif
+[20261120:210500] ICONA (cache): OR.COMPARE -> images\OR.COMPARE.gif
+[20261120:210500] ICONA (cache): Rizzo AI Academy - Rizzo AI Academy -> images\Rizzo AI Academy - Rizzo AI Academy.gif
+[20261120:210500] ICONA (icogeneric): Unsloth Docs | Unsloth Documentation -> images\M0oqhi51.gif
+[20261120:210500] ICONA (icogeneric): 48V Bike Aluminium Cased Battery With Charger | Electric Motor Kits | Bike Engine KITS -> images\M0oqhi51.gif
+[20261120:210500] ICONA (icogeneric): Banner creazione -> images\M0oqhi51.gif
+[20261120:210500] ICONA (icogeneric): Bootstrap Code Editor -> images\M0oqhi51.gif
+[20261120:210500] ICONA (cache): Bootstrap snippets, code examples and editor -> images\Bootstrap snippets, code examples and editor.gif
+[20261120:210500] ICONA (icogeneric): ChatMaker.NET - Make your own chat room -> images\M0oqhi51.gif
+[20261120:210500] ICONA (icogeneric): CMS Open Source Libero di provarli ! -> images\M0oqhi51.gif
+[20261120:210500] ICONA (cache): email: Examples — Python 3.10.6 documentation -> images\email_ Examples — Python 3.10.6 documentation.gif
+[20261120:210500] ICONA (cache): GC -> images\GC.gif
+[20261120:210500] ICONA (cache): IMAP Examples for Visual Basic 6.0 -> images\IMAP Examples for Visual Basic 6.0.gif
+[20261120:210500] ICONA (cache): IONOS -> images\IONOS.gif
+[20261120:210500] ICONA (icogeneric): PHPnews.it - Corsi, guide, articoli, tutorials e news sul PHP -> images\M0oqhi51.gif
+[20261120:210501] ICONA (cache): Send automated email with the analysis results using python -> images\Send automated email with the analysis results using python.gif
+[20261120:210501] ICONA (cache): Auto difettosa: come ottenere il risarcimento danni o la sostituzione -> images\Auto difettosa_ come ottenere il risarcimento danni o la sostituzione.gif
+[20261120:210501] ICONA (cache): Battery Parts | eBay Stores -> images\Battery Parts _ eBay Stores.gif
+[20261120:210501] ICONA (cache): BluCiolli Ford and EV Service | Facebook -> images\BluCiolli Ford and EV Service _ Facebook.gif
+[20261120:210501] ICONA (cache): Chi siamo - Pannelli Solari e Fotovoltaici -> images\Chi siamo - Pannelli Solari e Fotovoltaici.gif
+[20261120:210501] ICONA (cache): Contatti – Reato Automotive -> images\Contatti – Reato Automotive.gif
+[20261120:210501] ICONA (icogeneric): FOTOVOLTAICO LOW-COST – Il tuo portale per tutto ciò che riguarda il fotovoltaico -> images\M0oqhi51.gif
+[20261120:210501] ICONA (icogeneric): Golden Motor Lithium Iron Battery Pack with BMS/Charger – 48V/10AH – | Future eBike -> images\M0oqhi51.gif
+[20261120:210501] ICONA (icogeneric): Guida alla costruzione di una batteria al litio, di Luca Cassioli - Leggi gratis i primi capitoli - ilmiolibro.it -> images\M0oqhi51.gif
+[20261120:210501] ICONA (icogeneric): HiNelson | Attrezzatura e accessori di qualità per la nautica -> images\M0oqhi51.gif
+[20261120:210501] ICONA (cache): IBWT Reggio Emilia - Batterie Litio, Accumulo Fotovoltaico e Espansione Tesla Powerwall -> images\IBWT Reggio Emilia - Batterie Litio, Accumulo Fotovoltaico e Espansione Tesla Powerwall.gif
+[20261120:210501] ICONA (icogeneric): Il Ricambio Perfetto -> images\M0oqhi51.gif
+[20261120:210501] ICONA (cache): MANYI -> images\MANYI.ico
+[20261120:210501] ICONA (icogeneric): MARSTEK Accumulo fotovoltaico, Marstek Venus-E 3.0, AC, 5120 Wh | Inverter solare/accumulatore di energia a prezzi molto vantaggiosi | reichelt elektronik -> images\M0oqhi51.gif
+[20261120:210501] ICONA (cache): Richieste Rimborso Pedaggio -> images\Richieste Rimborso Pedaggio.gif
+[20261120:210501] ICONA (icogeneric): Robinsun Assistenza -> images\M0oqhi51.gif
+[20261120:210501] ICONA (cache): Shelly EM: monitoraggio, controllo e gestione carichi prioritari e fotovoltaico -> images\Shelly EM_ monitoraggio, controllo e gestione carichi prioritari e fotovoltaico.gif
+[20261120:210501] ICONA (icogeneric): Victron Energy – Orion-Tr DC-DC Converter Isolato 24V | NauticWeb -> images\M0oqhi51.gif
+[20261120:210501] ICONA (icogeneric): Whoolt | Manutenzione Auto Elettriche e Ibride -> images\M0oqhi51.gif
+[20261120:210501] ICONA (cache): AIRCHINA -> images\AIRCHINA.ico
+[20261120:210501] ICONA (icogeneric): ALI-NORDEST -> images\M0oqhi51.gif
+[20261120:210501] ICONA (cache): Argine ciclabile canale - Cycle Routes and Map | Komoot -> images\Argine ciclabile canale - Cycle Routes and Map _ Komoot.gif
+[20261120:210501] ICONA (cache): CrociereOnline -> images\CrociereOnline.gif
+[20261120:210501] ICONA (icogeneric): Ischia primavera 2026 - Comunicati - Unisin - Falcri Gruppo Intesa Sanpaolo -> images\M0oqhi51.gif
+[20261120:210501] ICONA (cache): Lidl Viaggi - Anch'io! -> images\Lidl Viaggi - Anch'io!.gif
+[20261120:210501] ICONA (icogeneric): Noleggio bici elettriche Fano, Pesaro, Urbino -> images\M0oqhi51.gif
+[20261120:210501] ICONA (cache): Polesine -> images\Polesine.gif
+[20261120:210501] ICONA (icogeneric): Recoaro Terme -> images\M0oqhi51.gif
+[20261120:210501] ICONA (icogeneric): Travel Cloud -> images\M0oqhi51.gif
+[20261120:210501] ICONA (cache): Turismo Padova - Terme Euganee -> images\Turismo Padova - Terme Euganee.gif
+[20261120:210501] ICONA (icogeneric): Vagabondo Il sito dei Viaggiatori Indipendenti e fai da te -> images\M0oqhi51.gif
+[20261120:210501] ICONA (cache): Viaggia con noi Deal del Giorno | Groupon -> images\Viaggia con noi Deal del Giorno _ Groupon.gif
+[20261120:210501] ICONA (icogeneric): ViaMichelin -> images\M0oqhi51.gif
+[20261120:210501] ICONA (icogeneric): Ville Venete - Associazione Ville Venete -> images\M0oqhi51.gif
+[20261120:210501] ICONA (cache): WS -> images\WS.gif
+[20261120:210501] ICONA (icogeneric): BOARA -> images\M0oqhi51.gif
+[20261120:210501] ICONA (cache): Flow Launcher - Open Collective -> images\Flow Launcher - Open Collective.gif
+[20261120:210501] ICONA (cache): Flow-Launcher -> images\Flow-Launcher.gif
+[20261120:210501] ICONA (icogeneric): ionos frontend -> images\M0oqhi51.gif
+[20261120:210501] ICONA (icogeneric): ionos_ntrobot -> images\M0oqhi51.gif
+[20261120:210501] ICONA (icogeneric): odysseus -> images\M0oqhi51.gif
+[20261120:210501] ICONA (cache): Portale Via: La sua chiave digitale per e-vignette e TFTP -> images\Portale Via_ La sua chiave digitale per e-vignette e TFTP.ico
+[20261120:210502] ICONA (cache): PUN -> images\PUN.gif
+[20261120:210502] ICONA (cache): Skool: Discover Communities or Create Your Own -> images\Skool_ Discover Communities or Create Your Own.gif
+[20261120:210502] ICONA (cache): WEBEC -> images\WEBEC.gif
+[20261120:210502] ICONA (icogeneric): Webmin -> images\M0oqhi51.gif
+[20261120:210502] Alias: 'P' -> 'Proton'
+[20261120:210502] Alias: 'W' -> 'Whatsapp Web'
+[20261120:210502] Alias: 'NO' -> 'Notion Dash'
+[20261120:210502] Alias: 'G' -> 'Google'
+[20261120:210502] Alias: 'GK' -> 'Google Keep'
+[20261120:210502] Alias: 'C' -> 'CoinMarketCap'
+[20261120:210502] Alias: 'CT' -> 'CoinTelegraph'
+[20261120:210502] Alias: 'AE' -> 'AliExpress'
+[20261120:210502] Alias: 'M' -> 'Meteo.It'
+[20261120:210502] Alias: 'SH' -> 'Shelly DashBoard Monitor'
+[20261120:210502] Alias: 'BS' -> 'BestShopping'
+[20261120:210502] Alias: 'I.P' -> 'ISP People'
+[20261120:210502] Alias: 'I.P' -> 'ISP People'
+[20261120:210502] Alias: 'T' -> 'Telegram'
+[20261120:210502] Alias: 'N1' -> 'NTGDSNAS 1 Synology'
+[20261120:210502] Alias: 'AGE' -> 'Agenzia Entrate'
+[20261120:210502] Alias: 'AGE.C' -> 'Agenzia Entrate: Cassetto Fiscale'
+[20261120:210502] Alias: 'ALI' -> 'ALI Intesa SanPaolo'
+[20261120:210502] Alias: 'ALI.4U' -> 'ALI Intesa SanPaolo - 4U Travel'
+[20261120:210502] Alias: 'AN.B' -> 'AlphaNode Bot'
+[20261120:210502] Alias: 'BC' -> 'BuyOn Cashback'
+[20261120:210502] Alias: 'BCB' -> 'BitCashBack'
+[20261120:210502] Alias: 'C.AI' -> 'Cloude Ai Chat'
+[20261120:210502] Alias: 'CUP' -> 'CUP Rovigo Prentoazioni'
+[20261120:210502] Alias: 'D' -> 'DuckDuckGo'
+[20261120:210502] Alias: 'DAY' -> 'Day Buoni Pasto'
+[20261120:210502] Alias: 'DE' -> 'DEFI Earn'
+[20261120:210502] Alias: 'F' -> 'Facebook'
+[20261120:210502] Alias: 'GG' -> 'Gemini'
+[20261120:210502] Alias: 'GN' -> 'Google Nootebook'
+[20261120:210502] Alias: 'GPT' -> 'ChatGpt'
+[20261120:210502] Alias: 'GSE' -> 'GSE Sito Monitor'
+[20261120:210502] Alias: 'I.H' -> 'ISP H4U'
+[20261120:210502] Alias: 'I.L' -> 'ISP Learn'
+[20261120:210502] Alias: 'I.PN' -> 'ISP POUN'
+[20261120:210502] Alias: 'I.VPN' -> 'ISP WebVpnStrong'
+[20261120:210502] Alias: 'I.W' -> 'ISP WebInterface Citrix'
+[20261120:210502] Alias: 'I.W' -> 'ISP WebInterface Citrix'
+[20261120:210503] Alias: 'INV' -> 'Investing.com'
+[20261120:210503] Alias: 'IO' -> 'IONOS Provider'
+[20261120:210503] Alias: 'IO.W' -> 'IONOS WebMin AlienUS'
+[20261120:210503] Alias: 'MBP' -> 'Meteo Boara Pisani'
+[20261120:210503] Alias: 'N' -> 'Nexo'
+[20261120:210503] Alias: 'N' -> 'Nexo'
+[20261120:210503] Alias: 'N2' -> 'NTGDSNAS 2 Synology'
+[20261120:210503] Alias: 'OR' -> 'OpenRouter'
+[20261120:210503] Alias: 'QWC' -> 'Qwen Chat'
+[20261120:210503] Alias: 'U' -> 'Umbrel Locale'
+[20261120:210503] Alias: 'U.BTC' -> 'Umbrel BTC'
+[20261120:210503] Alias: 'US' -> 'AlienUS'
+[20261120:210503] Alias: 'VDI.P' -> 'ISP VDI Produzione'
+[20261120:210503] Alias: 'VE.S' -> 'Regione Veneto Salute Pronto Soccorso'
+[20261120:210503] Alias: 'K' -> 'Kindle'
+[20261120:210503] Alias: 'KU' -> 'Kucoin'
+[20261120:210503] Alias applicati: 63 regole
+[20261120:210503] Fase 3: Generazione HTML homepage
+[20261120:210503] Fase 3: Generazione HTML homepage
+[20261120:210503] Homepage generata: G:\Il mio Drive\Progetti\pyt_pyn\bkh\bookmark_homepage.html
+[20261120:210503] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\bkh\bookmark_homepage.html
+PYT.END: BKH 20261120:210503
+END: 20261120:210503
+PYT.START: 20261125 20261125:105005
+PYT.START: OCODE 20261125:105005
+ERRORE [ocode]: Sintassi errata. Uso: ocode models <file.html>
+PYT.END: OCODE 20261125:105005
+END: 20261125:105005
+PYT.START: 20261125 20261125:105007
+PYT.START: OCODE 20261125:105007
+ERRORE [ocode]: Sintassi errata. Uso: ocode models <file.html>
+PYT.END: OCODE 20261125:105007
+END: 20261125:105007
+PYT.START: 20261125 20261125:105008
+PYT.START: OCODE 20261125:105008
+[20261125:105008] Fase 1: Lettura catalogo modelli models.dev
+[20261125:105009] Fase 2: Generazione tabella HTML
+[20261125:105009] Fase 3: Scrittura file HTML out.html
+File HTML generato con successo: out.html
+PYT.END: OCODE 20261125:105009
+END: 20261125:105009
+PYT.START: 20261125 20261125:105103
+END: 20261125:105103
+PYT.START: 20261125 20261125:110238
+PYT.START: OCODE 20261125:110238
+[20261125:110238] Fase 1: Lettura catalogo modelli models.dev
+[20261125:110239] Fase 2: Generazione tabella HTML
+[20261125:110240] Fase 3: Scrittura file HTML opencode_models.html
+File HTML generato con successo: opencode_models.html
+PYT.END: OCODE 20261125:110240
+END: 20261125:110240
+PYT.START: 20261125 20261125:110807
+PYT.START: OCODE 20261125:110807
+ERRORE [ocode]: Syntax error. Usage: ocode models <file.html>
+PYT.END: OCODE 20261125:110807
+END: 20261125:110807
+PYT.START: 20261125 20261125:110809
+END: 20261125:110809
+PYT.START: 20261125 20261125:112932
+END: 20261125:112932
+PYT.START: 20261125 20261125:113030
+PYT.START: DISK.CHECK 20261125:113030
+[20261125:113031] Fase 1: Lettura spazio totale disco e spazio libero
+[20261125:113031] Fase 2: Lettura spazio occupato per ogni singola cartella
+  $Recycle.Bin: 0.00 GB
+  $SysReset: 0.03 GB
+  $Windows.~WS: 0.00 GB
+  $WinREAgent: 0.00 GB
+  AMD: 0.12 GB
+  Applic: 0.35 GB
+  Boot: 0.02 GB
+  Config.Msi: 0.00 GB
+  Dist: 0.82 GB
+  Documents and Settings: 0.00 GB
+  drived: 24.53 GB
+  ESD: 0.00 GB
+  inetpub: 0.00 GB
+  Intel: 0.00 GB
+  LJP1100_P1560_P1600_Full_Solution: 0.27 GB
+  Logs: 0.00 GB
+  OneDrive: 0.29 GB
+  OneDriveBusiness: 0.62 GB
+  OneDriveTemp: 0.00 GB
+  PerfLogs: 0.00 GB
+  Podman: 0.00 GB
+  Program Files: 16.22 GB
+  Program Files (x86): 17.07 GB
+  ProgramData: 4.58 GB
+  Programmi: 0.00 GB
+  Recovery: 0.00 GB
+  selenium: 0.22 GB
+  seleniumbasic: 0.04 GB
+  Startup: 0.00 GB
+  Store: 0.24 GB
+  System Volume Information: 0.00 GB
+  Temp: 0.00 GB
+  Users: 130.78 GB
+  Windows: 34.67 GB
+[20261125:114003] Fase 3: Genera report
+[20261125:114003] Fase 4: Check occupazione rispetto a percentuale warning (90.0%)
+PYT.END: DISK.CHECK 20261125:114003
+END: 20261125:114003
+PYT.START: 20261126 20261128:223636
+PYT.START: BKH 20261128:223636
+[20261128:223637] START: bkh export
+[20261128:223637] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\bkh\bookmark_homepage.html
+[20261128:223637] Fase 1: Ricerca file Bookmarks di Chrome
+[20261128:223637] Trovato: C:\Users\Utente\AppData\Local\Google\Chrome\User Data\Default\Bookmarks
+[20261128:223637] Fase 2: Conversione JSON Chrome in albero bookmark
+[20261128:223637] Fase 3: Scrittura file HTML G:\Il mio Drive\Progetti\pyt_pyn\bkh\bookmark_homepage.html
+[20261128:223637] Export completato: G:\Il mio Drive\Progetti\pyt_pyn\bkh\bookmark_homepage.html
+[20261128:223637] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\bkh\bookmark_homepage.html
+PYT.END: BKH 20261128:223637
+END: 20261128:223637
+PYT.START: 20261126 20261128:224543
+PYT.START: BKH 20261128:224543
+[20261128:224543] START: bkh homepage
+[20261128:224543] ARGS: C:\Users\Utente\AppData\Local\Temp\bkh_homepage_temp.json
+ERRORE [bkh]: Invalid \escape: line 3 column 23 (char 40)
+PYT.END: BKH 20261128:224543
+END: 20261128:224543
+PYT.START: 20261126 20261128:224651
+PYT.START: BKH 20261128:224651
+[20261128:224651] START: bkh homepage
+[20261128:224651] ARGS: C:\Users\Utente\AppData\Local\Temp\bkh_homepage_temp.json
+[20261128:224651] Fase 1: Lettura bookmark
+[20261128:224653] Fase 2: Ordinamento bookmark (mode=normal)
+[20261128:224653] Fase Icons: Associazione icone (80 voci)
+[20261128:224653] ICONA (cache): A -> images\A.gif
+[20261128:224653] ICONA (placeholder): AA
+[20261128:224653] ICONA (placeholder): ABOT
+[20261128:224653] ICONA (placeholder): ABOT.B
+[20261128:224653] ICONA (cache): AE -> images\AE.gif
+[20261128:224653] ICONA (placeholder): AF
+[20261128:224653] ICONA (placeholder): BI
+[20261128:224653] ICONA (placeholder): BM
+[20261128:224653] ICONA (placeholder): BU
+[20261128:224653] ICONA (placeholder): BX
+[20261128:224653] ICONA (placeholder): BYX
+[20261128:224653] ICONA (cache): C -> images\C.gif
+[20261128:224653] ICONA (cache): C -> images\C.gif
+[20261128:224654] ICONA (placeholder): CF
+[20261128:224654] ICONA (placeholder): CR
+[20261128:224654] ICONA (cache): CT -> images\CT.gif
+[20261128:224654] ICONA (cache): D -> images\D.gif
+[20261128:224654] ICONA (placeholder): DE.FI
+[20261128:224654] ICONA (placeholder): DEFISAVER
+[20261128:224654] ICONA (placeholder): DL
+[20261128:224654] ICONA (placeholder): EFI
+[20261128:224654] ICONA (placeholder): ETF
+[20261128:224654] ICONA (placeholder): GMX
+[20261128:224654] ICONA (placeholder): GX
+[20261128:224654] ICONA (cache): H -> images\H.gif
+[20261128:224654] ICONA (placeholder): http://bybit.eu/
+[20261128:224654] ICONA (placeholder): https://pancakeswap.finance/swap
+[20261128:224654] ICONA (placeholder): JU
+[20261128:224654] ICONA (placeholder): KF
+[20261128:224654] ICONA (placeholder): KN
+[20261128:224654] ICONA (cache): M -> images\M.gif
+[20261128:224654] ICONA (placeholder): MW
+[20261128:224654] ICONA (cache): N -> images\N.gif
+[20261128:224654] ICONA (placeholder): NATIVESWAP
+[20261128:224654] ICONA (placeholder): NP
+[20261128:224654] ICONA (cache): P -> images\P.gif
+[20261128:224654] ICONA (placeholder): PCAKE.ALP
+[20261128:224654] ICONA (placeholder): PX
+[20261128:224654] ICONA (cache): R -> images\R.gif
+[20261128:224654] ICONA (placeholder): RY
+[20261128:224654] ICONA (cache): SC -> images\SC.gif
+[20261128:224654] ICONA (cache): SIMPLESWAP -> images\SIMPLESWAP.gif
+[20261128:224654] ICONA (placeholder): SP
+[20261128:224655] ICONA (placeholder): ThorSwap
+[20261128:224655] ICONA (cache): U -> images\U.gif
+[20261128:224655] ICONA (placeholder): WU
+[20261128:224655] ICONA (placeholder): (2) Radiant Capital su X: "REMEDIATION PORTAL (PHASE I) IS NOW LIVE! The wait is over; affected depositors can now verify their eligibility and remediation amounts directly through the new view-only portal. No wallet connection required. Simply enter your wallet address to review: • Deposits, loans, https://t.co/87ToKt7LIF" / X
+[20261128:224655] ICONA (cache): B -> images\B.gif
+[20261128:224655] ICONA (placeholder): DZ
+[20261128:224655] ICONA (placeholder): Rysk | Earn upfront on your crypto
+[20261128:224655] ICONA (cache): W -> images\W.gif
+[20261128:224655] ICONA (placeholder): 1I
+[20261128:224655] ICONA (placeholder): ab
+[20261128:224655] ICONA (cache): B -> images\B.gif
+[20261128:224655] ICONA (placeholder): BF
+[20261128:224655] ICONA (placeholder): BloFin Bot SOL
+[20261128:224655] ICONA (placeholder): Buy and Swap Stablecoins - Earn interest | Angle App
+[20261128:224655] ICONA (placeholder): dexs
+[20261128:224655] ICONA (placeholder): DEXSCR 0x4d46fd80cb575b225ca46f0ae3a6efda0e7ad6b3 - Portfolio - DEX Screener
+[20261128:224655] ICONA (placeholder): GATE TICKETS
+[20261128:224655] ICONA (placeholder): https://www.asterdex.com/en
+[20261128:224655] ICONA (cache): K -> images\K.gif
+[20261128:224655] ICONA (placeholder): KAM
+[20261128:224655] ICONA (placeholder): KIN
+[20261128:224655] ICONA (placeholder): LD
+[20261128:224655] ICONA (placeholder): Mean Finance
+[20261128:224655] ICONA (placeholder): MX
+[20261128:224655] ICONA (placeholder): Radiant Remediation
+[20261128:224655] ICONA (placeholder): Radiant Remediation Radpie
+[20261128:224655] ICONA (placeholder): Remediation Portal | Radiant Docs
+[20261128:224655] ICONA (placeholder): Revert Finance
+[20261128:224655] ICONA (placeholder): RWA.xyz | Syrup USDC | syrupUSDC
+[20261128:224655] ICONA (placeholder): TB
+[20261128:224655] ICONA (placeholder): Tes
+[20261128:224655] ICONA (placeholder): UPH
+[20261128:224655] ICONA (placeholder): W.EXC
+[20261128:224656] ICONA (placeholder): W.PRO
+[20261128:224656] ICONA (placeholder): WL
+[20261128:224656] Fase 3: Generazione HTML homepage
+[20261128:224656] Fase 3: Generazione HTML homepage
+[20261128:224656] Homepage generata: G:/Il mio Drive/Progetti/pyt_pyn/bkh/bookmark_brave_homepage.html
+[20261128:224656] WRITE: G:/Il mio Drive/Progetti/pyt_pyn/bkh/bookmark_brave_homepage.html
+PYT.END: BKH 20261128:224656
+END: 20261128:224656
+PYT.START: 20261126 20261129:085906
+PYT.START: BKH 20261129:085906
+[20261129:085907] START: bkh homepage
+[20261129:085907] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_full_config.json
+[20261129:085907] Fase 1: Lettura bookmark
+[20261129:085907] Fase 2: Ordinamento bookmark (mode=normal)
+[20261129:085907] Fase Icons: Associazione icone (4 voci)
+[20261129:085907] ICONA (icons config (URL)): Example -> icons\custom_example.ico
+[20261129:085907] ICONA (icogeneric): Test Site -> icons\generic.ico
+[20261129:085907] ICONA (icons config (URL)): Standalone URL -> icons\custom_standalone.ico
+[20261129:085907] Alias: 'Example' -> 'Example (Alias)'
+[20261129:085907] Alias: 'Test Site' -> 'Test Site Renamed'
+[20261129:085907] Alias applicati: 2 regole
+[20261129:085907] Fase 3: Generazione HTML homepage
+[20261129:085907] Fase 3: Generazione HTML homepage
+[20261129:085907] Homepage generata: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_test_full.html
+[20261129:085907] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_test_full.html
+PYT.END: BKH 20261129:085907
+END: 20261129:085907
+PYT.START: 20261126 20261129:085915
+PYT.START: BKH 20261129:085915
+[20261129:085915] START: bkh merge
+[20261129:085915] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_add.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_out.html
+[20261129:085916] Fase 1: Lettura file base G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html
+[20261129:085916] Fase 2: Lettura file da aggiungere G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_add.html
+[20261129:085916] Fase 3: Unione alberi
+[20261129:085916] Fase 4: Scrittura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_out.html
+[20261129:085916] Merge completato: 2 aggiunte, 0 rinominate
+[20261129:085916] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_out.html
+PYT.END: BKH 20261129:085916
+END: 20261129:085916
+PYT.START: 20261126 20261129:085923
+PYT.START: BKH 20261129:085923
+[20261129:085923] START: bkh delete
+[20261129:085923] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_del.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_out.html
+[20261129:085923] Fase 1: Lettura file base G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html
+[20261129:085923] Fase 2: Lettura file da eliminare G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_del.html
+[20261129:085923] Trovati 2 URL da eliminare
+[20261129:085923] Fase 3: Rimozione URL
+[20261129:085923] Fase 4: Scrittura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_out.html
+[20261129:085923] Delete completato
+[20261129:085923] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_out.html
+PYT.END: BKH 20261129:085923
+END: 20261129:085923
+PYT.START: 20261126 20261129:090308
+PYT.START: BKH 20261129:090308
+[20261129:090308] START: bkh homepage
+[20261129:090308] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_full_config.json
+[20261129:090308] Fase 1: Lettura bookmark
+[20261129:090308] Fase 2: Ordinamento bookmark (mode=normal)
+[20261129:090308] Fase Icons: Associazione icone (4 voci)
+[20261129:090308] ICONA (icons config (URL)): Example -> icons\custom_example.ico
+[20261129:090308] ICONA (icogeneric): Test Site -> icons\generic.ico
+[20261129:090308] ICONA (icons config (URL)): Standalone URL -> icons\custom_standalone.ico
+[20261129:090308] Alias: 'Example' -> 'Example (Alias)'
+[20261129:090308] Alias: 'Test Site' -> 'Test Site Renamed'
+[20261129:090308] Alias applicati: 2 regole
+[20261129:090308] Fase 3: Generazione HTML homepage
+[20261129:090308] Fase 3: Generazione HTML homepage
+[20261129:090308] Homepage generata: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_test_full.html
+[20261129:090308] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\homepage_test_full.html
+PYT.END: BKH 20261129:090308
+END: 20261129:090308
+PYT.START: 20261126 20261129:090318
+PYT.START: BKH 20261129:090318
+[20261129:090318] START: bkh merge
+[20261129:090318] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_add.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_out.html
+[20261129:090318] Fase 1: Lettura file base G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html
+[20261129:090318] Fase 2: Lettura file da aggiungere G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_add.html
+[20261129:090318] Fase 3: Unione alberi
+[20261129:090318] Fase 4: Scrittura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_out.html
+[20261129:090318] Merge completato: 2 aggiunte, 0 rinominate
+[20261129:090318] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\merge_out.html
+PYT.END: BKH 20261129:090318
+END: 20261129:090318
+PYT.START: 20261126 20261129:090327
+PYT.START: BKH 20261129:090327
+[20261129:090327] START: bkh delete
+[20261129:090327] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_del.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_out.html
+[20261129:090327] Fase 1: Lettura file base G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html
+[20261129:090327] Fase 2: Lettura file da eliminare G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_del.html
+[20261129:090327] Trovati 2 URL da eliminare
+[20261129:090327] Fase 3: Rimozione URL
+[20261129:090327] Fase 4: Scrittura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_out.html
+[20261129:090327] Delete completato
+[20261129:090327] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\delete_out.html
+PYT.END: BKH 20261129:090327
+END: 20261129:090327
+PYT.START: 20261126 20261129:090337
+PYT.START: BKH 20261129:090337
+[20261129:090337] START: bkh check
+[20261129:090337] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\check_out.html
+[20261129:090337] Fase 1: Parsing file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\test_bookmark_with_cats.html
+[20261129:090337] Fase 2: Verifica 3 URL unici
+[20261129:090338]   https://example.com/: FAIL (URL error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032))
+[20261129:090338]   https://test.com/: FAIL (URL error: [Errno 11001] getaddrinfo failed)
+[20261129:090338]   https://standalone.com/: OK (HEAD 200)
+[20261129:090338] Fase 3: Scrittura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\check_out.html
+[20261129:090338] Completato: 2 non accessibili su 3 totali
+[20261129:090338] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\check_out.html
+PYT.END: BKH 20261129:090338
+END: 20261129:090338
+PYT.START: 20261126 20261129:090349
+PYT.START: BKH 20261129:090349
+[20261129:090349] START: bkh order
+[20261129:090349] ARGS: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_order_config.json
+[20261129:090349] Fase 1: Lettura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_cats.html
+[20261129:090349] Fase 2: Ordinamento (mode=normal)
+[20261129:090349] Fase 3: Scrittura file G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_ordered.html
+[20261129:090350] Ordinamento completato: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_ordered.html
+[20261129:090350] WRITE: G:\Il mio Drive\Progetti\pyt_pyn\test_pyt_bkh\files\nested_ordered.html
+PYT.END: BKH 20261129:090350
+END: 20261129:090350
+PYT.START: 20261126 20261129:093353
+PYT.START: ROBOCOPY 20261129:093353
+[20261129:093353] Fase 1: Lettura e validazione del file di configurazione JSON
+[20261129:093353] Configurazione letta: 4 action(s) trovate
+[20261129:093353] 
+============================================================
+[20261129:093353] AZIONE: copy_v
+[20261129:093353] ============================================================
+[20261129:093353]   path_source: G:\Il mio Drive\Progetti\pyt_pyn
+[20261129:093353]   path_dest:   v:\Scripts
+[20261129:093353]   mode:        overwrite
+[20261129:093353]   files:       9 file(s)
+[20261129:093353]   Elaborazione: pyt.*
+[20261129:093353]     Trovati 4 file(s) per pattern: pyt.*
+[20261129:093353]     Elaborazione: pyt.cmd
+[20261129:093353]       COPIATO: pyt.cmd
+[20261129:093354]     Elaborazione: pyt.py
+[20261129:093354]       COPIATO: pyt.py
+[20261129:093354]     Elaborazione: pyt.sh
+[20261129:093354]       COPIATO: pyt.sh
+[20261129:093354]     Elaborazione: pyt.log
+[20261129:093354]       COPIATO: pyt.log
+[20261129:093354]   Elaborazione: pyn.*
+[20261129:093354]     Trovati 2 file(s) per pattern: pyn.*
+[20261129:093354]     Elaborazione: pyn.cmd
+[20261129:093354]       COPIATO: pyn.cmd
+[20261129:093354]     Elaborazione: pyn.sh
+[20261129:093354]       COPIATO: pyn.sh
+[20261129:093354]   Elaborazione: pyt_report.*
+[20261129:093354]     Trovati 1 file(s) per pattern: pyt_report.*
+[20261129:093354]     Elaborazione: pyt_report.py
+[20261129:093354]       COPIATO: pyt_report.py
+[20261129:093354]   Elaborazione: pyt_form*.*
+[20261129:093354]     Trovati 2 file(s) per pattern: pyt_form*.*
+[20261129:093354]     Elaborazione: pyt_form.py
+[20261129:093354]       COPIATO: pyt_form.py
+[20261129:093354]     Elaborazione: pyt_form_man.md
+[20261129:093354]       COPIATO: pyt_form_man.md
+[20261129:093354]   Elaborazione: requirements*.*
+[20261129:093354]     Trovati 9 file(s) per pattern: requirements*.*
+[20261129:093354]     Elaborazione: requirements_X64.md
+[20261129:093354]       COPIATO: requirements_X64.md
+[20261129:093354]     Elaborazione: requirements_X64.txt
+[20261129:093354]       COPIATO: requirements_X64.txt
+[20261129:093354]     Elaborazione: requirements_mach0vdi.txt
+[20261129:093354]       COPIATO: requirements_mach0vdi.txt
+[20261129:093354]     Elaborazione: requirements_X64_LIGHT.txt
+[20261129:093354]       COPIATO: requirements_X64_LIGHT.txt
+[20261129:093354]     Elaborazione: requirements_X64_309.txt
+[20261129:093354]       COPIATO: requirements_X64_309.txt
+[20261129:093354]     Elaborazione: requirements_X64_309_LIGHT.txt
+[20261129:093354]       COPIATO: requirements_X64_309_LIGHT.txt
+[20261129:093355]     Elaborazione: requirements_x64_309.md
+[20261129:093355]       COPIATO: requirements_x64_309.md
+[20261129:093355]     Elaborazione: requirements_X32_309.txt
+[20261129:093355]       COPIATO: requirements_X32_309.txt
+[20261129:093355]     Elaborazione: requirements_ntjfinance.txt
+[20261129:093355]       COPIATO: requirements_ntjfinance.txt
+[20261129:093355]   Elaborazione: x.cmd
+[20261129:093355]     COPIATO: x.cmd
+[20261129:093355]   Elaborazione: pyn
+[20261129:093355]     COPIATO: pyn
+[20261129:093355]   Elaborazione: pyt
+[20261129:093355]     COPIATO: pyt
+[20261129:093355]   Elaborazione: x
+[20261129:093355]     COPIATO: x
+[20261129:093355] 
+============================================================
+[20261129:093355] AZIONE: copy_adminscripts
+[20261129:093355] ============================================================
+[20261129:093355]   path_source: G:\Il mio Drive\Progetti\pyt_pyn
+[20261129:093355]   path_dest:   G:\Il mio Drive\Progetti\adminscripts
+[20261129:093355]   mode:        overwrite
+[20261129:093355]   files:       10 file(s)
+[20261129:093355]   Elaborazione: pyt.*
+[20261129:093355]     Trovati 4 file(s) per pattern: pyt.*
+[20261129:093355]     Elaborazione: pyt.cmd
+[20261129:093355]       COPIATO: pyt.cmd
+[20261129:093355]     Elaborazione: pyt.py
+[20261129:093355]       COPIATO: pyt.py
+[20261129:093355]     Elaborazione: pyt.sh
+[20261129:093355]       COPIATO: pyt.sh
+[20261129:093355]     Elaborazione: pyt.log
+[20261129:093355]       COPIATO: pyt.log
+[20261129:093355]   Elaborazione: pyt_man*.*
+[20261129:093355]     SALTATO (nessun file corrispondente al pattern): pyt_man*.*
+[20261129:093355]   Elaborazione: pyn.*
+[20261129:093355]     Trovati 2 file(s) per pattern: pyn.*
+[20261129:093355]     Elaborazione: pyn.cmd
+[20261129:093356]       COPIATO: pyn.cmd
+[20261129:093356]     Elaborazione: pyn.sh
+[20261129:093356]       COPIATO: pyn.sh
+[20261129:093356]   Elaborazione: pyt_*.py
+[20261129:093356]     Trovati 4 file(s) per pattern: pyt_*.py
+[20261129:093356]     Elaborazione: pyt_test.py
+[20261129:093356]       COPIATO: pyt_test.py
+[20261129:093356]     Elaborazione: pyt_report.py
+[20261129:093356]       COPIATO: pyt_report.py
+[20261129:093356]     Elaborazione: pyt_form.py
+[20261129:093356]       COPIATO: pyt_form.py
+[20261129:093356]     Elaborazione: pyt_bkh.py
+[20261129:093356]       COPIATO: pyt_bkh.py
+[20261129:093356]   Elaborazione: pyt_form*.py
+[20261129:093356]     Trovati 1 file(s) per pattern: pyt_form*.py
+[20261129:093356]     Elaborazione: pyt_form.py
+[20261129:093356]       COPIATO: pyt_form.py
+[20261129:093356]   Elaborazione: requirements*.*
+[20261129:093356]     Trovati 9 file(s) per pattern: requirements*.*
+[20261129:093356]     Elaborazione: requirements_X64.md
+[20261129:093356]       COPIATO: requirements_X64.md
+[20261129:093356]     Elaborazione: requirements_X64.txt
+[20261129:093356]       COPIATO: requirements_X64.txt
+[20261129:093356]     Elaborazione: requirements_mach0vdi.txt
+[20261129:093356]       COPIATO: requirements_mach0vdi.txt
+[20261129:093356]     Elaborazione: requirements_X64_LIGHT.txt
+[20261129:093356]       COPIATO: requirements_X64_LIGHT.txt
+[20261129:093356]     Elaborazione: requirements_X64_309.txt
+[20261129:093356]       COPIATO: requirements_X64_309.txt
+[20261129:093357]     Elaborazione: requirements_X64_309_LIGHT.txt
+[20261129:093357]       COPIATO: requirements_X64_309_LIGHT.txt
+[20261129:093357]     Elaborazione: requirements_x64_309.md
+[20261129:093357]       COPIATO: requirements_x64_309.md
+[20261129:093357]     Elaborazione: requirements_X32_309.txt
+[20261129:093357]       COPIATO: requirements_X32_309.txt
+[20261129:093357]     Elaborazione: requirements_ntjfinance.txt
+[20261129:093357]       COPIATO: requirements_ntjfinance.txt
+[20261129:093357]   Elaborazione: x.cmd
+[20261129:093357]     COPIATO: x.cmd
+[20261129:093357]   Elaborazione: pyn
+[20261129:093357]     COPIATO: pyn
+[20261129:093357]   Elaborazione: pyt
+[20261129:093357]     COPIATO: pyt
+[20261129:093357]   Elaborazione: x
+[20261129:093357]     COPIATO: x
+[20261129:093357] 
+============================================================
+[20261129:093357] AZIONE: copy_adminscripts_github
+[20261129:093357] ============================================================
+[20261129:093357]   path_source: G:\Il mio Drive\Progetti\pyt_pyn
+[20261129:093357]   path_dest:   G:\Il mio Drive\Github\adminscripts
+[20261129:093357]   mode:        overwrite
+[20261129:093357]   files:       10 file(s)
+[20261129:093357]   Elaborazione: pyt.*
+[20261129:093357]     Trovati 4 file(s) per pattern: pyt.*
+[20261129:093357]     Elaborazione: pyt.cmd
+[20261129:093357]       COPIATO: pyt.cmd
+[20261129:093357]     Elaborazione: pyt.py
+[20261129:093357]       COPIATO: pyt.py
+[20261129:093357]     Elaborazione: pyt.sh
+[20261129:093357]       COPIATO: pyt.sh
+[20261129:093357]     Elaborazione: pyt.log

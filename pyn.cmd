@@ -49,7 +49,7 @@ REM VERSIONE 20250405 - CORREZIONI - INSTALLAZIONE CRYPTOGRAFY - FORSE PSUTIL
 REM VERSIONE 20250203 - DEFAULT X64
 REM VERSIONE 20250130 - GESTIONE MIGLIORE RUNTIME
 
-SET PYN_VER=20261116
+SET PYN_VER=20261126
 
 REM PER PRIMO
 :SETUP
@@ -352,9 +352,31 @@ IF "%~2"=="version" %PY_CMD% --version
 IF "%~2"=="REPL" GOTO :PYTEST
 IF "%~2"=="mod" GOTO :PY_MOD
 IF "%~2"=="pip" GOTO :PY_PIPMOVED
+IF "%~2"=="path" GOTO :PY_PATH
 IF "%~2"=="" GOTO :PY_EMPTY
 SET "PYSUB=%~2"
 IF "%PYSUB:~0,4%"=="pip_" GOTO :PY_PIPMOVED
+GOTO :END
+
+:PY_PATH
+REM Emette i comandi SET per l'ambiente corrente (da catturare con FOR /F)
+REM Con 'export' fa anche SETX per persistenza cross-session
+IF "%~3"=="export" (
+    SETX PY_PATH "%PY_PATH%"
+    SETX PY_TYPE "%PY_TYPE%"
+    SETX PY_ENV "%PY_ENV%"
+    SETX PY_CMD "%PY_CMD%"
+    ECHO [OK] Variabili esportate persistentemente (SETX)
+) ELSE (
+    ECHO SET PY_PATH=%PY_PATH%
+    ECHO SET PY_TYPE=%PY_TYPE%
+    ECHO SET PY_ENV=%PY_ENV%
+    ECHO SET PY_CMD=%PY_CMD%
+)
+ECHO.
+ECHO Uso: pyn.cmd py path [export]
+ECHO   path        Emette comandi SET per l'ambiente corrente (catturare con FOR /F)
+ECHO   path export Emette SET + persistenza cross-session (SETX)
 GOTO :END
 :PY_EMPTY
 ECHO COMANDO ESTESO (py) NON INSERITO
@@ -1215,16 +1237,17 @@ ECHO [ERRORE] help: sotto-parametri validi pip-podman-pandoc-podtips.
 GOTO :SINTASSI
 
 :HELP_PIP
-ECHO PYN.CMD pip check CHECK PIP
-ECHO PYN.CMD pip pc CACHE PURGE
-ECHO PYN.CMD pip dna RIMUOVE dna precedente installa errato
-ECHO PYN.CMD pip pu Upgrade solo pip
-ECHO PYN.CMD pip i install librerie (solo binari)
-ECHO PYN.CMD pip u upgrade singolo (dry-run, solo binari)
-ECHO PYN.CMD pip ulist Lista pipupgrade.txt delle librerie da upgradare
-ECHO PYN.CMD pip uexec Esegue upgrade da pipupgrade.txt
-ECHO PYN.CMD pip re Crea requirements_x32/x64.txt
-ECHO PYN.CMD pip ri file Importa requirements.txt
+ECHO PYN.CMD pip check      CHECK PIP / Verifica dipendenze pip
+ECHO PYN.CMD pip pc         CACHE PURGE / Svuota cache pip
+ECHO PYN.CMD pip dna        RIMUOVE dna precedente installa errato / Remove previous broken dna install
+ECHO PYN.CMD pip pu         Upgrade solo pip / Upgrade pip only
+ECHO PYN.CMD pip i          install librerie (solo binari) / Install libraries (wheels only)
+ECHO PYN.CMD pip u          upgrade singolo (dry-run, solo binari) / Single upgrade (dry-run, wheels only)
+ECHO PYN.CMD pip ulist      Lista pipupgrade.txt delle librerie da upgradare / List pipupgrade.txt libraries to upgrade
+ECHO PYN.CMD pip uexec      Esegue upgrade da pipupgrade.txt / Run upgrade from pipupgrade.txt
+ECHO PYN.CMD pip re         Crea requirements_x32/x64.txt / Create requirements_x32/x64.txt
+ECHO PYN.CMD pip ri         Importa requirements.txt / Import requirements.txt
+ECHO PYN.CMD pip <altro>    Passa direttamente a pip <altro> [args] / Passes directly to pip <altro> [args]
 GOTO :END
 
 :HELP_PODMAN
@@ -1294,6 +1317,7 @@ ECHO PYN.CMD py envmake nome - crea un nuovo ambiente a livello di PYTHON%PY_TYP
 ECHO PYN.CMD py version - Versione Python
 ECHO PYN.CMD py mod modulo [args] (python -m modulo)
 ECHO PYN.CMD py REPL esegue REPL_python.py da PATH_SCRIPTS con parametri successivi
+ECHO PYN.CMD py path [export] - Mostra PY_PATH/PY_CMD risolti; con export imposta PY_PATH persistente
 ECHO PYN.CMD help pip-podman-pandoc-podtips. Help mirato per direttiva
 ECHO PYN.CMD chrome auto. Esecuzione Chrome in modalità AUTO
 ECHO PYN.CMD b script.sh parametri (esegue uno script bash su Windows tramite Git-Bash)
@@ -1319,6 +1343,7 @@ ECHO PYN.CMD py envmake name - creates new environment at PYTHON%PY_TYPE% level
 ECHO PYN.CMD py version - Python Version
 ECHO PYN.CMD py mod module [args] (python -m module)
 ECHO PYN.CMD py REPL runs REPL_python.py from PATH_SCRIPTS with subsequent params
+ECHO PYN.CMD py path [export] - Shows resolved PY_PATH/PY_CMD; with export sets PY_PATH persistent
 ECHO PYN.CMD help pip-podman-pandoc-podtips. Targeted help for directive
 ECHO PYN.CMD chrome auto. Chrome execution in AUTO mode
 ECHO PYN.CMD b script.sh params (runs a bash script on Windows via Git-Bash)

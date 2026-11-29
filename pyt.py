@@ -12,6 +12,8 @@ import re
 import importlib.metadata
 import locale
 import html as _html
+import urllib.request
+import urllib.error
 
 # Importazione opzionale per librerie di terze parti
 try:
@@ -42,7 +44,7 @@ except ImportError:
 # ==============================================================================
 # VARIABILI GLOBALI E COSTANTI
 # ==============================================================================
-PYT_VER = "20261118"
+PYT_VER = "20261126"
 QEMU_IMG = r"X:\_Applic\Qemu\qemu-img.exe"
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 LOG_FILE = os.path.join(SCRIPT_DIR, "pyt.log")
@@ -335,6 +337,7 @@ _PYT_MSG_LIST = [
     (r"^Errore durante la scrittura del file Excel: (.*)$", "Error writing Excel file: {0}"),
     (r"^Nessun modello ricevuto dall'API OpenRouter$", "No models received from OpenRouter API"),
     (r"^Sottocomando orouter non riconosciuto: (.*?)\. Uso: orouter models <file\.html>\.$", "Unknown orouter subcommand: {0}. Usage: orouter models <file.html>."),
+    (r"^Sottocomando ocode non riconosciuto: (.*?)\. Uso: ocode models <file\.html>\.$", "Unknown ocode subcommand: {0}. Usage: ocode models <file.html>."),
 ]
 
 for _it, _en in _PYT_MSG_LIST:
@@ -477,12 +480,17 @@ md2html <f1> <f2>
 md2page <f1> <f2>
    Converte un file markdown f1 in una pagina html completa f2 usando OpenRouter API
 orouter models <file.html>
-   Genera un report HTML del catalogo modelli OpenRouter:
+   Generates an HTML report and an Excel file of the OpenRouter model catalog:
    id, free, input, output, architecture, pricing, coding, moderated,
-   nome, costo input/output, context window (migliaia di token),
-   parametri (miliardi) e data di creazione.
-   Crea anche un file Excel (.xlsx) con lo stesso nome e le stesse colonne.
-   Scarica l'elenco da OpenRouter (richiede la libreria requests).
+   name, input/output cost, context window (thousands of tokens),
+   parameters (billions) and creation date.
+   Also creates an Excel file (.xlsx) with the same name and columns.
+   Downloads the list from OpenRouter (requires the requests library).
+ocode models <file.html>
+   Generates an HTML report and an Excel file of the OpenCode model catalog (source models.dev):
+   provider/model id, free, input, output, architecture, pricing,
+   tool call, reasoning, name, input/output cost, context (k), release.
+   Downloads the list from models.dev (Python standard library only).
 podman <config.json>
    Gestisce container podman da JSON a sezioni con id.
    Ogni sezione: command (solo cstart), volume (opz, creato se manca),
@@ -504,8 +512,13 @@ rightlist <path_sorgente> <path_verifica> <listfile.txt>
    Funziona su Windows e Linux.
 robocopy <config.json>
    Copia file specificati da sorgente a destinazione secondo JSON.
-   Supporta settings globali (log, err.exit) e actions multiple con path_source, path_dest, mode (overwrite|old),
+   Supporta settings globali (log, err.exit, e variabili custom) e actions multiple con path_source, path_dest, mode (overwrite|old),
    files[].
+   Supporta variabili di espansione nei percorsi e files:
+     ${CD} -> cartella corrente (current directory)
+     ${A}  -> nome azione corrente
+     ${S:NOME_SETTING} -> valore di un setting (case-insensitive)
+   Esempio: path_source: "${CD}${S:NAME}", path_dest: "${S:GITHUB}\\${A}"
    Funziona su Windows e Linux (usa shutil, non robocopy.exe).
 sync <config.json>
    Sincronizza cartelle secondo un file di configurazione JSON.
@@ -587,6 +600,11 @@ orouter models <file.html>
    parameters (billions) and creation date.
    Also creates an Excel file (.xlsx) with the same name and columns.
    Downloads the list from OpenRouter (requires the requests library).
+ocode models <file.html>
+   Generates an HTML report and an Excel file of the OpenCode model catalog (source models.dev):
+   provider/model id, free, input, output, architecture, pricing,
+   tool call, reasoning, name, input/output cost, context (k), release.
+   Downloads the list from models.dev (Python standard library only).
 podman <config.json>
    Manages podman containers from JSON with sections keyed by id.
    Each section: command (cstart only), volume (opt, created if missing),
@@ -608,8 +626,13 @@ rightlist <path_source> <path_check> <listfile.txt>
    Works on Windows and Linux.
 robocopy <config.json>
    Copies files specified from source to destination according to JSON.
-   Supports global settings (log, err.exit) and multiple actions with path_source, path_dest, mode (overwrite|old),
+   Supports global settings (log, err.exit, custom variables) and multiple actions with path_source, path_dest, mode (overwrite|old),
    files[].
+   Supports expansion variables in paths and files:
+     ${CD} -> current directory
+     ${A}  -> current action name
+     ${S:NOME_SETTING} -> setting value (case-insensitive)
+   Example: path_source: "${CD}${S:NAME}", path_dest: "${S:GITHUB}\\${A}"
    Works on Windows and Linux (uses shutil, not robocopy.exe).
 sync <config.json>
    Synchronizes folders according to a JSON configuration file.
@@ -1165,6 +1188,312 @@ def app_orouter(params):
 
     pyt_Print(f"File HTML generato con successo: {out_file} ({len(models)} modelli)")
     pyt_Print(f"File Excel generato con successo: {xlsx_file} ({len(models)} modelli)")
+
+# ==============================================================================
+# DIRETTIVA ocode (catalogo modelli OpenCode da models.dev)
+# Condivide struttura, fasi e stile con la direttiva orouter;
+# la fonte dati e' https://models.dev/api.json e si usa solo la libreria standard.
+# ==============================================================================
+def _ocode_fetch_catalog():
+    """Scarica il catalogo completo da https://models.dev/api.json (solo libreria standard)."""
+    sProc = '_ocode_fetch_catalog'
+    url = "https://models.dev/api.json"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+def _ocode_price_value(pricing, key):
+    """Restituisce il prezzo per token come float, oppure None se non disponibile."""
+    sProc = '_ocode_price_value'
+    try:
+        return float(pricing.get(key))
+    except (TypeError, ValueError):
+        return None
+
+def _ocode_price_per_million(value):
+    """Formatta un prezzo per token come stringa USD per 1 milione di token."""
+    sProc = '_ocode_price_per_million'
+    if value is None:
+        return "N/D"
+    if value < 0:
+        return "Dinamico"
+    return f"${value * 1_000_000:.2f}"
+
+def _ocode_pricing_mode(price_in, price_out):
+    """Classifica la modalita' di pricing: Gratis, Per token, Dinamico o N/D."""
+    sProc = '_ocode_pricing_mode'
+    if price_in is None or price_out is None:
+        return "N/D"
+    if price_in < 0 or price_out < 0:
+        return "Dinamico"
+    if price_in == 0 and price_out == 0:
+        return "Gratis"
+    return "Per token"
+
+def _ocode_context_thousands(value):
+    """Restituisce la context window in migliaia di token, oppure 'N/D'."""
+    sProc = '_ocode_context_thousands'
+    try:
+        ctx = int(value)
+    except (TypeError, ValueError):
+        return "N/D"
+    if ctx <= 0:
+        return "N/D"
+    return f"{round(ctx / 1000):d}"
+
+def _ocode_created_date(value):
+    """Converte una data AAAA-MM-GG in gg/mm/aaaa, altrimenti 'N/D'."""
+    sProc = '_ocode_created_date'
+    if not value or not isinstance(value, str):
+        return "N/D"
+    if len(value) == 10 and "-" in value:
+        parts = value.split("-")
+        return f"{parts[2]}/{parts[1]}/{parts[0]}"
+    return value
+
+def _ocode_build_html(catalog):
+    """Costruisce il documento HTML del catalogo models.dev e lo restituisce."""
+    sProc = '_ocode_build_html'
+    sResult = ''
+    updated = datetime.datetime.now().strftime("%d/%m/%Y %H:%M")
+    rows = []
+    free_count = 0
+
+    for prov_id, prov_data in sorted(catalog.items()):
+        if not isinstance(prov_data, dict):
+            continue
+        prov_name = prov_data.get("name", prov_id)
+        models = prov_data.get("models", {})
+        if not isinstance(models, dict):
+            continue
+
+        for mod_id, m in sorted(models.items()):
+            if not isinstance(m, dict):
+                continue
+            full_id = f"{prov_id}/{mod_id}"
+            name = f"{prov_name}: {m.get('name', mod_id)}"
+
+            cost = m.get("cost") or {}
+            c_in = cost.get("input")
+            c_out = cost.get("output")
+
+            is_free = (c_in == 0 and c_out == 0) or ":free" in str(mod_id)
+            if is_free:
+                free_count += 1
+
+            modalities = m.get("modalities") or {}
+            in_list = modalities.get("input") or ["text"]
+            out_list = modalities.get("output") or ["text"]
+            arch = f"{'+'.join(in_list)}->{'+'.join(out_list)}"
+
+            limit = m.get("limit") or {}
+            ctx = limit.get("context")
+            ctx_str = _ocode_context_thousands(ctx)
+
+            tool_call = bool(m.get("tool_call"))
+            reasoning = bool(m.get("reasoning"))
+            created = _ocode_created_date(m.get("release_date") or m.get("last_updated"))
+
+            cost_in_str = _ocode_price_per_million(c_in)
+            cost_out_str = _ocode_price_per_million(c_out)
+            pricing_str = _ocode_pricing_mode(c_in, c_out)
+
+            rows.append({
+                "is_free": is_free,
+                "full_id": full_id,
+                "in_str": ", ".join(in_list),
+                "out_str": ", ".join(out_list),
+                "arch": arch,
+                "pricing": pricing_str,
+                "tool_call": tool_call,
+                "reasoning": reasoning,
+                "name": name,
+                "cost_in": cost_in_str,
+                "cost_out": cost_out_str,
+                "ctx": ctx_str,
+                "created": created,
+            })
+
+    # Ordina mettendo i modelli gratuiti in cima, poi alfabeticamente per ModelId
+    rows.sort(key=lambda r: (not r["is_free"], r["full_id"].lower()))
+
+    tr_html = []
+    for r in rows:
+        badge_free = '<span class="badge badge-free">Si</span>' if r["is_free"] else '<span class="badge badge-no">No</span>'
+        badge_tools = '<span class="badge badge-coding">Si</span>' if r["tool_call"] else '<span class="badge badge-no">No</span>'
+        badge_reas = '<span class="badge badge-coding">Si</span>' if r["reasoning"] else '<span class="badge badge-no">No</span>'
+
+        tr_html.append(
+            f'<tr>'
+            f'<td class="modelid"><code title="{_html.escape(r["full_id"])}">{_html.escape(r["full_id"])}</code></td>'
+            f'<td>{badge_free}</td>'
+            f'<td>{_html.escape(r["in_str"])}</td>'
+            f'<td>{_html.escape(r["out_str"])}</td>'
+            f'<td class="arch">{_html.escape(r["arch"])}</td>'
+            f'<td>{_html.escape(r["pricing"])}</td>'
+            f'<td>{badge_tools}</td>'
+            f'<td>{badge_reas}</td>'
+            f'<td>{_html.escape(r["name"])}</td>'
+            f'<td class="num">{_html.escape(r["cost_in"])}</td>'
+            f'<td class="num">{_html.escape(r["cost_out"])}</td>'
+            f'<td class="num">{_html.escape(r["ctx"])}</td>'
+            f'<td class="created">{_html.escape(r["created"])}</td>'
+            f'</tr>'
+        )
+
+    sResult = f"""<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catalogo Modelli OpenCode (Models.dev)</title>
+<style>
+:root {{
+  --bg: #f6f8fb; --panel: #ffffff; --ink: #1b2430; --muted: #5b6b7c;
+  --line: #dbe3ec; --accent: #1f6feb; --free-bg: #d8f5e3; --free-ink: #116329; --code-bg: #eef2f7;
+}}
+* {{ box-sizing: border-box; }}
+body {{ margin: 0; padding: 32px 20px; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.45; }}
+header {{ max-width: 1400px; margin: 0 auto 20px; }}
+h1 {{ margin: 0 0 6px; font-size: 1.7rem; letter-spacing: -0.02em; }}
+.meta {{ margin: 0 0 4px; color: var(--muted); font-size: 0.95rem; }}
+.meta strong {{ color: var(--ink); }}
+.note {{ margin: 8px 0 0; color: var(--muted); font-size: 0.86rem; }}
+main {{ max-width: 1400px; margin: 0 auto; }}
+.table-wrap {{ background: var(--panel); border: 1px solid var(--line); border-radius: 12px; overflow: auto; box-shadow: 0 6px 22px rgba(20, 40, 70, 0.06); }}
+table {{ width: 100%; border-collapse: collapse; font-size: 0.89rem; }}
+thead th {{ position: sticky; top: 0; z-index: 1; background: #eef3f9; color: #28384a; text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; }}
+tbody td {{ padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }}
+tbody tr:nth-child(even) {{ background: #fbfcfe; }}
+tbody tr:hover {{ background: #eff6ff; }}
+code {{ background: var(--code-bg); border-radius: 5px; padding: 1px 5px; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 0.84rem; }}
+.badge {{ display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.78rem; font-weight: 600; }}
+.badge-free {{ background: var(--free-bg); color: var(--free-ink); }}
+.badge-coding {{ background: #e4ecff; color: #1c4fd8; }}
+.badge-no {{ background: #eef1f5; color: #6b7785; }}
+td.num {{ text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }}
+th.modelid, td.modelid {{ width: 180px; max-width: 220px; }}
+td.modelid code {{ white-space: normal; overflow-wrap: anywhere; word-break: break-word; }}
+td.arch {{ max-width: 200px; overflow-wrap: anywhere; }}
+td.created {{ white-space: nowrap; }}
+</style>
+</head>
+<body>
+<header>
+  <h1>Catalogo Modelli OpenCode</h1>
+  <p class="meta">Aggiornato il <strong>{updated}</strong> &middot; Totale modelli: <strong>{len(rows)}</strong> &middot; Gratuiti: <strong>{free_count}</strong></p>
+  <p class="note">Fonte: <code>https://models.dev/api.json</code>. Prezzi in USD per 1M token. <strong>Tool Call</strong> indica il supporto alle chiamate funzione (essenziale per gli agenti OpenCode); <strong>Reasoning</strong> indica i modelli con thinking/reasoning nativo.</p>
+</header>
+<main>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th class="modelid">Provider / ModelId</th>
+<th>Free</th>
+<th>Input</th>
+<th>Output</th>
+<th>Architecture</th>
+<th>Pricing</th>
+<th>Tool Call</th>
+<th>Reasoning</th>
+<th>Model Name</th>
+<th>Costo Input (/1M)</th>
+<th>Costo Output (/1M)</th>
+<th>Context (k)</th>
+<th>Release</th>
+</tr>
+</thead>
+<tbody>
+{''.join(tr_html)}
+</tbody>
+</table>
+</div>
+</main>
+</body>
+</html>
+"""
+    return sResult, rows
+
+def _ocode_write_xlsx(rows, xlsx_file):
+    """Scrive le righe del report in un file XLSX (solo tabella, senza intestazioni)."""
+    sProc = '_ocode_write_xlsx'
+    workbook = openpyxl.Workbook()
+    sheet = workbook.active
+    sheet.title = "Modelli"
+    sheet.append([
+        "Provider / ModelId", "Free", "Input", "Output", "Architecture", "Pricing",
+        "Tool Call", "Reasoning", "Model Name", "Costo Input (/1M)",
+        "Costo Output (/1M)", "Context (k)", "Release",
+    ])
+    for r in rows:
+        sheet.append([
+            r["full_id"],
+            "Si" if r["is_free"] else "No",
+            r["in_str"],
+            r["out_str"],
+            r["arch"],
+            r["pricing"],
+            "Si" if r["tool_call"] else "No",
+            "Si" if r["reasoning"] else "No",
+            r["name"],
+            r["cost_in"],
+            r["cost_out"],
+            r["ctx"],
+            r["created"],
+        ])
+    workbook.save(xlsx_file)
+
+def app_ocode(params):
+    """Generates an HTML report and an Excel file of the OpenCode model catalog (source models.dev) (subcommand models)."""
+    sProc = 'app_ocode'
+    if len(params) != 2:
+        raise ValueError("Syntax error. Usage: ocode models <file.html>")
+
+    subcommand = params[0].strip('"\'').lower()
+    if subcommand != "models":
+        raise ValueError(f"Unknown ocode subcommand: {subcommand}. Usage: ocode models <file.html>.")
+
+    out_file = params[1].strip('"\'')
+    if not out_file:
+        raise ValueError("Syntax error. Usage: ocode models <file.html>")
+
+    # Phase 1: read catalog from models.dev
+    pyt_Print(f"[{pyt_Timestamp()}] Phase 1: Reading catalog from models.dev")
+    try:
+        catalog = _ocode_fetch_catalog()
+    except urllib.error.URLError as e:
+        raise RuntimeError(f"Connection error to models.dev API: {e}")
+    except json.JSONDecodeError as e:
+        raise RuntimeError(f"Invalid response from models.dev API: {e}")
+    except Exception as e:
+        raise RuntimeError(f"Error reading models.dev catalog: {e}")
+
+    if not catalog:
+        raise RuntimeError("No models received from models.dev")
+
+    # Phase 2: build HTML table
+    pyt_Print(f"[{pyt_Timestamp()}] Phase 2: Generating HTML table")
+    document, rows = _ocode_build_html(catalog)
+    xlsx_file = os.path.splitext(out_file)[0] + ".xlsx"
+
+    # Phase 3: write HTML file
+    pyt_Print(f"[{pyt_Timestamp()}] Phase 3: Writing HTML file {out_file}")
+    try:
+        with open(out_file, "w", encoding="utf-8") as f:
+            f.write(document)
+    except Exception as e:
+        raise RuntimeError(f"Error writing file: {e}")
+
+    # Phase 4: write Excel file
+    pyt_Print(f"[{pyt_Timestamp()}] Phase 4: Writing Excel file {xlsx_file}")
+    try:
+        _ocode_write_xlsx(rows, xlsx_file)
+    except Exception as e:
+        raise RuntimeError(f"Error writing Excel file: {e}")
+
+    pyt_Print(f"HTML file generated successfully: {out_file}")
+    pyt_Print(f"Excel file generated successfully: {xlsx_file}")
 
 def _bkh_fallback_help():
     """Help essenziale di bkh quando la libreria pyt_bkh non e' disponibile."""
@@ -2075,6 +2404,9 @@ def app_robocopy(params):
         else:
             return p.replace("\\", "/")
     
+    # Cartella corrente per espansione ${CD}
+    current_dir = os.getcwd()
+    
     total_stats = {"copied": 0, "updated": 0, "skipped": 0, "errors": 0}
     
     # Processa ogni action
@@ -2083,11 +2415,21 @@ def app_robocopy(params):
         robocopy_log(f"AZIONE: {action_name}")
         robocopy_log(f"{'='*60}")
         
+        # Espansione variabili nei valori dell'action
+        expanded_action_cfg = {}
+        for key, value in action_cfg.items():
+            if isinstance(value, str):
+                expanded_action_cfg[key] = _expand_robocopy_vars(value, settings, action_name, current_dir)
+            elif isinstance(value, list):
+                expanded_action_cfg[key] = [_expand_robocopy_vars(v, settings, action_name, current_dir) if isinstance(v, str) else v for v in value]
+            else:
+                expanded_action_cfg[key] = value
+        
         # Validazione action
-        path_source = action_cfg.get("path_source")
-        path_dest = action_cfg.get("path_dest")
-        mode = action_cfg.get("mode", "overwrite")
-        files = action_cfg.get("files", [])
+        path_source = expanded_action_cfg.get("path_source")
+        path_dest = expanded_action_cfg.get("path_dest")
+        mode = expanded_action_cfg.get("mode", "overwrite")
+        files = expanded_action_cfg.get("files", [])
         
         if not path_source:
             robocopy_log(f"ERRORE: path_source mancante per azione '{action_name}'")
@@ -2266,6 +2608,53 @@ def app_robocopy(params):
         robocopy_log("ATTENZIONE: Sono presenti errori. Controlla il log per dettagli.")
     else:
         robocopy_log("Operazione completata senza errori.")
+
+
+def _expand_robocopy_vars(text, settings, action_name, current_dir):
+    """Espande le variabili speciali nei testi di robocopy:
+    - ${CD} -> cartella corrente (current_dir)
+    - ${A} -> nome azione corrente (action_name)
+    - ${S:NOME_SETTING} -> valore del setting (case-insensitive)
+    
+    Args:
+        text: stringa da espandere
+        settings: dizionario dei settings (chiavi già normalizzate in lowercase)
+        action_name: nome dell'azione corrente
+        current_dir: cartella corrente
+    
+    Returns:
+        stringa con le variabili espanse
+    """
+    if not isinstance(text, str):
+        return text
+    
+    result = text
+    
+    # Espande ${CD} -> cartella corrente
+    result = result.replace("${CD}", current_dir)
+    
+    # Espande ${A} -> nome azione corrente
+    result = result.replace("${A}", action_name)
+    
+    # Espande ${S:NOME_SETTING} -> valore setting (case-insensitive)
+    import re
+    setting_pattern = re.compile(r'\$\{S:([^}]+)\}')
+    
+    def replace_setting(match):
+        setting_name = match.group(1).strip()
+        # Cerca il setting in modo case-insensitive
+        setting_name_lower = setting_name.lower()
+        for key, value in settings.items():
+            if isinstance(key, str) and key.lower() == setting_name_lower:
+                return str(value)
+        # Se non trovato, lascia il placeholder originale (o solleva errore?)
+        # Per ora lo lasciamo, potrebbe essere utile per debug
+        robocopy_log(f"WARNING: Setting '{setting_name}' non trovato per l'espansione")
+        return match.group(0)
+    
+    result = setting_pattern.sub(replace_setting, result)
+    
+    return result
 
 
 def _resolve_env_value(value):

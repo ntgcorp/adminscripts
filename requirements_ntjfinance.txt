@@ -1,0 +1,11 @@
+yfinance>=1.7.0
+pandas>=2.0.0
+requests>=2.28.0
+httpx>=0.28.0
+python-dotenv>=1.0.0
+web3>=8.0.0
+solana>=0.41.0
+solders>=0.29.0
+coincurve>=21.0.0
+base58>=2.1.0
+embit>=0.8.0

@@ -8,6 +8,26 @@ It provides independent scripts and command-line utilities for disk imaging, par
 
 Designed for system administrators, developers and advanced users, the repository is particularly useful in Linux live environments, workstation maintenance and technical automation workflows.
 
+## Installation Recommendation
+
+For convenient access on both Windows and Linux, download the repository into a dedicated `Scripts` folder and add it to your `PATH`:
+
+**Windows (PowerShell):**
+```powershell
+# Example: D:\Scripts\adminscripts
+$env:Path += ";D:\Scripts\adminscripts"
+# Or add permanently via System Properties → Environment Variables
+```
+
+**Linux (Bash):**
+```bash
+# Example: ~/Scripts/adminscripts
+export PATH="$HOME/Scripts/adminscripts:$PATH"
+# Or add to ~/.bashrc for persistence
+```
+
+This allows running any script directly from any terminal location.
+
 ## Features at a glance
 
 | Category | What you can do |
@@ -19,6 +39,7 @@ Designed for system administrators, developers and advanced users, the repositor
 | 🪟 Windows administration | Change display resolution and prepare SeleniumBasic/ChromeDriver components. |
 | 🐍 Python automation | Run utility commands, synchronize files, manage archives and automate common administrative operations. |
 | 🧰 Portable tooling | Use Python launchers, configuration examples and backup utilities. |
+| 📦 Sub-projects | Access specialized tools for Access DB extraction, Bash subset interpretation, Ollama model export and web automation. |
 
 ## Contents
 
@@ -28,8 +49,9 @@ Designed for system administrators, developers and advanced users, the repositor
 - [4. Linux utilities](#4-linux-utilities)
 - [5. Windows administration](#5-windows-administration)
 - [6. Python automation tools](#6-python-automation-tools)
-- [7. Configuration examples](#7-configuration-examples)
-- [8. Live USB environment](#8-live-usb-environment)
+- [7. Sub-projects](#7-sub-projects)
+- [8. Configuration examples](#8-configuration-examples)
+- [9. Live USB environment](#9-live-usb-environment)
 - [Requirements and safety](#requirements-and-safety)
 - [NTG ecosystem](#ntg-ecosystem)
 
@@ -50,7 +72,6 @@ sudo ./admin_partclone_backup.sh /dev/sda1 /mnt/usb_storage 6
 ```
 
 Arguments:
-
 - Source partition, for example `/dev/sda1`
 - Destination directory
 - Compression level from 1 to 9
@@ -116,7 +137,6 @@ Script: `admin_migrate.sh`
 Back up or restore selected components of Zorin OS, Ubuntu and Debian installations.
 
 The workflow can include:
-
 - APT package lists and package information
 - Flatpak applications
 - Snap packages
@@ -222,11 +242,9 @@ Change the display resolution using the Windows API.
 ```
 
 The documented resolutions include:
-
 `1024x768`, `1280x800`, `1366x768`, `1440x900`, `1600x900`, `1680x1050` and `1920x1080`.
 
 Convenience wrappers are also provided:
-
 - `admin_setres_1368x768.cmd`
 - `admin_setres_1600x900.cmd`
 
@@ -252,13 +270,21 @@ The script verifies the presence of expected files after extraction. Confirm tha
 
 `ps_start.cmd` is a generic CMD wrapper for invoking PowerShell scripts with parameter forwarding.
 
+### Windows command helper
+
+Script: `admin_wincmd.cmd` / `x.cmd`
+
+Convenience wrappers for common Windows administrative tasks.
+
 ---
 
 ## 6. Python automation tools
 
 This repository also distributes Python utilities and launchers that support administrative workflows. Some components originate from separate projects and have their own maintenance and documentation requirements.
 
-### Python launchers
+### Python launchers and toolkit (`pyt.*`, `pyn.*`, `x`, `x.cmd`)
+
+**For detailed usage, configuration and advanced features, refer to the manual: `pyt_pyn_man_eng.md`.**
 
 | Component | Purpose |
 |---|---|
@@ -266,6 +292,8 @@ This repository also distributes Python utilities and launchers that support adm
 | `pyn.sh` | Linux counterpart for supported launcher operations. |
 | `pyt.py` | Multi-purpose command-line toolkit. |
 | `pyt.cmd` | Windows wrapper for `pyt.py`. |
+| `x` | Linux launcher shorthand. |
+| `x.cmd` | Windows launcher shorthand. |
 
 The launchers provide shortcuts for supported Python environments, package management and selected external tools. Their exact capabilities depend on the operating system and local configuration.
 
@@ -301,7 +329,6 @@ Consult the actual command implementation and configuration examples for the req
 `pathbackup.py` provides an INI-driven backup workflow with support for 7-Zip, TAR and ZIP engines and incremental backup options.
 
 Related files:
-
 - `pathbackup_man.md` — user manual and configuration reference
 - `test_pathbackup.ini` — sample configuration
 - `test_pathbackup.cmd` — test wrapper
@@ -318,7 +345,20 @@ Some Python components are distributed here for convenience rather than maintain
 
 ---
 
-## 7. Configuration examples
+## 7. Sub-projects
+
+Each subfolder contains an independent tool with its own README and documentation:
+
+| Subfolder | Tool | Description |
+|---|---|---|
+| `acc2oth/` | **acc2oth** | Access database object extractor with VBA→Python/Java transpilation via OpenRouter. See `acc2oth/README.MD`. |
+| `ntbash/` | **ntbash** | Portable Bash subset interpreter in pure Python stdlib for locked-down Windows. See `ntbash/README.MD`. |
+| `ntol2xls/` | **ntol2xls** | Export Ollama library models to XLS format. See `ntol2xls/README.md`. |
+| `websrv/` | **ntwebsrv** | Secure FastAPI automation agent with RPC/C2, key/hash auth, rate limiting, command whitelist. Multi-language clients: Python, Bash, PowerShell, Java, VBA. See `websrv/README.MD` and `websrv/ntwebsrv_man_en.md`. |
+
+---
+
+## 8. Configuration examples
 
 The `examples/` directory contains sample configurations for selected workflows.
 
@@ -332,7 +372,7 @@ Review and adapt these files before execution. Example configurations may contai
 
 ---
 
-## 8. Live USB environment
+## 9. Live USB environment
 
 The Linux utilities can be used in a live environment for system maintenance, disk backup and recovery.
 
