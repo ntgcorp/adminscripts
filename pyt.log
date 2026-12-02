@@ -13041,71 +13041,24 @@ PYT.START: ROBOCOPY 20261129:093353
 [20261129:093355]     Elaborazione: pyt.sh
 [20261129:093355]       COPIATO: pyt.sh
 [20261129:093355]     Elaborazione: pyt.log
-[20261129:093355]       COPIATO: pyt.log
-[20261129:093355]   Elaborazione: pyt_man*.*
-[20261129:093355]     SALTATO (nessun file corrispondente al pattern): pyt_man*.*
-[20261129:093355]   Elaborazione: pyn.*
-[20261129:093355]     Trovati 2 file(s) per pattern: pyn.*
-[20261129:093355]     Elaborazione: pyn.cmd
-[20261129:093356]       COPIATO: pyn.cmd
-[20261129:093356]     Elaborazione: pyn.sh
-[20261129:093356]       COPIATO: pyn.sh
-[20261129:093356]   Elaborazione: pyt_*.py
-[20261129:093356]     Trovati 4 file(s) per pattern: pyt_*.py
-[20261129:093356]     Elaborazione: pyt_test.py
-[20261129:093356]       COPIATO: pyt_test.py
-[20261129:093356]     Elaborazione: pyt_report.py
-[20261129:093356]       COPIATO: pyt_report.py
-[20261129:093356]     Elaborazione: pyt_form.py
-[20261129:093356]       COPIATO: pyt_form.py
-[20261129:093356]     Elaborazione: pyt_bkh.py
-[20261129:093356]       COPIATO: pyt_bkh.py
-[20261129:093356]   Elaborazione: pyt_form*.py
-[20261129:093356]     Trovati 1 file(s) per pattern: pyt_form*.py
-[20261129:093356]     Elaborazione: pyt_form.py
-[20261129:093356]       COPIATO: pyt_form.py
-[20261129:093356]   Elaborazione: requirements*.*
-[20261129:093356]     Trovati 9 file(s) per pattern: requirements*.*
-[20261129:093356]     Elaborazione: requirements_X64.md
-[20261129:093356]       COPIATO: requirements_X64.md
-[20261129:093356]     Elaborazione: requirements_X64.txt
-[20261129:093356]       COPIATO: requirements_X64.txt
-[20261129:093356]     Elaborazione: requirements_mach0vdi.txt
-[20261129:093356]       COPIATO: requirements_mach0vdi.txt
-[20261129:093356]     Elaborazione: requirements_X64_LIGHT.txt
-[20261129:093356]       COPIATO: requirements_X64_LIGHT.txt
-[20261129:093356]     Elaborazione: requirements_X64_309.txt
-[20261129:093356]       COPIATO: requirements_X64_309.txt
-[20261129:093357]     Elaborazione: requirements_X64_309_LIGHT.txt
-[20261129:093357]       COPIATO: requirements_X64_309_LIGHT.txt
-[20261129:093357]     Elaborazione: requirements_x64_309.md
-[20261129:093357]       COPIATO: requirements_x64_309.md
-[20261129:093357]     Elaborazione: requirements_X32_309.txt
-[20261129:093357]       COPIATO: requirements_X32_309.txt
-[20261129:093357]     Elaborazione: requirements_ntjfinance.txt
-[20261129:093357]       COPIATO: requirements_ntjfinance.txt
-[20261129:093357]   Elaborazione: x.cmd
-[20261129:093357]     COPIATO: x.cmd
-[20261129:093357]   Elaborazione: pyn
-[20261129:093357]     COPIATO: pyn
-[20261129:093357]   Elaborazione: pyt
-[20261129:093357]     COPIATO: pyt
-[20261129:093357]   Elaborazione: x
-[20261129:093357]     COPIATO: x
-[20261129:093357] 
+PYT.START: 20261126 20261202:173132
+PYT.START: ROBOCOPY 20261202:173132
+[20261202:173132] Fase 1: Lettura e validazione del file di configurazione JSON
+[20261202:173132] Configurazione letta: 3 action(s) trovate
+[20261202:173132] 
 ============================================================
-[20261129:093357] AZIONE: copy_adminscripts_github
-[20261129:093357] ============================================================
-[20261129:093357]   path_source: G:\Il mio Drive\Progetti\pyt_pyn
-[20261129:093357]   path_dest:   G:\Il mio Drive\Github\adminscripts
-[20261129:093357]   mode:        overwrite
-[20261129:093357]   files:       10 file(s)
-[20261129:093357]   Elaborazione: pyt.*
-[20261129:093357]     Trovati 4 file(s) per pattern: pyt.*
-[20261129:093357]     Elaborazione: pyt.cmd
-[20261129:093357]       COPIATO: pyt.cmd
-[20261129:093357]     Elaborazione: pyt.py
-[20261129:093357]       COPIATO: pyt.py
-[20261129:093357]     Elaborazione: pyt.sh
-[20261129:093357]       COPIATO: pyt.sh
-[20261129:093357]     Elaborazione: pyt.log
+[20261202:173132] AZIONE: root
+[20261202:173132] ============================================================
+[20261202:173132]   path_source: G:\Il mio Drive\Progetti\adminscripts
+[20261202:173132]   path_dest:   G:\Il mio Drive\github\adminscripts
+[20261202:173132]   mode:        overwrite
+[20261202:173132]   files:       9 file(s)
+[20261202:173132]   Elaborazione: pyt.*
+[20261202:173132]     Trovati 4 file(s) per pattern: pyt.*
+[20261202:173132]     Elaborazione: pyt.cmd
+[20261202:173132]       COPIATO: pyt.cmd
+[20261202:173132]     Elaborazione: pyt.py
+[20261202:173132]       COPIATO: pyt.py
+[20261202:173132]     Elaborazione: pyt.sh
+[20261202:173132]       COPIATO: pyt.sh
+[20261202:173132]     Elaborazione: pyt.log

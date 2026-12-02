@@ -8,25 +8,18 @@ It provides independent scripts and command-line utilities for disk imaging, par
 
 Designed for system administrators, developers and advanced users, the repository is particularly useful in Linux live environments, workstation maintenance and technical automation workflows.
 
-## Installation Recommendation
+## Core Components
 
-For convenient access on both Windows and Linux, download the repository into a dedicated `Scripts` folder and add it to your `PATH`:
+The primary tools in this repository are:
 
-**Windows (PowerShell):**
-```powershell
-# Example: D:\Scripts\adminscripts
-$env:Path += ";D:\Scripts\adminscripts"
-# Or add permanently via System Properties → Environment Variables
-```
-
-**Linux (Bash):**
-```bash
-# Example: ~/Scripts/adminscripts
-export PATH="$HOME/Scripts/adminscripts:$PATH"
-# Or add to ~/.bashrc for persistence
-```
-
-This allows running any script directly from any terminal location.
+| Component | Purpose |
+|---|---|
+| `pyt.py` | **Main multi-purpose CLI toolkit** — synchronization, conversion, archiving, disk reporting, WSL/VM workflows, Git tasks |
+| `pyn.cmd` / `pyn.sh` | **Python launcher & helper** — Windows/Linux wrappers for environment management and command shortcuts |
+| `requirements_*.txt` / `requirements_*.md` | **Environment specifications** — Python dependencies for x64, x32, light, and specific runtime environments |
+| `websrv/ntwebsrv.py` | **Secure automation agent (RPC/C2)** — FastAPI server with key/hash auth, rate limiting, command whitelist, multi-language clients |
+| `acc2oth/acc2oth.py` | **Access database extractor** — Exports .accdb/.mdb objects to files with VBA→Python/Java transpiling via OpenRouter |
+| `ntbash/ntbash.py` | **Portable Bash interpreter** — Pure Python stdlib Bash subset for locked-down Windows environments |
 
 ## Features at a glance
 
@@ -39,7 +32,9 @@ This allows running any script directly from any terminal location.
 | 🪟 Windows administration | Change display resolution and prepare SeleniumBasic/ChromeDriver components. |
 | 🐍 Python automation | Run utility commands, synchronize files, manage archives and automate common administrative operations. |
 | 🧰 Portable tooling | Use Python launchers, configuration examples and backup utilities. |
-| 📦 Sub-projects | Access specialized tools for Access DB extraction, Bash subset interpretation, Ollama model export and web automation. |
+| 🔐 Access automation | Extract Access database objects to version-controlled files with VBA→Python/Java transpiling. |
+| 🌐 Web automation | Secure RPC/Command-and-Control agent with multi-language clients. |
+| 🐚 Shell interpreter | Portable Bash subset interpreter in pure Python stdlib. |
 
 ## Contents
 
@@ -49,7 +44,7 @@ This allows running any script directly from any terminal location.
 - [4. Linux utilities](#4-linux-utilities)
 - [5. Windows administration](#5-windows-administration)
 - [6. Python automation tools](#6-python-automation-tools)
-- [7. Sub-projects](#7-sub-projects)
+- [7. Sub-projects with detailed documentation](#7-sub-projects-with-detailed-documentation)
 - [8. Configuration examples](#8-configuration-examples)
 - [9. Live USB environment](#9-live-usb-environment)
 - [Requirements and safety](#requirements-and-safety)
@@ -72,6 +67,7 @@ sudo ./admin_partclone_backup.sh /dev/sda1 /mnt/usb_storage 6
 ```
 
 Arguments:
+
 - Source partition, for example `/dev/sda1`
 - Destination directory
 - Compression level from 1 to 9
@@ -137,6 +133,7 @@ Script: `admin_migrate.sh`
 Back up or restore selected components of Zorin OS, Ubuntu and Debian installations.
 
 The workflow can include:
+
 - APT package lists and package information
 - Flatpak applications
 - Snap packages
@@ -242,9 +239,11 @@ Change the display resolution using the Windows API.
 ```
 
 The documented resolutions include:
+
 `1024x768`, `1280x800`, `1366x768`, `1440x900`, `1600x900`, `1680x1050` and `1920x1080`.
 
 Convenience wrappers are also provided:
+
 - `admin_setres_1368x768.cmd`
 - `admin_setres_1600x900.cmd`
 
@@ -270,21 +269,13 @@ The script verifies the presence of expected files after extraction. Confirm tha
 
 `ps_start.cmd` is a generic CMD wrapper for invoking PowerShell scripts with parameter forwarding.
 
-### Windows command helper
-
-Script: `admin_wincmd.cmd` / `x.cmd`
-
-Convenience wrappers for common Windows administrative tasks.
-
 ---
 
 ## 6. Python automation tools
 
 This repository also distributes Python utilities and launchers that support administrative workflows. Some components originate from separate projects and have their own maintenance and documentation requirements.
 
-### Python launchers and toolkit (`pyt.*`, `pyn.*`, `x`, `x.cmd`)
-
-**For detailed usage, configuration and advanced features, refer to the manual: `pyt_pyn_man_eng.md`.**
+### Python launchers
 
 | Component | Purpose |
 |---|---|
@@ -292,8 +283,7 @@ This repository also distributes Python utilities and launchers that support adm
 | `pyn.sh` | Linux counterpart for supported launcher operations. |
 | `pyt.py` | Multi-purpose command-line toolkit. |
 | `pyt.cmd` | Windows wrapper for `pyt.py`. |
-| `x` | Linux launcher shorthand. |
-| `x.cmd` | Windows launcher shorthand. |
+| `pyt.sh` | Linux wrapper for `pyt.py`. |
 
 The launchers provide shortcuts for supported Python environments, package management and selected external tools. Their exact capabilities depend on the operating system and local configuration.
 
@@ -329,6 +319,7 @@ Consult the actual command implementation and configuration examples for the req
 `pathbackup.py` provides an INI-driven backup workflow with support for 7-Zip, TAR and ZIP engines and incremental backup options.
 
 Related files:
+
 - `pathbackup_man.md` — user manual and configuration reference
 - `test_pathbackup.ini` — sample configuration
 - `test_pathbackup.cmd` — test wrapper
@@ -345,16 +336,17 @@ Some Python components are distributed here for convenience rather than maintain
 
 ---
 
-## 7. Sub-projects
+## 7. Sub-projects with detailed documentation
 
-Each subfolder contains an independent tool with its own README and documentation:
+The following subdirectories contain independent tools with their own detailed README files. Refer to each subfolder's README for complete documentation.
 
-| Subfolder | Tool | Description |
+| Sub-project | Location | Description |
 |---|---|---|
-| `acc2oth/` | **acc2oth** | Access database object extractor with VBA→Python/Java transpilation via OpenRouter. See `acc2oth/README.MD`. |
-| `ntbash/` | **ntbash** | Portable Bash subset interpreter in pure Python stdlib for locked-down Windows. See `ntbash/README.MD`. |
-| `ntol2xls/` | **ntol2xls** | Export Ollama library models to XLS format. See `ntol2xls/README.md`. |
-| `websrv/` | **ntwebsrv** | Secure FastAPI automation agent with RPC/C2, key/hash auth, rate limiting, command whitelist. Multi-language clients: Python, Bash, PowerShell, Java, VBA. See `websrv/README.MD` and `websrv/ntwebsrv_man_en.md`. |
+| **ntwebsrv** | `websrv/` | Secure FastAPI automation agent (RPC/Command-and-Control) with key/hash authentication, IP rate limiting, command whitelist, and multi-language clients (Python, Bash, PowerShell, Java, VBA). |
+| **ntbash** | `ntbash/` | Portable Bash subset interpreter in pure Python stdlib for locked-down Windows environments (no JDK, compilers, or Unix tools). Supports variables, arithmetic, command substitution, glob, builtins, control flow, pipelines, redirections, background jobs. |
+| **acc2oth** | `acc2oth/` | Microsoft Access (`.accdb`/`.mdb`) object extractor to single files for versioning. Exports Forms, Modules, Classes, Queries, Macros, Reports, Tables (CSV). Includes VBA→Python/Java transpiling via OpenRouter with CLI key override for secret handling. |
+| **ntol2xls** | `ntol2xls/` | Export Ollama library models to XLS/Excel format. Includes Python script, shell/Windows wrappers, and sample data. |
+| **ntjobs_partclone** | `ntjobs_partclone/` | Optimized Partclone backup/restore scripts for GParted Live environments. Smart partition backup skipping free space with dynamic compression. Requires explicit `SI` confirmation for restore. |
 
 ---
 
@@ -367,6 +359,7 @@ The `examples/` directory contains sample configurations for selected workflows.
 | `pyt_robocopy_template.json` | Template for Robocopy actions, including wildcard-based operations. |
 | `pyt_sync_ntgcorp.json` | Example FTP synchronization configuration for NTG website deployment. |
 | `pyt_github.json` | Example configuration for synchronizing a local repository copy to GitHub. |
+| `pyt_bkh_homepage.json` | Example `bkh homepage` configuration (4 columns, Google search box enabled). |
 
 Review and adapt these files before execution. Example configurations may contain environment-specific paths, hostnames or settings that are not suitable for your system.
 
@@ -396,6 +389,66 @@ The location of the USB drive and the availability of utilities vary by live dis
 
 ---
 
+## All Scripts Reference Table
+
+| Script | Category | Description |
+|---|---|---|
+| `admin_partclone_backup.sh` | Backup | Create compressed partition backup using Partclone |
+| `admin_partclone_restore.sh` | Backup | Restore partition from Partclone backup (requires `SI` confirmation) |
+| `admin_disk_image.sh` | Backup | Create full disk image with dd/pv/gzip pipeline |
+| `admin_disk_restore.sh` | Backup | Restore full disk image (overwrites target disk) |
+| `admin_folders_size.sh` | Analysis | List first-level subfolder sizes with size filter |
+| `admin_migrate.sh` | Migration | Backup/restore Linux system config, packages, home dirs |
+| `admin_keybit.sh` | Linux utils | Set keyboard layout to Italian |
+| `admin_light_max.sh` | Linux utils | Set display brightness to maximum |
+| `admin_nas_mount.sh` | Network | Mount SMB/NFS/FTP shares under /mnt |
+| `admin_gdrive_mount.sh` | Cloud | Mount Google Drive via rclone (remote: gdrive) |
+| `admin_gdrive_umount.sh` | Cloud | Unmount Google Drive |
+| `ntsetres.ps1` | Windows | Change display resolution via Windows API |
+| `admin_setres_1368x768.cmd` | Windows | Resolution wrapper for 1368x768 |
+| `admin_setres_1600x900.cmd` | Windows | Resolution wrapper for 1600x900 |
+| `selenium_driver_download.ps1` | Windows | Download SeleniumBasic + ChromeDriver (PowerShell) |
+| `selenium_driver_download.cmd` | Windows | Download SeleniumBasic + ChromeDriver (CMD) |
+| `ps_start.cmd` | Windows | Generic PowerShell script launcher |
+| `pyt.py` | Python | Multi-purpose CLI toolkit (sync, convert, archive, etc.) |
+| `pyt.cmd` | Python | Windows wrapper for pyt.py |
+| `pyt.sh` | Python | Linux wrapper for pyt.py |
+| `pyn.cmd` | Python | Windows Python launcher/helper |
+| `pyn.sh` | Python | Linux Python launcher/helper |
+| `pathbackup.py` | Python | INI-driven backup with 7z/tar/zip engines |
+| `pathbackup_man.md` | Python | Manual for pathbackup.py |
+| `test_pathbackup.ini` | Python | Sample config for pathbackup |
+| `test_pathbackup.cmd` | Python | Test wrapper for pathbackup |
+| `pyt_form.py` | Python | Form handling utilities |
+| `pyt_report.py` | Python | Report generation utilities |
+| `admin_wincmd.cmd` | Windows | Windows command wrapper |
+| `x.cmd` | Windows | Generic wrapper script |
+| `opencode_start_pyn.cmd` | Tooling | Launch OpenCode with pyn |
+| `ntwebsrv.py` | Web | FastAPI automation agent (RPC/C2) |
+| `ntwebsrv.cmd` | Web | Windows launcher for ntwebsrv |
+| `ntwebsrv_client.py` | Web | Python client for ntwebsrv |
+| `ntwebsrv_client.sh` | Web | Bash client for ntwebsrv |
+| `ntwebsrv_client.ps1` | Web | PowerShell client for ntwebsrv |
+| `ntwebsrv_client.java` | Web | Java client for ntwebsrv |
+| `ntwebsrv_client.bas` | Web | VBA/Access client for ntwebsrv |
+| `aiSys.py` | Web | Internal logging/config module |
+| `parametri.json` | Web | Configuration for ntwebsrv |
+| `ntbash.py` | Shell | Portable Bash interpreter in Python stdlib |
+| `ntbash.cmd` | Shell | Windows wrapper for ntbash |
+| `test_ntbash_base.sh` | Shell | Smoke test for ntbash |
+| `acc2oth.py` | Access | Extract Access DB objects to files |
+| `acc2oth.cmd` | Access | Windows launcher for acc2oth |
+| `test_codfiscale.ini` | Access | Sample config for acc2oth |
+| `test_codfiscale.accdb` | Access | Sample Access database |
+| `ntol2xls.py` | Data | Export Ollama models to XLS |
+| `ntol2xls.sh` | Data | Linux wrapper for ntol2xls |
+| `ntol2xls.cmd` | Data | Windows wrapper for ntol2xls |
+| `ollama_models.xlsx` | Data | Sample Ollama models data |
+| `ntjobs_partclone_backup.sh` | Backup | GParted Live partition backup (smart, skips free space) |
+| `ntjobs_partclone_restore.sh` | Backup | GParted Live partition restore (requires `SI`) |
+
+---
+
 ## Requirements and safety
 
 Requirements vary by script and operating system. Common dependencies include:
@@ -404,6 +457,8 @@ Requirements vary by script and operating system. Common dependencies include:
 - Filesystem and network-mount utilities, including FUSE and `curlftpfs` where applicable
 - Python 3 and any dependencies required by the selected Python command
 - Windows PowerShell, a compatible Python installation and any required external tools
+- Microsoft Access (for `acc2oth.py` COM automation)
+- `pywin32` and `requests` Python packages (for `acc2oth.py` LLM features)
 
 Before using any script:
 
