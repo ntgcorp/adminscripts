@@ -1,14 +1,14 @@
-#!/bin/bash
+##!/bin/bash
 #
 # admin_disk_image.sh
 # Script per il backup di un'immagine disco compressa tramite pipeline dd | pv | gzip
 # Richiede 3 parametri posizionali: <disco_sorgente> <cartella_destinazione> <nome_file_base>
 #
-# Versione: 1.2
+# Versione: 1.3
 # Log: stessa cartella di output del backup (<base>_<timestamp>.log)
 #
 
-VERSION="1.2"
+VERSION="1.3"
 
 # ------------------------------
 # Colori ANSI per output console
@@ -81,7 +81,7 @@ echo "  Nome base  : $BASE_NAME"
 # ------------------------------
 log_message "${CYAN}=== FASE 2: Sanificazione percorso destinazione ===${NC}"
 
-# Rimuovi eventuali slash o backslash finali
+# Rimuovi eventuali slash o backslash finali (se non è la root)
 DEST_DIR_CLEAN="$(echo "$DEST_DIR" | sed 's/[\/\\]$//')"
 
 if [ "$DEST_DIR" != "$DEST_DIR_CLEAN" ]; then
@@ -106,9 +106,25 @@ else
     echo -e "${GREEN}✓ Device sorgente valido: $SOURCE_DISK${NC}"
 fi
 
-# 3.2 Verifica / creazione della cartella di destinazione
+# 3.2 Verifica che la destinazione risieda su un disco/share montato (NON su root '/')
+CHECK_PATH="$DEST_DIR"
+while [ ! -d "$CHECK_PATH" ] && [ "$CHECK_PATH" != "/" ] && [ -n "$CHECK_PATH" ]; do
+    CHECK_PATH="$(dirname "$CHECK_PATH")"
+done
+
+MOUNT_TARGET=$(df --output=target "$CHECK_PATH" 2>/dev/null | tail -n 1)
+
+if [ -z "$MOUNT_TARGET" ] || [ "$MOUNT_TARGET" = "/" ]; then
+    echo -e "${RED}✗ Errore critico: '$DEST_DIR' punta al filesystem di sistema ('/') e NON a un disco esterno o share montato.${NC}"
+    echo -e "${YELLOW}  Montare il volume di destinazione prima di rieseguire lo script.${NC}"
+    exit 1
+else
+    echo -e "${GREEN}✓ Volume di destinazione montato su: $MOUNT_TARGET${NC}"
+fi
+
+# Verifica / creazione della cartella di destinazione (solo ora che il mountpoint è confermato)
 if [ ! -d "$DEST_DIR" ]; then
-    echo -e "${YELLOW}⚠ La cartella di destinazione non esiste, verrà creata...${NC}"
+    echo -e "${YELLOW}⚠ La cartella di destinazione non esiste sul volume montato, verrà creata...${NC}"
     mkdir -p "$DEST_DIR" || {
         echo -e "${RED}✗ Impossibile creare la cartella '$DEST_DIR'.${NC}"
         exit 1
@@ -132,7 +148,7 @@ if touch "$LOG_FILE" 2>/dev/null; then
     LOG_ACTIVE=1
     log_message "${GREEN}✓ Logging su file: $LOG_FILE${NC}"
     log_message "Sorgente   : $SOURCE_DISK"
-    log_message "Destinazione: $DEST_DIR"
+    log_message "Destinazione: $DEST_DIR (mount: $MOUNT_TARGET)"
     log_message "Nome base  : $BASE_NAME"
 else
     LOG_ACTIVE=0
@@ -173,7 +189,13 @@ if [ -z "$DISK_SIZE" ] || [ "$DISK_SIZE" -eq 0 ]; then
     log_message "${RED}✗ Impossibile determinare la dimensione del disco.${NC}"
     exit 1
 fi
-log_message "Dimensione disco: $DISK_SIZE byte"
+log_message "Dimensione disco sorgente: $DISK_SIZE byte"
+
+# Avviso preventivo se lo spazio libero su destinazione è inferiore alla dimensione grezza del disco
+AVAIL_BYTES=$(df --output=avail -B1 "$DEST_DIR" 2>/dev/null | tail -n 1 | tr -d ' ')
+if [ -n "$AVAIL_BYTES" ] && [ "$AVAIL_BYTES" -lt "$DISK_SIZE" ]; then
+    log_message "${YELLOW}⚠ Attenzione: spazio libero su $MOUNT_TARGET ($AVAIL_BYTES byte) inferiore alla dimensione grezza del disco ($DISK_SIZE byte). Il backup riuscirà solo se la compressione gzip sarà sufficiente.${NC}"
+fi
 
 # Genera nome file con lo stesso timestamp del log (vedi FASE 3)
 # così immagine e log restano accoppiati nella stessa cartella di output

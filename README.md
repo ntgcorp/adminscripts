@@ -483,6 +483,20 @@ Explore related projects:
 
 Visit [github.com/ntgcorp](https://github.com/ntgcorp) to discover the other public repositories.
 
+## News / Novità (2026-11-19)
+
+### Nuovi script / New scripts
+
+| Script | Descrizione | Piattaforma |
+|---|---|---|
+| `ntcryptoseed.py` | Genera seed crittografico (BIP39/entropy) per wallet e chiavi. | Linux / Windows |
+| `ntsysinfo` | Emette JSON con caratteristiche sistema (CPU, RAM, disco, rete, OS) ed estrae un giorno specifico dal log di sistema. | Linux / Windows |
+| `admin_sys_update.sh` | Aggiornamento automatico Linux: `apt`, `snap`, `flatpak`, `fwupd`; log e opzioni dry-run. | Linux |
+
+### Aggiornamenti / Updates
+
+- `x`, `pyt`, `pyn` — ora senza estensione (`.cmd`/`.sh`) per essere eseguibili nativamente su Linux e Windows; mantengono la compatibilità cross-platform.
+
 ## License
 
 See [`LICENSE`](LICENSE) for the applicable license.

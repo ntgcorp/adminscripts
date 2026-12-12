@@ -13062,3 +13062,149 @@ PYT.START: ROBOCOPY 20261202:173132
 [20261202:173132]     Elaborazione: pyt.sh
 [20261202:173132]       COPIATO: pyt.sh
 [20261202:173132]     Elaborazione: pyt.log
+[20261202:173132]       COPIATO: pyt.log
+[20261202:173132]   Elaborazione: pyn.*
+[20261202:173132]     Trovati 1 file(s) per pattern: pyn.*
+[20261202:173132]     Elaborazione: pyn.cmd
+[20261202:173132]       COPIATO: pyn.cmd
+[20261202:173132]   Elaborazione: pathbackup*.*
+[20261202:173133]     Trovati 2 file(s) per pattern: pathbackup*.*
+[20261202:173133]     Elaborazione: pathbackup_man.md
+[20261202:173133]       COPIATO: pathbackup_man.md
+[20261202:173133]     Elaborazione: pathbackup.py
+[20261202:173133]       COPIATO: pathbackup.py
+[20261202:173133]   Elaborazione: test_pathbackup*.*
+[20261202:173133]     Trovati 2 file(s) per pattern: test_pathbackup*.*
+[20261202:173133]     Elaborazione: test_pathbackup.cmd
+[20261202:173134]       COPIATO: test_pathbackup.cmd
+[20261202:173134]     Elaborazione: test_pathbackup.ini
+[20261202:173135]       COPIATO: test_pathbackup.ini
+[20261202:173135]   Elaborazione: admin*.sh
+[20261202:173135]     Trovati 11 file(s) per pattern: admin*.sh
+[20261202:173135]     Elaborazione: admin_partclone_backup.sh
+[20261202:173136]       COPIATO: admin_partclone_backup.sh
+[20261202:173136]     Elaborazione: admin_disk_image.sh
+[20261202:173136]       COPIATO: admin_disk_image.sh
+[20261202:173136]     Elaborazione: admin_disk_restore.sh
+[20261202:173137]       COPIATO: admin_disk_restore.sh
+[20261202:173137]     Elaborazione: admin_gdrive_mount.sh
+[20261202:173138]       COPIATO: admin_gdrive_mount.sh
+[20261202:173138]     Elaborazione: admin_gdrive_umount.sh
+[20261202:173138]       COPIATO: admin_gdrive_umount.sh
+[20261202:173138]     Elaborazione: admin_keybit.sh
+[20261202:173139]       COPIATO: admin_keybit.sh
+[20261202:173139]     Elaborazione: admin_light_max.sh
+[20261202:173140]       COPIATO: admin_light_max.sh
+[20261202:173140]     Elaborazione: admin_partclone_restore.sh
+[20261202:173141]       COPIATO: admin_partclone_restore.sh
+[20261202:173141]     Elaborazione: admin_migrate.sh
+[20261202:173143]       COPIATO: admin_migrate.sh
+[20261202:173143]     Elaborazione: admin_folders_size.sh
+[20261202:173144]       COPIATO: admin_folders_size.sh
+[20261202:173144]     Elaborazione: admin_nas_mount.sh
+[20261202:173145]       COPIATO: admin_nas_mount.sh
+[20261202:173145]   Elaborazione: selenium_driver_download.cmd
+[20261202:173146]     COPIATO: selenium_driver_download.cmd
+[20261202:173146]   Elaborazione: README.md
+[20261202:173146]     COPIATO: README.md
+[20261202:173146]   Elaborazione: LICENSE
+[20261202:173146]     COPIATO: LICENSE
+[20261202:173146]   Elaborazione: *.ps1
+[20261202:173146]     Trovati 2 file(s) per pattern: *.ps1
+[20261202:173146]     Elaborazione: ntsetres.ps1
+[20261202:173147]       COPIATO: ntsetres.ps1
+[20261202:173147]     Elaborazione: selenium_driver_download.ps1
+[20261202:173148]       COPIATO: selenium_driver_download.ps1
+[20261202:173148] 
+============================================================
+[20261202:173148] AZIONE: examples
+[20261202:173148] ============================================================
+[20261202:173148]   path_source: G:\Il mio Drive\Progetti\adminscripts\examples
+[20261202:173148]   path_dest:   G:\Il mio Drive\github\adminscripts\examples
+[20261202:173148]   mode:        overwrite
+[20261202:173148]   files:       3 file(s)
+[20261202:173148]   Elaborazione: pyt_github.json
+[20261202:173148]     COPIATO: pyt_github.json
+[20261202:173148]   Elaborazione: pyt_sync_ntgcorp.json
+[20261202:173149]     COPIATO: pyt_sync_ntgcorp.json
+[20261202:173149]   Elaborazione: pyt_robocopy_template.json
+[20261202:173150]     COPIATO: pyt_robocopy_template.json
+[20261202:173150] 
+============================================================
+[20261202:173150] AZIONE: ntOl2Xls
+[20261202:173150] ============================================================
+[20261202:173150]   path_source: G:\Il mio Drive\Progetti\adminscripts\ntOl2Xls
+[20261202:173150]   path_dest:   G:\Il mio Drive\github\adminscripts\ntol2xls
+[20261202:173150]   mode:        overwrite
+[20261202:173150]   files:       1 file(s)
+[20261202:173150]   Elaborazione: *.*
+[20261202:173150]     Trovati 5 file(s) per pattern: *.*
+[20261202:173150]     Elaborazione: ollama_models.xlsx
+[20261202:173152]       COPIATO: ollama_models.xlsx
+[20261202:173152]     Elaborazione: ntol2xls.cmd
+[20261202:173153]       COPIATO: ntol2xls.cmd
+[20261202:173153]     Elaborazione: ntol2xls.sh
+[20261202:173154]       COPIATO: ntol2xls.sh
+[20261202:173154]     Elaborazione: README.md
+[20261202:173154]       COPIATO: README.md
+[20261202:173154]     Elaborazione: ntol2xls.py
+[20261202:173154]       COPIATO: ntol2xls.py
+[20261202:173154] 
+============================================================
+[20261202:173154] RIEPILOGO FINALE
+[20261202:173154] ============================================================
+[20261202:173154] File copiati   : 33
+[20261202:173154] File aggiornati: 0
+[20261202:173154] File saltati   : 0
+[20261202:173154] Errori         : 0
+[20261202:173154] Operazione completata senza errori.
+PYT.END: ROBOCOPY 20261202:173154
+END: 20261202:173154
+PYT.START: 20261126 20261202:173200
+PYT.START: GIT.PUSH 20261202:173200
+[20261202:173200] Fase 1: Verifica parametri e prerequisiti
+  Repository path: G:\Il mio Drive\Github\adminscripts
+  Username: ntgcorp
+  Repository: ntgcorp/adminscripts
+  Branch: main
+  Log file: G:\Il mio Drive\Github\git_pyt_adminscripts.log
+  Git executable: X:\_Applic\Bash\bin\git.exe
+  Commit message: Update
+  Commit all: True
+  Verifica esistenza cartella repository... OK
+  Verifica presenza file di log... OK
+[20261202:173200] Fase 2: Esecuzione operazioni preliminari (commit se richiesto)
+  Esecuzione: git add .
+  Esecuzione: git commit -m "Update"
+  [OK] Commit creato: main 69
+[20261202:173205] Fase 3: Esecuzione git push
+  Comando: git push https://ntgcorp:***@github.com/ntgcorp/adminscripts.git main
+  [ERRORE] Git push fallito: remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/ntgcorp/adminscripts.git/'
+  [ERRORE] Errore durante git push: Git push fallito: remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/ntgcorp/adminscripts.git/'
+ERRORE [git.push]: Errore durante git push: Git push fallito: remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/ntgcorp/adminscripts.git/'
+PYT.END: GIT.PUSH 20261202:173208
+END: 20261202:173208
+PYT.START: 20261126 20261212:151951
+PYT.START: ROBOCOPY 20261212:151951
+[20261212:151951] Fase 1: Lettura e validazione del file di configurazione JSON
+[20261212:151951] Configurazione letta: 3 action(s) trovate
+[20261212:151951] 
+============================================================
+[20261212:151951] AZIONE: root
+[20261212:151952] ============================================================
+[20261212:151952]   path_source: G:\Il mio Drive\Progetti\adminscripts
+[20261212:151952]   path_dest:   G:\Il mio Drive\github\adminscripts
+[20261212:151952]   mode:        overwrite
+[20261212:151952]   files:       9 file(s)
+[20261212:151952]   Elaborazione: pyt.*
+[20261212:151952]     Trovati 4 file(s) per pattern: pyt.*
+[20261212:151952]     Elaborazione: pyt.cmd
+[20261212:151952]       COPIATO: pyt.cmd
+[20261212:151952]     Elaborazione: pyt.py
+[20261212:151952]       COPIATO: pyt.py
+[20261212:151952]     Elaborazione: pyt.sh
+[20261212:151953]       COPIATO: pyt.sh
+[20261212:151953]     Elaborazione: pyt.log
