@@ -13208,3 +13208,126 @@ PYT.START: ROBOCOPY 20261212:151951
 [20261212:151952]     Elaborazione: pyt.sh
 [20261212:151953]       COPIATO: pyt.sh
 [20261212:151953]     Elaborazione: pyt.log
+[20261212:151953]       COPIATO: pyt.log
+[20261212:151953]   Elaborazione: pyn.*
+[20261212:151953]     Trovati 1 file(s) per pattern: pyn.*
+[20261212:151953]     Elaborazione: pyn.cmd
+[20261212:151953]       COPIATO: pyn.cmd
+[20261212:151953]   Elaborazione: pathbackup*.*
+[20261212:151953]     Trovati 2 file(s) per pattern: pathbackup*.*
+[20261212:151953]     Elaborazione: pathbackup_man.md
+[20261212:151954]       COPIATO: pathbackup_man.md
+[20261212:151954]     Elaborazione: pathbackup.py
+[20261212:151955]       COPIATO: pathbackup.py
+[20261212:151955]   Elaborazione: test_pathbackup*.*
+[20261212:151955]     Trovati 2 file(s) per pattern: test_pathbackup*.*
+[20261212:151955]     Elaborazione: test_pathbackup.cmd
+[20261212:151956]       COPIATO: test_pathbackup.cmd
+[20261212:151956]     Elaborazione: test_pathbackup.ini
+[20261212:151956]       COPIATO: test_pathbackup.ini
+[20261212:151956]   Elaborazione: admin*.sh
+[20261212:151956]     Trovati 13 file(s) per pattern: admin*.sh
+[20261212:151956]     Elaborazione: admin_partclone_backup.sh
+[20261212:151956]       COPIATO: admin_partclone_backup.sh
+[20261212:151956]     Elaborazione: admin_disk_image.sh
+[20261212:151957]       COPIATO: admin_disk_image.sh
+[20261212:151957]     Elaborazione: admin_disk_restore.sh
+[20261212:151957]       COPIATO: admin_disk_restore.sh
+[20261212:151958]     Elaborazione: admin_gdrive_mount.sh
+[20261212:151958]       COPIATO: admin_gdrive_mount.sh
+[20261212:151958]     Elaborazione: admin_gdrive_umount.sh
+[20261212:151959]       COPIATO: admin_gdrive_umount.sh
+[20261212:151959]     Elaborazione: admin_keybit.sh
+[20261212:151959]       COPIATO: admin_keybit.sh
+[20261212:151959]     Elaborazione: admin_light_max.sh
+[20261212:152000]       COPIATO: admin_light_max.sh
+[20261212:152000]     Elaborazione: admin_partclone_restore.sh
+[20261212:152000]       COPIATO: admin_partclone_restore.sh
+[20261212:152000]     Elaborazione: admin_migrate.sh
+[20261212:152000]       COPIATO: admin_migrate.sh
+[20261212:152000]     Elaborazione: admin_folders_size.sh
+[20261212:152001]       COPIATO: admin_folders_size.sh
+[20261212:152001]     Elaborazione: admin_nas_mount.sh
+[20261212:152002]       COPIATO: admin_nas_mount.sh
+[20261212:152002]     Elaborazione: admin_sys_update.sh
+[20261212:152003]       COPIATO: admin_sys_update.sh
+[20261212:152003]     Elaborazione: admin_syn_mount.sh
+[20261212:152004]       COPIATO: admin_syn_mount.sh
+[20261212:152004]   Elaborazione: selenium_driver_download.cmd
+[20261212:152004]     COPIATO: selenium_driver_download.cmd
+[20261212:152004]   Elaborazione: README.md
+[20261212:152004]     COPIATO: README.md
+[20261212:152004]   Elaborazione: LICENSE
+[20261212:152005]     COPIATO: LICENSE
+[20261212:152005]   Elaborazione: *.ps1
+[20261212:152005]     Trovati 2 file(s) per pattern: *.ps1
+[20261212:152005]     Elaborazione: ntsetres.ps1
+[20261212:152005]       COPIATO: ntsetres.ps1
+[20261212:152005]     Elaborazione: selenium_driver_download.ps1
+[20261212:152006]       COPIATO: selenium_driver_download.ps1
+[20261212:152006] 
+============================================================
+[20261212:152006] AZIONE: examples
+[20261212:152006] ============================================================
+[20261212:152006]   path_source: G:\Il mio Drive\Progetti\adminscripts\examples
+[20261212:152007]   path_dest:   G:\Il mio Drive\github\adminscripts\examples
+[20261212:152007]   mode:        overwrite
+[20261212:152007]   files:       3 file(s)
+[20261212:152007]   Elaborazione: pyt_github.json
+[20261212:152007]     COPIATO: pyt_github.json
+[20261212:152007]   Elaborazione: pyt_sync_ntgcorp.json
+[20261212:152008]     COPIATO: pyt_sync_ntgcorp.json
+[20261212:152008]   Elaborazione: pyt_robocopy_template.json
+[20261212:152008]     COPIATO: pyt_robocopy_template.json
+[20261212:152008] 
+============================================================
+[20261212:152008] AZIONE: ntOl2Xls
+[20261212:152008] ============================================================
+[20261212:152008]   path_source: G:\Il mio Drive\Progetti\adminscripts\ntOl2Xls
+[20261212:152008]   path_dest:   G:\Il mio Drive\github\adminscripts\ntol2xls
+[20261212:152008]   mode:        overwrite
+[20261212:152008]   files:       1 file(s)
+[20261212:152008]   Elaborazione: *.*
+[20261212:152008]     Trovati 5 file(s) per pattern: *.*
+[20261212:152009]     Elaborazione: ollama_models.xlsx
+[20261212:152009]       COPIATO: ollama_models.xlsx
+[20261212:152009]     Elaborazione: ntol2xls.cmd
+[20261212:152009]       COPIATO: ntol2xls.cmd
+[20261212:152009]     Elaborazione: ntol2xls.sh
+[20261212:152009]       COPIATO: ntol2xls.sh
+[20261212:152010]     Elaborazione: README.md
+[20261212:152010]       COPIATO: README.md
+[20261212:152010]     Elaborazione: ntol2xls.py
+[20261212:152010]       COPIATO: ntol2xls.py
+[20261212:152010] 
+============================================================
+[20261212:152010] RIEPILOGO FINALE
+[20261212:152010] ============================================================
+[20261212:152010] File copiati   : 35
+[20261212:152010] File aggiornati: 0
+[20261212:152010] File saltati   : 0
+[20261212:152011] Errori         : 0
+[20261212:152011] Operazione completata senza errori.
+PYT.END: ROBOCOPY 20261212:152011
+END: 20261212:152011
+PYT.START: 20261126 20261222:193254
+PYT.START: ROBOCOPY 20261222:193254
+[20261222:193254] Fase 1: Lettura e validazione del file di configurazione JSON
+[20261222:193254] Configurazione letta: 3 action(s) trovate
+[20261222:193254] 
+============================================================
+[20261222:193254] AZIONE: root
+[20261222:193254] ============================================================
+[20261222:193254]   path_source: G:\Il mio Drive\Progetti\adminscripts
+[20261222:193254]   path_dest:   G:\Il mio Drive\github\adminscripts
+[20261222:193254]   mode:        overwrite
+[20261222:193254]   files:       9 file(s)
+[20261222:193254]   Elaborazione: pyt.*
+[20261222:193254]     Trovati 4 file(s) per pattern: pyt.*
+[20261222:193254]     Elaborazione: pyt.cmd
+[20261222:193254]       COPIATO: pyt.cmd
+[20261222:193254]     Elaborazione: pyt.py
+[20261222:193254]       COPIATO: pyt.py
+[20261222:193254]     Elaborazione: pyt.sh
+[20261222:193254]       COPIATO: pyt.sh
+[20261222:193254]     Elaborazione: pyt.log
