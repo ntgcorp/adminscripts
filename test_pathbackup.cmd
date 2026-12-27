@@ -1,1 +1,1 @@
-c:\applic\pyn pathbackup.py test_pathbackup.ini
+x pyn admin_pathbackup.py test_pathbackup.ini

@@ -14,12 +14,11 @@ The primary tools in this repository are:
 
 | Component | Purpose |
 |---|---|
-| `pyt.py` | **Main multi-purpose CLI toolkit** — synchronization, conversion, archiving, disk reporting, WSL/VM workflows, Git tasks |
-| `pyn.cmd` / `pyn.sh` | **Python launcher & helper** — Windows/Linux wrappers for environment management and command shortcuts |
-| `requirements_*.txt` / `requirements_*.md` | **Environment specifications** — Python dependencies for x64, x32, light, and specific runtime environments |
 | `websrv/ntwebsrv.py` | **Secure automation agent (RPC/C2)** — FastAPI server with key/hash auth, rate limiting, command whitelist, multi-language clients |
 | `acc2oth/acc2oth.py` | **Access database extractor** — Exports .accdb/.mdb objects to files with VBA→Python/Java transpiling via OpenRouter |
 | `ntbash/ntbash.py` | **Portable Bash interpreter** — Pure Python stdlib Bash subset for locked-down Windows environments |
+
+> **👉 pyn / pyt / x** — Per il toolkit Python di gestione ambienti e direttive di sistema (launcher `pyn.cmd`/`pyn`, tool multi-direttiva `pyt.py`/`pyt`, script launcher `x.cmd`/`x`), inclusa la gestione di servizi Google (Gmail `mail.label`, Drive `drive.upload`), consultare il documento dedicato nella sottocartella [`pyn_pyt/README.md`](https://github.com/ntgcorp/adminscripts/tree/main/pyn_pyt/README.md).
 
 ## Features at a glance
 
@@ -30,8 +29,6 @@ The primary tools in this repository are:
 | 🌐 Network storage | Mount SMB, NFS and FTP shares, or connect to a configured Google Drive remote. |
 | 🐧 Linux administration | Configure keyboard layout and display brightness; analyze folder sizes. |
 | 🪟 Windows administration | Change display resolution and prepare SeleniumBasic/ChromeDriver components. |
-| 🐍 Python automation | Run utility commands, synchronize files, manage archives and automate common administrative operations. |
-| 🧰 Portable tooling | Use Python launchers, configuration examples and backup utilities. |
 | 🔐 Access automation | Extract Access database objects to version-controlled files with VBA→Python/Java transpiling. |
 | 🌐 Web automation | Secure RPC/Command-and-Control agent with multi-language clients. |
 | 🐚 Shell interpreter | Portable Bash subset interpreter in pure Python stdlib. |
@@ -271,70 +268,7 @@ The script verifies the presence of expected files after extraction. Confirm tha
 
 ---
 
-## 6. Python automation tools
-
-This repository also distributes Python utilities and launchers that support administrative workflows. Some components originate from separate projects and have their own maintenance and documentation requirements.
-
-### Python launchers
-
-| Component | Purpose |
-|---|---|
-| `pyn.cmd` | Windows Python launcher and command helper. |
-| `pyn.sh` | Linux counterpart for supported launcher operations. |
-| `pyt.py` | Multi-purpose command-line toolkit. |
-| `pyt.cmd` | Windows wrapper for `pyt.py`. |
-| `pyt.sh` | Linux wrapper for `pyt.py`. |
-
-The launchers provide shortcuts for supported Python environments, package management and selected external tools. Their exact capabilities depend on the operating system and local configuration.
-
-### `pyt.py`: command-line utilities
-
-The toolkit includes operations for document conversion, synchronization, archive creation, disk reporting, WSL/VM workflows, Git-related tasks and other administrative jobs.
-
-Examples of supported directives documented in this repository include:
-
-| Directive | Purpose |
-|---|---|
-| `doc2md` | Convert DOCX documents to Markdown. |
-| `md2html` | Convert Markdown to HTML. |
-| `md2page` | Generate an HTML page from Markdown using the configured OpenRouter API. |
-| `wsl_export` | Export a WSL environment to a TAR archive. |
-| `vhdx2vmdk` | Convert VHDX images to VMDK using `qemu-img`. |
-| `7z_ts` | Create timestamped 7-Zip archives. |
-| `disk_check` | Report disk usage and apply a configured threshold. |
-| `sync` | Synchronize folders using JSON configuration. |
-| `sync_script` | Generate a Robocopy mirror batch script. |
-| `robocopy` | Execute configured file-copy operations. |
-
-For example, a synchronization operation can be invoked through the Windows wrapper:
-
-```cmd
-pyt.cmd sync "sync_jobs.json"
-```
-
-Consult the actual command implementation and configuration examples for the required arguments and behavior.
-
-### `pathbackup.py`: configurable backups
-
-`pathbackup.py` provides an INI-driven backup workflow with support for 7-Zip, TAR and ZIP engines and incremental backup options.
-
-Related files:
-
-- `pathbackup_man.md` — user manual and configuration reference
-- `test_pathbackup.ini` — sample configuration
-- `test_pathbackup.cmd` — test wrapper
-
-Use the manual as the primary reference for configuration syntax and supported operations.
-
-### Other helpers
-
-- `opencode_start.cmd` — launches OpenCode from configured locations and uses `OPENROUTER_API_KEY`.
-- `ps_start.cmd` — PowerShell launcher.
-- `examples/` — sample JSON configurations for selected automation workflows.
-
-Some Python components are distributed here for convenience rather than maintained as standalone projects in this repository. Refer to the corresponding source-project documentation where applicable.
-
----
+## 7. Sub-projects with detailed documentation
 
 ## 7. Sub-projects with detailed documentation
 
@@ -410,11 +344,6 @@ The location of the USB drive and the availability of utilities vary by live dis
 | `selenium_driver_download.ps1` | Windows | Download SeleniumBasic + ChromeDriver (PowerShell) |
 | `selenium_driver_download.cmd` | Windows | Download SeleniumBasic + ChromeDriver (CMD) |
 | `ps_start.cmd` | Windows | Generic PowerShell script launcher |
-| `pyt.py` | Python | Multi-purpose CLI toolkit (sync, convert, archive, etc.) |
-| `pyt.cmd` | Python | Windows wrapper for pyt.py |
-| `pyt.sh` | Python | Linux wrapper for pyt.py |
-| `pyn.cmd` | Python | Windows Python launcher/helper |
-| `pyn.sh` | Python | Linux Python launcher/helper |
 | `pathbackup.py` | Python | INI-driven backup with 7z/tar/zip engines |
 | `pathbackup_man.md` | Python | Manual for pathbackup.py |
 | `test_pathbackup.ini` | Python | Sample config for pathbackup |
@@ -422,7 +351,6 @@ The location of the USB drive and the availability of utilities vary by live dis
 | `pyt_form.py` | Python | Form handling utilities |
 | `pyt_report.py` | Python | Report generation utilities |
 | `admin_wincmd.cmd` | Windows | Windows command wrapper |
-| `x.cmd` | Windows | Generic wrapper script |
 | `opencode_start_pyn.cmd` | Tooling | Launch OpenCode with pyn |
 | `ntwebsrv.py` | Web | FastAPI automation agent (RPC/C2) |
 | `ntwebsrv.cmd` | Web | Windows launcher for ntwebsrv |
@@ -495,7 +423,7 @@ Visit [github.com/ntgcorp](https://github.com/ntgcorp) to discover the other pub
 
 ### Aggiornamenti / Updates
 
-- `x`, `pyt`, `pyn` — ora senza estensione (`.cmd`/`.sh`) per essere eseguibili nativamente su Linux e Windows; mantengono la compatibilità cross-platform.
+- `x`, `pyt`, `pyn` — ora nella sottocartella dedicata [`pyn_pyt`](./pyn_pyt/README.md) con documentazione propria.
 
 ## License
 

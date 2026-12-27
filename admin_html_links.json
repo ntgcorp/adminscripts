@@ -1,0 +1,25 @@
+{
+  "config": {
+    "max_depth": 50,
+    "verify_ssl": true,
+    "user_agent": "RecursiveLinkChecker/20261226"
+  },
+  "jobs": [
+    {
+      "name": "alienpc_ita",
+      "root": "G:/Il mio Drive/Progetti/ntgcorp/ntgcorp_web/alienpc/index_ita.html",
+      "markdown": "G:/Il mio Drive/Progetti/ntgcorp/ntgcorp_web/alienpc/report/alienpc_ita.md",
+      "json": "G:/Il mio Drive/Progetti/ntgcorp/ntgcorp_web/alienpc/report/alienpc_ita.json",
+      "timeout": 30,
+      "maxfiles": 9999
+    },
+    {
+      "name": "alienpc_eng",
+      "root": "G:/Il mio Drive/Progetti/ntgcorp/ntgcorp_web/alienpc/index_eng.html",
+      "markdown": "G:/Il mio Drive/Progetti/ntgcorp/ntgcorp_web/alienpc/report/alienpc_eng.md",
+      "json": "G:/Il mio Drive/Progetti/ntgcorp/ntgcorp_web/alienpc/report/alienpc_eng.json",
+      "timeout": 30,
+      "maxfiles": 9999
+    }
+  ]
+}
