@@ -1,5 +1,7 @@
 @ECHO OFF
 SETLOCAL ENABLEDELAYEDEXPANSION
+REM VERSIONE 20261206 - Nuova direttiva log info|error "script" "testo": scrive nel registro eventi (Windows, eventcreate con admin / PowerShell senza elevazione) o nel log di sistema (Linux, logger/syslog)
+REM VERSIONE 20261130 - OCODE: verifica OPENCODE_CONFIG e avvia opencode (Win: cerca exe; Linux: esegue diretto)
 REM VERSIONE 20261111 - PY_CMD: venv %PY_PATH%\%PY_ENV%\Scripts\python.exe se esiste, altrimenti python base %PY_PATH%\App\Python\Python.exe (fallback python.exe in radice); normalizza PY_PATH senza backslash finale
 REM VERSIONE 20261102 - Tolto PY_BASETYPE: solo PY_TYPE (X32/X64/W64) per costruzione path PYTHON%PY_TYPE%; echo stato senza PY_BASETYPE
 REM VERSIONE 20261031 - Lancio script: argomenti raccolti in loop, niente "" per parametri assenti (no apici vuoti finali)
@@ -49,7 +51,7 @@ REM VERSIONE 20250405 - CORREZIONI - INSTALLAZIONE CRYPTOGRAFY - FORSE PSUTIL
 REM VERSIONE 20250203 - DEFAULT X64
 REM VERSIONE 20250130 - GESTIONE MIGLIORE RUNTIME
 
-SET PYN_VER=20261126
+SET PYN_VER=20261206
 
 REM PER PRIMO
 :SETUP
@@ -81,6 +83,7 @@ IF "%~1"=="node" GOTO :NODE
 IF "%~1"=="npm" GOTO :NPM
 IF "%~1"=="npx" GOTO :NPX
 IF "%~1"=="help" GOTO :HELP
+IF "%~1"=="log"  GOTO :LOG
 
 REM POSSIBILI PATH - ordine documentato: K: (se MACH0) > D: > C: > portableai > XX (TOOLS locale)
 for %%I in ("%~dp0..") do set "PATH_PADRE=%%~fI"
@@ -349,7 +352,6 @@ IF "%~2"=="envzero" GOTO :PY_ENVZERO
 IF "%~2"=="envmake" GOTO :PY_ENVMAKE
 IF "%~2"=="script" GOTO :ENV_SCRIPT
 IF "%~2"=="version" %PY_CMD% --version
-IF "%~2"=="REPL" GOTO :PYTEST
 IF "%~2"=="mod" GOTO :PY_MOD
 IF "%~2"=="pip" GOTO :PY_PIPMOVED
 IF "%~2"=="path" GOTO :PY_PATH
@@ -452,26 +454,6 @@ GOTO :END
 
 :PYMOD_MOVED
 ECHO [ERRORE] pymod spostato in py: usa py mod ^<modulo^> [args]
-GOTO :END
-
-:PYTEST
-IF NOT EXIST "%PY_CMD%" GOTO :ERR
-SET "PYTEST_SCRIPT=%PATH_SCRIPTS%\REPL_python.py"
-IF EXIST "%PYTEST_SCRIPT%" GOTO :PYTEST_SHIFT
-ECHO [ERRORE] REPL_python.py non trovato in: "%PATH_SCRIPTS%"
-GOTO :END
-:PYTEST_SHIFT
-SHIFT
-SHIFT
-SET "PYTEST_ARGS="
-:PYTEST_COLLECT
-IF "%~1"=="" GOTO :PYTEST_RUN
-SET "PYTEST_ARGS=%PYTEST_ARGS% "%~1""
-SHIFT
-GOTO :PYTEST_COLLECT
-:PYTEST_RUN
-ECHO CLI: "%PY_CMD%" "%PYTEST_SCRIPT%"%PYTEST_ARGS%
-"%PY_CMD%" "%PYTEST_SCRIPT%"%PYTEST_ARGS%
 GOTO :END
 
 :PY_MOD
@@ -798,18 +780,17 @@ GOTO :END
 REM ----------------------------------------------- PS (PowerShell) -------------------------------
 :PS
 @ECHO LAUNCHER POWERSHELL %PYN_VER%
-REM Logica da ps_start.cmd: se %2 e' un .ps1 lo esegue con i parametri da %3 in poi,
-REM altrimenti esegue ps_start.ps1 (stessa cartella di pyn.cmd) con tutti i parametri da %2 in poi
+REM Se %2 e' specificato, esegue quello script con i parametri da %3 in poi.
+REM Altrimenti esegue ps_start.ps1 (stessa cartella di pyn.cmd) con tutti i parametri da %2 in poi.
 IF "%~2"=="" GOTO :PS_DEFAULT
-IF /I "%~x2"==".ps1" GOTO :PS_CUSTOM
+SET "PS_SCRIPT=%~f2"
+SHIFT
+SHIFT
+GOTO :PS_COLLECT_ARGS
 :PS_DEFAULT
 SET "PS_SCRIPT=%~dp0ps_start.ps1"
 SHIFT
 GOTO :PS_COLLECT_ARGS
-:PS_CUSTOM
-SET "PS_SCRIPT=%~f2"
-SHIFT
-SHIFT
 :PS_COLLECT_ARGS
 SET "PS_ARGS="
 :PS_LOOP_ARGS
@@ -944,8 +925,18 @@ GOTO :END
 REM ----------------------------------------------- OCODE (OpenCode) -------------------------------
 :OCODE
 @ECHO LAUNCHER OPENCODE %PYN_VER%
-REM Logica integrata da opencode_start.cmd: sottocomandi "start" (terminale) e "startdesk" (desktop),
-REM altri sottocomandi futuri si aggiungono qui con IF /I "%~2"=="..."
+REM a) Verifica che OPENCODE_CONFIG sia impostata e punti a opencode.json esistente
+IF NOT DEFINED OPENCODE_CONFIG (
+    ECHO [ERRORE] Variabile d'ambiente OPENCODE_CONFIG non impostata.
+    ECHO Impostare OPENCODE_CONFIG con il percorso del file opencode.json (es. SET OPENCODE_CONFIG=C:\path\opencode.json)
+    GOTO :END
+)
+IF NOT EXIST "%OPENCODE_CONFIG%" (
+    ECHO [ERRORE] File opencode.json non trovato: %OPENCODE_CONFIG%
+    GOTO :END
+)
+ECHO [OK] Config OpenCode trovata: %OPENCODE_CONFIG%
+
 IF "%~2"=="" GOTO :SINTASSI
 IF /I "%~2"=="start" GOTO :OCODE_START
 IF /I "%~2"=="startdesk" GOTO :OCODE_STARTDESK
@@ -953,65 +944,32 @@ ECHO [ERRORE] Sottocomando ocode non riconosciuto: "%~2" (uso: ocode start^|star
 GOTO :END
 
 :OCODE_START
-REM Cerca opencode_start_base.cmd nei possibili paths ed eseguilo.
-REM La cartella di riferimento resta quella da cui viene eseguito pyn.cmd (%CD%
-REM del chiamante): nessun CD, OPENCODE_CONFIG_DIR punta al cwd, non a %~dp0.
-setlocal enabledelayedexpansion
-SET "OCODE_CWD=%CD%"
+REM Windows: cerca opencode.exe nei percorsi noti per avviare in terminale
 SHIFT
 SHIFT
-REM Raccoglie eventuali parametri successivi (da %3 in poi) da inoltrare allo script base
 SET "OCODE_ARGS="
 :OCODE_COLLECT
 IF "%~1"=="" GOTO :OCODE_SEARCH
-SET "OCODE_ARGS=!OCODE_ARGS! "%~1""
+SET "OCODE_ARGS=%OCODE_ARGS% "%~1""
 SHIFT
 GOTO :OCODE_COLLECT
 :OCODE_SEARCH
-SET "PATHS[0]=C:\PortableAi\Tools\Opencode"
-SET "PATHS[1]=V:\PortableAi\Tools\Opencode"
-SET "PATHS[2]=X:\_applic\opencode"
-SET "PATHS[3]=%~dp0..\Tools\Opencode"
-SET "FOUND_SCRIPT="
-FOR /L %%i IN (0,1,3) DO (
-    IF EXIST "!PATHS[%%i]!\opencode_start_base.cmd" (
-        SET "FOUND_SCRIPT=!PATHS[%%i]!\opencode_start_base.cmd"
-        ECHO !FOUND_SCRIPT!
-        GOTO :OCODE_FOUND
-    )
+SET "OCODE_EXE="
+IF EXIST "C:\PortableAi\Tools\Opencode\opencode.exe" SET "OCODE_EXE=C:\PortableAi\Tools\Opencode\opencode.exe"
+IF NOT DEFINED OCODE_EXE IF EXIST "V:\PortableAi\Tools\Opencode\opencode.exe" SET "OCODE_EXE=V:\PortableAi\Tools\Opencode\opencode.exe"
+IF NOT DEFINED OCODE_EXE IF EXIST "X:\_applic\opencode\opencode.exe" SET "OCODE_EXE=X:\_applic\opencode\opencode.exe"
+IF NOT DEFINED OCODE_EXE IF EXIST "%~dp0..\Tools\Opencode\opencode.exe" SET "OCODE_EXE=%~dp0..\Tools\Opencode\opencode.exe"
+IF NOT DEFINED OCODE_EXE (
+    ECHO [ERRORE] opencode.exe non trovato nei percorsi noti.
+    GOTO :END
 )
-:OCODE_FOUND
-IF DEFINED FOUND_SCRIPT GOTO :OCODE_RUN
-ECHO [ERRORE] Impossibile trovare opencode_start_base.cmd nei percorsi specificati.
-ENDLOCAL
-GOTO :END
 :OCODE_RUN
-ECHO Trovato script base in: !FOUND_SCRIPT!
-SET "OPENCODE_CONFIG_DIR=!OCODE_CWD!"
-ECHO OPENCODE_CONFIG_DIR=!OPENCODE_CONFIG_DIR!
-REM File di config opencode.json: cerca prima in V:\Scripts, poi in G:\Il mio Drive\Scripts, infine in PATH_SCRIPTS (esportato per lo script base)
-SET "OCODE_CFG[0]=V:\Scripts"
-SET "OCODE_CFG[1]=G:\Il mio Drive\Scripts"
-SET "OCODE_CFG[2]=%PATH_SCRIPTS%"
-SET "OPENCODE_CONFIG_FILE="
-FOR /L %%i IN (0,1,2) DO (
-    IF NOT DEFINED OPENCODE_CONFIG_FILE IF EXIST "!OCODE_CFG[%%i]!\opencode.json" SET "OPENCODE_CONFIG_FILE=!OCODE_CFG[%%i]!\opencode.json"
-)
-IF DEFINED OPENCODE_CONFIG_FILE (
-    ECHO OPENCODE_CONFIG_FILE=!OPENCODE_CONFIG_FILE!
-) ELSE (
-    SET "OPENCODE_CONFIG_FILE=%PATH_SCRIPTS%\opencode.json"
-    ECHO [ATTENZIONE] opencode.json non trovato in V:\Scripts, "G:\Il mio Drive\Scripts" o "%PATH_SCRIPTS%"
-)
-ECHO CLI: CALL "!FOUND_SCRIPT!"!OCODE_ARGS!
-CALL "!FOUND_SCRIPT!"!OCODE_ARGS!
-PAUSE
-ENDLOCAL
+ECHO CLI: "%OCODE_EXE%"%OCODE_ARGS%
+"%OCODE_EXE%"%OCODE_ARGS%
 GOTO :END
 
 :OCODE_STARTDESK
-REM Avvia OpenCode Desktop da posizione fissa (niente terminale/base script).
-REM Windows: opencode.exe in @opencode-aidesktop; Linux: /opt/OpenCode/opencode (vedi prompt).
+REM Avvia OpenCode Desktop da posizione fissa (GUI)
 SET "OCODE_DESKEXE=C:\Users\User\AppData\Local\Programs\@opencode-aidesktop\opencode.exe"
 IF EXIST "%OCODE_DESKEXE%" GOTO :OCODE_DESKCOLLECT
 ECHO [ERRORE] opencode.exe non trovato in: "C:\Users\User\AppData\Local\Programs\@opencode-aidesktop"
@@ -1226,6 +1184,68 @@ if %ERRORLEVEL% NEQ 0 (
 endlocal
 GOTO :END
 
+REM ----------------------------------------------- LOG (registro eventi / syslog) -------------------------------
+:LOG
+@ECHO LAUNCHER LOG %PYN_VER%
+SETLOCAL DISABLEDELAYEDEXPANSION
+IF "%~2"=="" GOTO :LOG_SINTASSI
+IF /I "%~2"=="info" (
+    SET "LOG_TYPE=INFORMATION"
+    SET "LOG_ID=100"
+    GOTO :LOG_ARGS
+)
+IF /I "%~2"=="error" (
+    SET "LOG_TYPE=ERROR"
+    SET "LOG_ID=500"
+    GOTO :LOG_ARGS
+)
+ECHO [ERRORE] log: livello non valido: "%~2" (valori ammessi: info, error).
+ENDLOCAL
+EXIT /B 1
+:LOG_ARGS
+SET "LOG_SOURCE=%~3"
+SET "LOG_TEXT=%~4"
+IF "%LOG_SOURCE%"=="" GOTO :LOG_SINTASSI
+IF "%LOG_TEXT%"=="" GOTO :LOG_SINTASSI
+REM Rilevamento privilegi: con admin si usa eventcreate, altrimenti il fallback PowerShell
+SET "LOG_ADMIN=0"
+net session >nul 2>&1
+IF NOT ERRORLEVEL 1 SET "LOG_ADMIN=1"
+IF "%LOG_ADMIN%"=="1" GOTO :LOG_EVENTCREATE
+GOTO :LOG_POWERSHELL
+
+:LOG_EVENTCREATE
+ECHO CLI: eventcreate /T %LOG_TYPE% /ID %LOG_ID% /L APPLICATION /SO "%LOG_SOURCE%" /D "%LOG_TEXT%"
+eventcreate /T %LOG_TYPE% /ID %LOG_ID% /L APPLICATION /SO "%LOG_SOURCE%" /D "%LOG_TEXT%"
+IF ERRORLEVEL 1 GOTO :LOG_FAIL
+ECHO [OK] Evento %LOG_TYPE% scritto nel registro Applicazione con eventcreate
+ENDLOCAL
+GOTO :END
+
+:LOG_POWERSHELL
+REM Utente non amministratore: eventcreate negherebbe l'accesso, si scrive con Write-EventLog
+REM sulla sorgente Application, che esiste ed e' scrivibile senza elevazione.
+REM Testo e sorgente passano via variabili d'ambiente per evitare problemi di quoting.
+SET "PYN_LOG_TYPE=%LOG_TYPE%"
+SET "PYN_LOG_ID=%LOG_ID%"
+SET "PYN_LOG_SOURCE=%LOG_SOURCE%"
+SET "PYN_LOG_TEXT=%LOG_TEXT%"
+ECHO CLI: powershell Write-EventLog -LogName Application -Source Application -EventId %LOG_ID% -EntryType %LOG_TYPE% -Message "%LOG_SOURCE%: %LOG_TEXT%"
+powershell -NoProfile -ExecutionPolicy Bypass -Command "$t=$env:PYN_LOG_TYPE; $id=[int]$env:PYN_LOG_ID; $m=$env:PYN_LOG_SOURCE + ': ' + $env:PYN_LOG_TEXT; try { Write-EventLog -LogName Application -Source Application -EventId $id -EntryType $t -Message $m -ErrorAction Stop } catch { Write-Host ('[ERRORE] ' + $_.Exception.Message); exit 1 }"
+IF ERRORLEVEL 1 GOTO :LOG_FAIL
+ECHO [OK] Evento %LOG_TYPE% scritto nel registro Applicazione tramite PowerShell - sorgente Application
+ENDLOCAL
+GOTO :END
+
+:LOG_FAIL
+ECHO [ERRORE] log: scrittura nel registro eventi non riuscita.
+ENDLOCAL
+EXIT /B 1
+:LOG_SINTASSI
+ECHO [ERRORE] Uso: pyn.cmd log info o error "script" "testo della riga"
+ENDLOCAL
+EXIT /B 1
+
 REM ----------------------------------------- SINTASSI -------------------------------
 :HELP
 IF "%~2"=="" GOTO :SINTASSI
@@ -1233,7 +1253,8 @@ IF /I "%~2"=="pip" GOTO :HELP_PIP
 IF /I "%~2"=="podman" GOTO :HELP_PODMAN
 IF /I "%~2"=="pandoc" GOTO :HELP_PANDOC
 IF /I "%~2"=="podtips" GOTO :HELP_PODTIPS
-ECHO [ERRORE] help: sotto-parametri validi pip-podman-pandoc-podtips.
+IF /I "%~2"=="log" GOTO :HELP_LOG
+ECHO [ERRORE] help: sotto-parametri validi pip-podman-pandoc-podtips-log.
 GOTO :SINTASSI
 
 :HELP_PIP
@@ -1267,6 +1288,14 @@ GOTO :END
 ECHO PYN.CMD pandoc doc2md file.doc
 ECHO PYN.CMD pandoc pdf2md file.doc
 ECHO PYN.CMD pandoc md2html file.md file.html
+GOTO :END
+
+:HELP_LOG
+ECHO PYN.CMD log info "script" "testo". Scrive un evento informativo nel registro eventi
+ECHO PYN.CMD log error "script" "testo". Scrive un evento di errore nel registro eventi
+ECHO   Windows con admin: eventcreate /T INFORMATION^|ERROR /ID 100^|500 /L APPLICATION /SO "script" /D "testo"
+ECHO   Windows senza admin: fallback PowerShell Write-EventLog su sorgente Application
+ECHO   Linux: syslog/journald tramite logger -t "script" -p user.info^|user.error
 GOTO :END
 
 :HELP_PODTIPS
@@ -1316,15 +1345,15 @@ ECHO PYN.CMD py envzero [args] - esegue col python base (ambiente nullo, no venv
 ECHO PYN.CMD py envmake nome - crea un nuovo ambiente a livello di PYTHON%PY_TYPE%
 ECHO PYN.CMD py version - Versione Python
 ECHO PYN.CMD py mod modulo [args] (python -m modulo)
-ECHO PYN.CMD py REPL esegue REPL_python.py da PATH_SCRIPTS con parametri successivi
 ECHO PYN.CMD py path [export] - Mostra PY_PATH/PY_CMD risolti; con export imposta PY_PATH persistente
-ECHO PYN.CMD help pip-podman-pandoc-podtips. Help mirato per direttiva
+ECHO PYN.CMD help pip-podman-pandoc-podtips-log. Help mirato per direttiva
+ECHO PYN.CMD log info^|error "script" "testo" - Scrive una riga nel registro eventi (Windows) o nel log di sistema (Linux)
 ECHO PYN.CMD chrome auto. Esecuzione Chrome in modalità AUTO
 ECHO PYN.CMD b script.sh parametri (esegue uno script bash su Windows tramite Git-Bash)
 ECHO PYN.CMD git parametri (esegue git.exe da V:\tools\Git\bin o C:\Program Files\Git\bin, solo Windows)
 ECHO PYN.CMD j script.java/script.class/script.jar parametri (i .java vengono compilati con javac)
 ECHO PYN.CMD ps [script.ps1] parametri (senza .ps1 esegue ps_start.ps1 con tutti i parametri)
-ECHO PYN.CMD ocode start^|startdesk [parametri] (start=terminale, startdesk=desktop GUI)
+ECHO PYN.CMD ocode start^|startdesk [params] - Avvia OpenCode (richiede OPENCODE_CONFIG impostata)
 ECHO PYN.CMD a [parametri...] (esegue MSACCESS.EXE dai possibili paths, solo Windows)
 ECHO PYN.CMD node script.js parametri (Node.js portable, solo Windows)
 ECHO PYN.CMD npm ^<comando^> [args] (npm dallo stesso path di node.exe, solo Windows)
@@ -1342,15 +1371,15 @@ ECHO PYN.CMD py envzero [args] - runs with base python (no venv)
 ECHO PYN.CMD py envmake name - creates new environment at PYTHON%PY_TYPE% level
 ECHO PYN.CMD py version - Python Version
 ECHO PYN.CMD py mod module [args] (python -m module)
-ECHO PYN.CMD py REPL runs REPL_python.py from PATH_SCRIPTS with subsequent params
 ECHO PYN.CMD py path [export] - Shows resolved PY_PATH/PY_CMD; with export sets PY_PATH persistent
-ECHO PYN.CMD help pip-podman-pandoc-podtips. Targeted help for directive
+ECHO PYN.CMD help pip-podman-pandoc-podtips-log. Targeted help for directive
+ECHO PYN.CMD log info^|error "script" "text" - Writes a line to the event log (Windows) or system log (Linux)
 ECHO PYN.CMD chrome auto. Chrome execution in AUTO mode
 ECHO PYN.CMD b script.sh params (runs a bash script on Windows via Git-Bash)
 ECHO PYN.CMD git params (runs git.exe from V:\tools\Git\bin or C:\Program Files\Git\bin, Windows only)
 ECHO PYN.CMD j script.java/script.class/script.jar params (java files compiled with javac)
 ECHO PYN.CMD ps [script.ps1] params (without .ps1 runs ps_start.ps1 with all params)
-ECHO PYN.CMD ocode start^|startdesk [params] (start=terminal, startdesk=desktop GUI)
+ECHO PYN.CMD ocode start^|startdesk [params] - Launches OpenCode (requires OPENCODE_CONFIG set)
 ECHO PYN.CMD a [params...] (runs MSACCESS.EXE from possible paths, Windows only)
 ECHO PYN.CMD node script.js params (Node.js portable, Windows only)
 ECHO PYN.CMD npm ^<command^> [args] (npm from same path as node.exe, Windows only)
