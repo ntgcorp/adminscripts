@@ -25,6 +25,7 @@ The primary tools in this repository are:
 | Category | What you can do |
 |---|---|
 | 💾 Backup & recovery | Create compressed partition backups and full-disk images; restore them when needed. |
+| 🖥️ AlienPC image restore | Extract multi-volume 7z PC images from www.ntgcorp.it/alienpc, convert VMDK to RAW with QEMU and write them to an external SSD with guided steps. |
 | 🔄 System migration | Back up and restore selected system configuration, packages and home directories on supported Linux distributions. |
 | 🌐 Network storage | Mount SMB, NFS and FTP shares, or connect to a configured Google Drive remote. |
 | 🐧 Linux administration | Configure keyboard layout and display brightness; analyze folder sizes. |
@@ -36,6 +37,7 @@ The primary tools in this repository are:
 ## Contents
 
 - [1. Backup and recovery](#1-backup-and-recovery)
+  - [AlienPC multivolume image restore](#alienpc-multivolume-image-restore)
 - [2. Linux system migration](#2-linux-system-migration)
 - [3. Network and cloud storage](#3-network-and-cloud-storage)
 - [4. Linux utilities](#4-linux-utilities)
@@ -98,6 +100,63 @@ sudo ./admin_disk_restore.sh /mnt/backup/server_disk_20260802120000.img.gz /dev/
 The backup and restore workflows use `dd`, `pv` and gzip pipelines. The scripts include progress reporting and logging; the backup script can install `pv` automatically through APT in supported Debian/Ubuntu environments.
 
 **Important:** Restoring an image overwrites the target disk. Verify the source, destination and backup integrity before proceeding.
+
+### AlienPC multivolume image restore
+
+Folder: `alienpc_image/` (see [`alienpc_image/README.MD`](alienpc_image/README.MD) for the complete manual)
+
+Tools to unpack multi-volume 7z compressed PC images downloadable from [www.ntgcorp.it/alienpc](https://www.ntgcorp.it/alienpc), convert the VMDK disk image into RAW format with QEMU (`qemu-img`) and write the RAW image to an external SSD, with guided steps and confirmation before each destructive operation.
+
+The scripts are available for both Windows (PowerShell 5.1) and Linux (bash):
+
+- `admin_alienpc_image.ps1` / `admin_alienpc_image.bash` — create a maximum-compression multivolume 7z archive of a source folder (volumes `.7z.001`, `.7z.002`, ...), verified with `7z t`.
+- `admin_alienpc_restore.ps1` / `admin_alienpc_restore.bash` — list and check the destination disk, extract the multivolume archive with 7-Zip, locate and validate the VMDK with `qemu-img info`, convert VMDK to RAW (`qemu-img convert -p -f vmdk -O raw`), then lock/dismount the target disk and write the RAW image directly to it (`qemu-img convert -p -n -f raw -O raw`). Phases are numbered `[1/9]`..`[9/9]` and every external command is printed before execution.
+- `admin_alienpc_allow_qemu.ps1` — one-time Windows setup (Administrator) that allows `qemu-img.exe` and PowerShell in Microsoft Defender Controlled Folder Access so raw disk writes are not blocked.
+- `ps_start.cmd` — CMD wrapper for launching the PowerShell scripts.
+- `test_alienpc_restore.cmd` — example Windows launcher with editable paths.
+
+**Create an archive (Windows):**
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\alienpc_image\admin_alienpc_image.ps1 `
+    -path.7z "C:\Program Files\7-Zip" `
+    -folder "D:\alienpc" `
+    -gb 4 `
+    -out "D:\backup"
+```
+
+**Restore to an external SSD (Windows, elevated prompt):**
+
+```cmd
+ps_start admin_alienpc_restore.ps1 ^
+    -archive "D:\backup\alienpc_20261230_184711.7z.001" ^
+    -path.7z "C:\Program Files\7-Zip" ^
+    -path.temp "D:\temp" ^
+    -vmdk "AlienQ4X64.vmdk" ^
+    -path.qemu "C:\applic\qemu" ^
+    -dest 2 ^
+    -test7z
+```
+
+**Restore to an external SSD (Linux, root):**
+
+```bash
+sudo ./alienpc_image/admin_alienpc_restore.bash \
+    -archive /mnt/backup/alienpc_20261230_184711.7z.001 \
+    -path.7z /usr/lib/p7zip \
+    -path.temp /mnt/work/temp \
+    -vmdk "AlienQ4X64.vmdk" \
+    -path.qemu /usr/bin \
+    -dest /dev/sdb \
+    -test7z
+```
+
+Notes:
+
+- On Windows `-dest` is the physical disk number shown by `diskpart list disk`; on Linux it is the whole block device shown by `lsblk` (for example `/dev/sdb` or `/dev/nvme0n1`, not a partition).
+- `-path.temp` must be on a different physical disk from `-dest` and have enough free space for the RAW image (virtual size + 64 MiB).
+- Requires official 7-Zip (`7z.exe` + `7z.dll` on Windows, `7zz`/`7z`/`7za` on Linux), QEMU `qemu-img` >= 2.0 with VMDK support, and Administrator/root privileges.
+- **Warning:** the restore overwrites every byte of the selected destination SSD. Verify the target disk before confirming. System/boot/read-only disks and disks hosting the running system are refused; mounted filesystems and swap are unmounted/disabled before writing.
 
 ### Folder size analysis
 
@@ -270,8 +329,6 @@ The script verifies the presence of expected files after extraction. Confirm tha
 
 ## 7. Sub-projects with detailed documentation
 
-## 7. Sub-projects with detailed documentation
-
 The following subdirectories contain independent tools with their own detailed README files. Refer to each subfolder's README for complete documentation.
 
 | Sub-project | Location | Description |
@@ -281,6 +338,7 @@ The following subdirectories contain independent tools with their own detailed R
 | **acc2oth** | `acc2oth/` | Microsoft Access (`.accdb`/`.mdb`) object extractor to single files for versioning. Exports Forms, Modules, Classes, Queries, Macros, Reports, Tables (CSV). Includes VBA→Python/Java transpiling via OpenRouter with CLI key override for secret handling. |
 | **ntol2xls** | `ntol2xls/` | Export Ollama library models to XLS/Excel format. Includes Python script, shell/Windows wrappers, and sample data. |
 | **ntjobs_partclone** | `ntjobs_partclone/` | Optimized Partclone backup/restore scripts for GParted Live environments. Smart partition backup skipping free space with dynamic compression. Requires explicit `SI` confirmation for restore. |
+| **alienpc_image** | `alienpc_image/` | Unpack multi-volume 7z PC images from www.ntgcorp.it/alienpc, convert VMDK to RAW with QEMU `qemu-img` and write them to an external SSD with guided steps. Windows PowerShell and Linux bash scripts, including archive creation, restore, and Windows Defender setup helper. See [`alienpc_image/README.MD`](alienpc_image/README.MD). |
 
 ---
 
@@ -374,6 +432,14 @@ The location of the USB drive and the availability of utilities vary by live dis
 | `ollama_models.xlsx` | Data | Sample Ollama models data |
 | `ntjobs_partclone_backup.sh` | Backup | GParted Live partition backup (smart, skips free space) |
 | `ntjobs_partclone_restore.sh` | Backup | GParted Live partition restore (requires `SI`) |
+| `alienpc_image/admin_alienpc_image.ps1` | AlienPC | Create multivolume 7z archive of a PC image source folder (Windows) |
+| `alienpc_image/admin_alienpc_image.bash` | AlienPC | Create multivolume 7z archive of a PC image source folder (Linux) |
+| `alienpc_image/admin_alienpc_restore.ps1` | AlienPC | Extract multi-volume 7z image, convert VMDK to RAW with qemu-img and write to external SSD (Windows) |
+| `alienpc_image/admin_alienpc_restore.bash` | AlienPC | Extract multi-volume 7z image, convert VMDK to RAW with qemu-img and write to external SSD (Linux) |
+| `alienpc_image/admin_alienpc_allow_qemu.ps1` | AlienPC | Allow qemu-img.exe and PowerShell in Windows Defender Controlled Folder Access |
+| `alienpc_image/ps_start.cmd` | AlienPC | CMD wrapper for PowerShell scripts in alienpc_image |
+| `alienpc_image/test_alienpc_restore.cmd` | AlienPC | Example Windows launcher for alienpc restore with editable paths |
+| `alienpc_image/README.MD` | AlienPC | Complete manual for the alienpc_image scripts |
 
 ---
 
@@ -387,6 +453,7 @@ Requirements vary by script and operating system. Common dependencies include:
 - Windows PowerShell, a compatible Python installation and any required external tools
 - Microsoft Access (for `acc2oth.py` COM automation)
 - `pywin32` and `requests` Python packages (for `acc2oth.py` LLM features)
+- 7-Zip (`7z.exe` + `7z.dll` on Windows, `7zz`/`7z`/`7za` on Linux) and QEMU `qemu-img` >= 2.0 with VMDK support (for `alienpc_image/` archive creation and restore)
 
 Before using any script:
 
