@@ -1,0 +1,17 @@
+#!/bin/bash
+# pyt - Launcher Linux minimale per pyt.py (counterpart di pyt.cmd)
+# VERSIONE 20270101
+# Esegue esclusivamente: python3 pyt.py <parametri...>
+# Per la gestione degli ambienti Python usare pyn.
+
+set -e
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+PYSCRIPT="$SCRIPT_DIR/pyt.py"
+
+if [ ! -f "$PYSCRIPT" ]; then
+    echo "[ERRORE] pyt.py non trovato: $PYSCRIPT" >&2
+    exit 1
+fi
+
+exec python3 "$PYSCRIPT" "$@"

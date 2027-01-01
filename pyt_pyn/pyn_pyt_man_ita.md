@@ -1,6 +1,6 @@
 # Manuale d'uso pyn_pyt - Toolkit Python Windows/Linux
 
-**Versione:** 20261129  
+**Versione:** 20270101  
 **Autore:** NTGCORP  
 **Repository:** `G:\Il mio Drive\Progetti\pyt_pyn`
 
@@ -20,6 +20,7 @@
 10. [Variabili d'ambiente](#variabili-dambiente)
 11. [Esempi pratici](#esempi-pratici)
 12. [pyt form — Form interattivo TUI/GUI/WEB](#pyt-form-form-interattivo)
+13. [pyt media — qrcode & mdtovideo](#pyt-media--qrcode--mdtovideo)
 
 ---
 
@@ -150,7 +151,7 @@ pyt.cmd @file_direttive.txt
 | `orouter` | `models <file.html>` | Catalogo modelli OpenRouter → HTML + XLSX |
 | `ocode` | `models <file.html>` | Catalogo modelli OpenCode (models.dev) → HTML + XLSX |
 | `wsl_export` | `<container> <out.tar>` | Esporta container WSL (solo Windows) |
-| `vhdx2vmdk` | `<in.vhdx> <out.vmdk>` | VHDX → VMDK via qemu-img (solo Windows) |
+| `vhdx2vmdk` | `<in.vhdx> <out.vmdk> --qemu <qemu-img.exe>` | VHDX → VMDK via qemu-img (solo Windows; `--qemu` obbligatorio) |
 | `7z_ts` | `<pathsource> [7z.exe]` | Comprime cartella in .7z con timestamp |
 | `disk_check` | `<disk> <report> <warn_pct>` | Check spazio disco, genera report, flag warning |
 | `sync` | `<config.json>` | Sync cartelle (file, filesync, ftp, ssh) |
@@ -165,6 +166,10 @@ pyt.cmd @file_direttive.txt
 | `rightlist` | `<src> <check> <list.txt>` | Lista file in check ma non in src |
 | `delfiles` | `<list.txt>` | Elimina file/dir da lista (output rightlist) |
 | `dd` | `if=... of=... [opzioni]` | Copia a basso livello stile dd (raw disk solo Windows; accetta anche lettere di unità) |
+| `qrcode` | `<file.json>` | Genera QR code (PNG/SVG, logo opzionale) da job JSON (`pyt_media`) |
+| `mdtovideo` | `<file.json>` | Converte Markdown in video (mp4/mkv/webm) da job JSON (`pyt_media`) |
+| `gtools` | `<filecomandi.json> [--apply]` | Esegue job Gmail/Drive da JSON (dry-run di default) |
+| `gconnet`, `gconnect` | `[cred.json]` | Solo connessione OAuth2 Google; salva token per `gtools` |
 | `@ file` | — | Esegue direttive da file (una per riga, `;` commento) |
 
 ### Logging
@@ -311,7 +316,7 @@ Su Linux esegue `fstrim -av` (no Optimize-VHD).
 ./pyt @file_direttive.txt
 ```
 
-Delega a `./pyn` per l'esecuzione. Stesse direttive di `pyt.cmd` eccetto quelle Windows-only.
+Launcher minimale: esegue direttamente `python3 pyt.py <parametri...>` (nessuna delega a `./pyn`, nessuna risoluzione di ambienti; usare `./pyn` per la gestione dei venv). Stesse direttive di `pyt.cmd` eccetto quelle Windows-only. Per la tabella in inglese di tutti i comandi vedi `pyt_help.html`.
 
 ---
 
@@ -656,4 +661,80 @@ Prova non interattiva: `echo 2 | pyt.cmd form Examples\pyt_form_sample1.json` (p
 
 ---
 
-*Fine manuale — Versione 20261129*
+## pyt media — qrcode & mdtovideo
+
+Il modulo `pyt_media.py` implementa due direttive, entrambe governate **esclusivamente da un file JSON obbligatorio** contenente un array `jobs` (un output per ogni job). Tutti i parametri di esecuzione (`out_dir`, `force`, `manifest`, `ffmpeg`, `keep_frames`, ...) si dichiarano nella sezione `config` del JSON; gli flag CLI restano solo override opzionali. Funziona su **Windows e Linux**.
+
+Specifiche dettagliate: `prompt_pyt_media.md`. Help bilingue: `pyt help qrcode`, `pyt help mdtovideo`, `pyt qrcode help`, `pyt mdtovideo help`, `python pyt_media.py help`.
+
+### `qrcode <file.json>`
+
+Genera uno o più QR code in PNG (lossless, default) o SVG (vettoriale), con eventuale logo `.png` centrale: correzione errori `H` automatica con logo, badge bianco con padding e angoli arrotondati, quiet zone `border >= 4`.
+
+Campi di ogni job: `name` (obbligatorio), `url` (obbligatorio, http/https), `image` (`png` | `svg`), `logo` (percorso `.png`), più `output`, `enabled` ed eventuali override dei parametri di `config`.
+
+Campi di `config`: `out_dir`, `force`, `manifest` (CSV, default `qrcode_manifest.csv`), `suffix_hash`, `image`, `error_correction` (L/M/Q/H), `box_size`, `border`, `fill_color`, `back_color`, `logo_ratio` (0.05–0.25), `padding_ratio`. I percorsi relativi sono risolti rispetto alla cartella del file JSON.
+
+```cmd
+pyt qrcode qrcode_jobs.json
+```
+
+```json
+{
+  "config": {
+    "out_dir": "G:\\Stampe\\QR",
+    "force": true,
+    "image": "png",
+    "border": 4,
+    "logo_ratio": 0.18,
+    "manifest": "qrcode_manifest.csv"
+  },
+  "jobs": [
+    { "name": "promo", "url": "https://esempio.it/promo", "logo": "logo.png" },
+    { "name": "menu", "image": "svg", "url": "https://esempio.it/menu" }
+  ]
+}
+```
+
+Su Linux usare percorsi con slash, es. `"out_dir": "/home/user/QR"`. Dipendenza: `pip install "qrcode[pil]"`.
+
+### `mdtovideo <file.json>`
+
+Trasforma il Markdown in slide PNG con Pillow e le codifica con FFmpeg nei formati **MP4**, **MKV** o **WEBM**, con eventuale traccia audio e manifest CSV.
+
+Parametri obbligatori di ogni job:
+1. `name` — nome del job e base del file video
+2. `markdown` — percorso di un file `.md` (relativo al JSON o assoluto) **oppure** testo Markdown inline (alias `markdwon` accettato)
+3. `outformat` — `mp4`, `mkv` oppure `webm`
+
+Parametri opzionali in `config` (sovrascrivibili per job): `out_dir`, `ffmpeg`, `keep_frames`, `force`, `manifest` (default `mdtovideo_manifest.csv`), `suffix_hash`, `outformat`, `width` (1280), `height` (720), `fps` (24), `slide_duration` (5.0), `split` (`heading` | `page` | `single`), `lines_per_slide` (12), `font`, `font_bold`, `font_mono`, `font_size` (36), `margin` (80), `bg_color`, `fg_color`, `accent_color`, `title`, `audio`, `crf` (23; 32 per webm), `output`, `enabled`.
+
+Markdown supportato: intestazioni `#`/`##`/`###`, elenchi puntati/numerati, blocchi di codice, citazioni, righe di separazione, `**grassetto**`, `*corsivo*`, `` `codice` ``, `[testo](url)`.
+
+```cmd
+pyt mdtovideo mdtovideo_jobs.json
+```
+
+```json
+{
+  "config": {
+    "out_dir": "G:\\Video",
+    "ffmpeg": "X:\\_Applic\\FFmpeg\\ffmpeg.exe",
+    "keep_frames": true,
+    "force": true,
+    "width": 1280,
+    "height": 720,
+    "fps": 24
+  },
+  "jobs": [
+    { "name": "presentazione", "markdown": "docs/presentazione.md", "outformat": "mp4" },
+    { "name": "note", "markdown": "# Note\n- Primo punto", "outformat": "webm" }
+  ]
+}
+```
+
+Su Linux impostare `"out_dir": "/home/user/Video"` e `"ffmpeg": "ffmpeg"` (risolto dal `PATH`) oppure un percorso assoluto come `"/usr/bin/ffmpeg"`; omettendo `ffmpeg` viene rilevato automaticamente nel `PATH`. I font TTF vengono rilevati automaticamente (DejaVu su Linux, Segoe UI/Consolas su Windows). Dipendenze: `pip install pillow` + FFmpeg (`winget install Gyan.FFmpeg` su Windows, `sudo apt install ffmpeg` su Linux).
+
+---
+
+*Fine manuale — Versione 20270101*

@@ -259,17 +259,19 @@ class TestAppVhdx2vmdk(unittest.TestCase):
     def test_file_not_found(self):
         """Test Errore se file VHDX non esiste."""
         with self.assertRaises(FileNotFoundError):
-            pyt.app_vhdx2vmdk(["nonexistent.vhdx", "output.vmdk"])
+            pyt.app_vhdx2vmdk(["nonexistent.vhdx", "output.vmdk", "--qemu", "qemu-img.exe"])
 
     @mock.patch('pyt.os.name', 'nt')
     def test_wrong_params(self):
-        """Test Errore se parametri sbagliati."""
+        """Test Errore se parametri sbagliati o --qemu mancante."""
         with tempfile.NamedTemporaryFile(suffix='.vhdx', delete=False) as f:
             temp_vhdx = f.name
 
         try:
             with self.assertRaises(ValueError):
                 pyt.app_vhdx2vmdk([temp_vhdx])
+            with self.assertRaises(ValueError):
+                pyt.app_vhdx2vmdk([temp_vhdx, "output.vmdk"])
         finally:
             os.unlink(temp_vhdx)
 

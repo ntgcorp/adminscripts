@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>pyt.py — Command Reference</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      margin: 0; padding: 2rem; background: #f8fafc; color: #0f172a;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: #0f172a; color: #e2e8f0; }
+      th { background: #1e293b !important; }
+      tr:nth-child(even) { background: #162033; }
+      tr:hover { background: #24344d !important; }
+      input { background: #1e293b; color: #e2e8f0; border-color: #475569; }
+    }
+    h1 { margin: 0 0 .25rem; font-size: 1.65rem; }
+    p.subtitle { margin: 0 0 1.25rem; color: #64748b; }
+    .toolbar { margin-bottom: 1rem; }
+    input[type="search"] {
+      width: min(420px, 100%); padding: .55rem .8rem; font-size: .95rem;
+      border: 1px solid #cbd5e1; border-radius: 8px; outline: none;
+    }
+    input[type="search"]:focus { border-color: #38bdf8; box-shadow: 0 0 0 3px #38bdf833; }
+    table { border-collapse: collapse; width: 100%; background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 1px 4px #0001; }
+    th, td { text-align: left; padding: .7rem .9rem; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+    th { background: #0f172a; color: #f8fafc; font-size: .88rem; letter-spacing: .02em; position: sticky; top: 0; }
+    tr:nth-child(even) { background: #f1f5f9; }
+    tr:hover { background: #e0f2fe; }
+    td.cmd { white-space: nowrap; font-weight: 600; }
+    td.params { font-size: .86rem; min-width: 30%; }
+    td.plugin { white-space: nowrap; font-size: .86rem; }
+    .notice {
+      max-width: 960px; margin: 0 0 1.25rem; padding: .85rem 1rem;
+      background: #fff7ed; border-left: 4px solid #f97316; border-radius: 6px;
+      font-size: .93rem; line-height: 1.5;
+    }
+    .notice a { color: #c2410c; }
+    code { font-family: ui-monospace, Consolas, "SFMono-Regular", monospace; }
+    td.cmd code { background: #e0f2fe; color: #0369a1; padding: .15rem .4rem; border-radius: 5px; }
+    td.params code { color: #334155; word-break: break-word; }
+    td.plugin code { background: #ecfdf5; color: #047857; padding: .15rem .4rem; border-radius: 5px; }
+    @media (prefers-color-scheme: dark) {
+      .notice { background: #3b2412; }
+      .notice a { color: #fdba74; }
+      td.cmd code { background: #0c4a6e; color: #7dd3fc; }
+      td.params code { color: #cbd5e1; }
+      td.plugin code { background: #064e3b; color: #6ee7b7; }
+      th, td { border-color: #334155; }
+    }
+    footer { margin-top: 1.25rem; font-size: .85rem; color: #64748b; }
+  </style>
+</head>
+<body>
+  <h1>pyt.py — Command Reference</h1>
+  <p class="subtitle">English-only list of all directives available in <code>pyt.py</code> (v20270101). Use <code>pyt help &lt;directive&gt;</code> for detailed help.</p>
+  <div class="notice">
+    <strong>Prerequisite:</strong> the <strong>PythonX64 runtime</strong> or the <strong><code>requirements_x64.txt</code></strong> package downloaded from
+    <a href="https://drive.google.com/drive/folders/1LE2lc7mdW9kKMZOPh1Yoo6eADkx8E5JT" target="_blank" rel="noopener">ntgcorp_download (Google Drive)</a>
+    is required in addition to <code>pyt.py</code>, together with the plugin module listed in the last column when applicable.
+  </div>
+  <div class="toolbar">
+    <input id="filter" type="search" placeholder="Filter directives, descriptions, parameters or plugins…" aria-label="Filter directives">
+  </div>
+  <table>
+    <thead>
+      <tr><th style="width:15%">Directive</th><th style="width:38%">Description</th><th>Execution / Parameters</th><th style="width:13%">Plugin</th></tr>
+    </thead>
+    <tbody id="rows">
+      <tr>
+        <td class="cmd"><code>help</code></td>
+        <td>Shows general help or detailed help for a single directive.</td>
+        <td class="params"><code>help, h [directive]</code></td>
+        <td class="plugin">—</td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>7z_ts</code></td>
+        <td>Compresses the pathsource folder into a .7z archive with timestamp (date only)</td>
+        <td class="params"><code>7z_ts &lt;pathsource&gt; [path7z]</code></td>
+        <td class="plugin">—</td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>@</code></td>
+        <td>Executes directives listed in a text file (one per line, &#x27;;&#x27; comments).</td>
+        <td class="params"><code>@ &lt;file_name&gt;</code></td>
+        <td class="plugin">—</td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>bkh</code></td>
+        <td>Manages Chrome bookmarks (export, url, order, homepage, check, merge, delete, help).</td>
+        <td class="params"><code>export | url | order | homepage | check | merge | delete | help</code></td>
+        <td class="plugin"><code>pyt_bkh.py</code></td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>dd</code></td>
+        <td>Copies data at low level like Linux dd (files, images, physical disks; Windows raw disks).</td>
+        <td class="params"><code>if=&lt;src&gt; of=&lt;dst&gt; [bs=&lt;size&gt;] [count=&lt;N&gt;] [skip=&lt;N&gt;] [seek=&lt;N&gt;] [status=progress|none] [--force] [--list]</code></td>
+        <td class="plugin">—</td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>delfiles</code></td>
+        <td>Deletes files and folders listed in listfile.txt (rightlist output), using absolute paths.</td>
+        <td class="params"><code>delfiles &lt;listfile.txt&gt;</code></td>
+        <td class="plugin">—</td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>disk_check</code></td>
+        <td>Checks disk space and folder usage, generates report and optional warning flag</td>
+        <td class="params"><code>disk_check &lt;disk_name&gt; &lt;disk_report&gt; &lt;warning_pct&gt;</code></td>
+        <td class="plugin">—</td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>doc2md</code></td>
+        <td>Converts a DOCX file to Markdown, extracting media into resources/.</td>
+        <td class="params"><code>doc2md &lt;f1&gt;</code></td>
+        <td class="plugin">—</td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>form</code></td>
+        <td>Shows an interactive form described by JSON in TUI, GUI or WEB mode (pyt_form).</td>
+        <td class="params"><code>form &lt;fileform.json&gt;</code></td>
+        <td class="plugin"><code>pyt_form.py</code></td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>gconnect</code></td>
+        <td>Alias of gconnet: performs Google OAuth2 connection only and saves the token.</td>
+        <td class="params"><code>[cred.json] [--token PATH] [--credentials PATH]</code></td>
+        <td class="plugin"><code>pyt_gtools.py</code></td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>gconnet</code></td>
+        <td>Performs Google OAuth2 connection only and saves the token for gtools.</td>
+        <td class="params"><code>[cred.json] [--token PATH] [--credentials PATH]</code></td>
+        <td class="plugin"><code>pyt_gtools.py</code></td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>git.pull</code></td>
+        <td>Performs git pull from GitHub authenticated with token.</td>
+        <td class="params"><code>git.pull &lt;config.json&gt;</code></td>
+        <td class="plugin">—</td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>git.push</code></td>
+        <td>Performs git push to GitHub authenticated with token.</td>
+        <td class="params"><code>git.push &lt;config.json&gt;</code></td>
+        <td class="plugin">—</td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>grep</code></td>
+        <td>Searches a regex in files/folders, with optional fixed-text replace and dry-run simulation.</td>
+        <td class="params"><code>[-i] [-v] [-r] [-p &lt;path&gt;] [-s &lt;text&gt;] [-sx &lt;text&gt;] &lt;pattern&gt; [file|dir...]</code></td>
+        <td class="plugin">—</td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>gtools</code></td>
+        <td>Runs Google Tools declarative jobs from JSON (Gmail labels, Drive upload; dry-run by default).</td>
+        <td class="params"><code>&lt;filecomandi.json&gt; [--apply]</code></td>
+        <td class="plugin"><code>pyt_gtools.py</code></td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>md2html</code></td>
+        <td>Converts a Markdown file into an HTML file.</td>
+        <td class="params"><code>md2html &lt;f1&gt; &lt;f2&gt;</code></td>
+        <td class="plugin">—</td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>md2page</code></td>
+        <td>Converts a Markdown file into a full HTML page via the OpenRouter API.</td>
+        <td class="params"><code>md2page &lt;f1&gt; &lt;f2&gt;</code></td>
+        <td class="plugin">—</td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>mdtovideo</code></td>
+        <td>Converts Markdown to video (mp4, mkv, webm) from a JSON file with multiple jobs (pyt_media).</td>
+        <td class="params"><code>&lt;file.json&gt;   (JSON config: out_dir, ffmpeg, keep_frames, outformat, width, height, fps, slide_duration...)</code></td>
+        <td class="plugin"><code>pyt_media.py</code></td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>ocode</code></td>
+        <td>OpenCode model catalog, session/DB management and remote server (pyt_harness).</td>
+        <td class="params"><code>models &lt;file.html&gt; | db.local | db.gdrive | db.cloud | db.compact [gdrive|local] | server [--host H] [-p PORT] [-w PWD] | client &lt;target&gt; | help</code></td>
+        <td class="plugin"><code>pyt_harness.py</code></td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>orouter</code></td>
+        <td>Generates HTML and XLSX reports of the OpenRouter model catalog.</td>
+        <td class="params"><code>orouter models &lt;file.html&gt;</code></td>
+        <td class="plugin"><code>pyt_harness.py</code></td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>podman</code></td>
+        <td>Manages Podman containers from id-keyed JSON sections (volumes, images, ports, machines).</td>
+        <td class="params"><code>podman &lt;config.json&gt;</code></td>
+        <td class="plugin">—</td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>qrcode</code></td>
+        <td>Generates one or more declarative QR codes from a JSON file (pyt_media module).</td>
+        <td class="params"><code>&lt;file.json&gt;   (JSON config: out_dir, force, manifest, suffix_hash, image, border, logo_ratio...)</code></td>
+        <td class="plugin"><code>pyt_media.py</code></td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>report</code></td>
+        <td>Generates one report file per JSON record from a template (pyt_report).</td>
+        <td class="params"><code>report &lt;file_template&gt; &lt;file_json&gt; &lt;file_out_base&gt;</code></td>
+        <td class="plugin"><code>pyt_report.py</code></td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>reqdoc</code></td>
+        <td>Generates a Markdown file documenting libraries in requirements.txt (name, version, purpose, deps, home page).</td>
+        <td class="params"><code>reqdoc &lt;requirements.txt&gt;</code></td>
+        <td class="plugin">—</td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>rightlist</code></td>
+        <td>Lists files and folders present in path_check but missing in path_source into listfile.txt.</td>
+        <td class="params"><code>rightlist &lt;path_source&gt; &lt;path_check&gt; &lt;listfile.txt&gt;</code></td>
+        <td class="plugin">—</td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>robocopy</code></td>
+        <td>Copies files from JSON with global settings and multiple actions.</td>
+        <td class="params"><code>&lt;config.json&gt;  (${CD}, ${A}, ${S:NAME} variables)</code></td>
+        <td class="plugin">—</td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>sync</code></td>
+        <td>Synchronizes folders according to JSON (file, filesync, FTP, SSH).</td>
+        <td class="params"><code>&lt;config.json&gt;  (single job or catalog with jobs[])</code></td>
+        <td class="plugin">—</td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>sync_script</code></td>
+        <td>Generates a robocopy mirror batch script (Windows only).</td>
+        <td class="params"><code>sync_script [path_source] [path_dest] [file_output]</code></td>
+        <td class="plugin">—</td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>vhdx2vmdk</code></td>
+        <td>Converts a VHDX image to VMDK using qemu-img (Windows only).</td>
+        <td class="params"><code>vhdx2vmdk &lt;in.vhdx&gt; &lt;out.vmdk&gt; --qemu &lt;qemu-img.exe&gt;</code></td>
+        <td class="plugin">—</td>
+      </tr>
+      <tr>
+        <td class="cmd"><code>wsl_export</code></td>
+        <td>Exports a WSL container to a TAR file (Windows only).</td>
+        <td class="params"><code>wsl_export &lt;f1&gt; &lt;f2&gt;</code></td>
+        <td class="plugin">—</td>
+      </tr>
+    </tbody>
+  </table>
+  <footer>Maggiori indicazioni in <a href="README.md">README.MD</a> del programma e nel manuale markdown <a href="pyn_pyt_man_eng.md">pyn_pyt_man_eng.md</a></footer>
+  <script>
+    const input = document.getElementById('filter');
+    const rows = Array.from(document.querySelectorAll('#rows tr'));
+    input.addEventListener('input', () => {
+      const q = input.value.trim().toLowerCase();
+      rows.forEach(tr => { tr.style.display = !q || tr.textContent.toLowerCase().includes(q) ? '' : 'none'; });
+    });
+  </script>
+</body>
+</html>

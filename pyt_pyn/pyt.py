@@ -47,8 +47,7 @@ except ImportError:
 # ==============================================================================
 # VARIABILI GLOBALI E COSTANTI
 # ==============================================================================
-PYT_VER = "20261219"
-QEMU_IMG = r"X:\_Applic\Qemu\qemu-img.exe"
+PYT_VER = "20270101"
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 LOG_FILE = os.path.join(SCRIPT_DIR, "pyt.log")
 
@@ -563,6 +562,24 @@ _PYT_HELP_IT = [
         "Mostra l'help generale oppure l'help dettagliato di una singola direttiva.",
         "Esempi: pyt help; pyt help dd; pyt help grep",
     ], ""),
+    ("mdtovideo", "mdtovideo", "mdtovideo <file.json>", [
+        "Converte Markdown in video (mp4, mkv, webm) da file JSON con piu' job (modulo pyt_media).",
+        "Ogni job: name, markdown (file .md o testo inline; alias markdwon), outformat.",
+        "Tutti i parametri nel JSON (config + override per job): out_dir, ffmpeg, keep_frames,",
+        "  outformat, width, height, fps, slide_duration, split, font*, colori, audio, crf, force, manifest.",
+        "Flag CLI opzionali: --out-dir, --ffmpeg, --keep-frames, --force, --manifest, --no-manifest.",
+        "Help dettagliato: pyt help mdtovideo; pyt mdtovideo help",
+        "Specifiche e schema JSON: prompt_pyt_media.md",
+        "Dipendenze: pip install pillow + FFmpeg",
+    ], ""),
+    ("qrcode", "qrcode", "qrcode <file.json>", [
+        "Genera uno o piu' QR code dichiarativi da un file JSON (modulo pyt_media).",
+        "Ogni job: name, url, image (png default | svg vettoriale), logo (.png opzionale).",
+        "Tutti i parametri nel JSON (config): out_dir, force, manifest, suffix_hash, image, border, logo_ratio.",
+        "Help dettagliato: pyt help qrcode; pyt qrcode help; python pyt_media.py help",
+        "Specifiche e schema JSON: prompt_pyt_media.md",
+        "Dipendenze: pip install \"qrcode[pil]\"",
+    ], ""),
     ("gtools", "gtools", "gtools <filecomandi.json>", [
         "Esegue job Google Tools dichiarativi da file JSON.",
         "Modalità predefinita: dry-run (stampa query e conteggi, nessuna modifica reale).",
@@ -774,8 +791,10 @@ _PYT_HELP_IT = [
         "output (default admin_sync_script.cmd).",
         "Usa variabile d'ambiente SYNC_FOLDERS per lista cartelle.",
     ], ""),
-    ("vhdx2vmdk", "vhdx2vmdk", "vhdx2vmdk <f1> <f2>", [
-        "Converte file vhdx in vmdk usando qemu-img (solo Windows)",
+    ("vhdx2vmdk", "vhdx2vmdk", "vhdx2vmdk <in.vhdx> <out.vmdk> --qemu <qemu-img.exe>", [
+        "Converte file vhdx in vmdk usando qemu-img.exe (solo Windows).",
+        "--qemu <percorso> obbligatorio: percorso dell'eseguibile qemu-img.exe.",
+        "Esempio: vhdx2vmdk disco.vhdx disco.vmdk --qemu \"X:\\_Applic\\Qemu\\qemu-img.exe\"",
     ], ""),
     ("wsl_export", "wsl_export", "wsl_export <f1> <f2>", [
         "Esporta il container WSL f1 nel file f2 (solo Windows)",
@@ -796,6 +815,24 @@ _PYT_HELP_EN = [
     ("help", "help", "help, h [directive]", [
         "Shows general help or detailed help for a single directive.",
         "Examples: pyt help; pyt help dd; pyt help grep",
+    ], ""),
+    ("mdtovideo", "mdtovideo", "mdtovideo <file.json>", [
+        "Converts Markdown to video (mp4, mkv, webm) from a JSON file with multiple jobs (pyt_media).",
+        "Each job: name, markdown (.md file or inline text; alias markdwon), outformat.",
+        "All parameters live in the JSON (config + per-job overrides): out_dir, ffmpeg, keep_frames,",
+        "  outformat, width, height, fps, slide_duration, split, font*, colors, audio, crf, force, manifest.",
+        "Optional CLI overrides: --out-dir, --ffmpeg, --keep-frames, --force, --manifest, --no-manifest.",
+        "Detailed help: pyt help mdtovideo; pyt mdtovideo help",
+        "Specifications and JSON schema: prompt_pyt_media.md",
+        "Dependencies: pip install pillow + FFmpeg",
+    ], ""),
+    ("qrcode", "qrcode", "qrcode <file.json>", [
+        "Generates one or more declarative QR codes from a JSON file (pyt_media module).",
+        "Each job: name, url, image (png default | svg vector), logo (optional .png).",
+        "All parameters live in the JSON (config): out_dir, force, manifest, suffix_hash, image, border.",
+        "Detailed help: pyt help qrcode; pyt qrcode help; python pyt_media.py help",
+        "Specifications and JSON schema: prompt_pyt_media.md",
+        "Dependencies: pip install \"qrcode[pil]\"",
     ], ""),
     ("gtools", "gtools", "gtools <filecomandi.json>", [
         "Runs Google Tools declarative jobs from a JSON file.",
@@ -1008,8 +1045,10 @@ _PYT_HELP_EN = [
         "output (default admin_sync_script.cmd).",
         "Uses SYNC_FOLDERS environment variable for the folder list.",
     ], ""),
-    ("vhdx2vmdk", "vhdx2vmdk", "vhdx2vmdk <f1> <f2>", [
-        "Converts vhdx file into vmdk using qemu-img (Windows only)",
+    ("vhdx2vmdk", "vhdx2vmdk", "vhdx2vmdk <in.vhdx> <out.vmdk> --qemu <qemu-img.exe>", [
+        "Converts vhdx file into vmdk using qemu-img.exe (Windows only).",
+        "--qemu <path> is mandatory: path to the qemu-img.exe executable.",
+        "Example: vhdx2vmdk disk.vhdx disk.vmdk --qemu \"X:\\_Applic\\Qemu\\qemu-img.exe\"",
     ], ""),
     ("wsl_export", "wsl_export", "wsl_export <f1> <f2>", [
         "Exports WSL container f1 into file f2 (Windows only)",
@@ -1380,22 +1419,51 @@ def app_wsl_export(params):
     pyt_Print(f"Container '{f1}' esportato in: {f2}")
 
 def app_vhdx2vmdk(params):
+    """Converte un file VHDX in VMDK tramite qemu-img.exe (solo Windows).
+
+    Sintassi:
+      vhdx2vmdk <in.vhdx> <out.vmdk> --qemu <percorso\\qemu-img.exe>
+
+    Il parametro --qemu e' obbligatorio e specificato dall'utente;
+    su Linux la direttiva solleva OSError.
+    """
+    sProc = 'app_vhdx2vmdk'
     if os.name != 'nt':
         raise OSError("La direttiva vhdx2vmdk è utilizzabile solo su Windows.")
-    
-    if len(params) != 2:
-        raise ValueError("Sintassi errata. Uso: vhdx2vmdk <f1> <f2>")
-    
-    f1 = params[0].strip('"\'')
-    f2 = params[1].strip('"\'')
-    
+
+    usage = "Sintassi errata. Uso: vhdx2vmdk <in.vhdx> <out.vmdk> --qemu <percorso\\qemu-img.exe>"
+    clean = [p.strip('"\'') for p in (params or []) if p and p.strip()]
+    qemu_img = None
+    positional = []
+    idx = 0
+    while idx < len(clean):
+        token = clean[idx]
+        low = token.lower()
+        if low == "--qemu":
+            if idx + 1 >= len(clean):
+                raise ValueError(usage)
+            qemu_img = clean[idx + 1]
+            idx += 2
+            continue
+        if low.startswith("--qemu="):
+            qemu_img = token.split("=", 1)[1].strip('"\'')
+            idx += 1
+            continue
+        if token.startswith("-"):
+            raise ValueError("Opzione sconosciuta: " + token + ". " + usage)
+        positional.append(token)
+        idx += 1
+
+    if len(positional) != 2 or not qemu_img:
+        raise ValueError(usage)
+
+    f1, f2 = positional
     if not os.path.exists(f1):
         raise FileNotFoundError(f"File sorgente {f1} non trovato.")
-    
-    if not os.path.exists(QEMU_IMG):
-        raise FileNotFoundError(f"qemu-img.exe non trovato nel percorso: {QEMU_IMG}")
-    
-    cmd = [QEMU_IMG, "convert", "-f", "vhdx", "-O", "vmdk", f1, f2]
+    if not os.path.isfile(qemu_img):
+        raise FileNotFoundError(f"qemu-img.exe non trovato nel percorso: {qemu_img}")
+
+    cmd = [qemu_img, "convert", "-f", "vhdx", "-O", "vmdk", f1, f2]
     subprocess.run(cmd, check=True, capture_output=True, text=True)
     pyt_Print(f"Convertito {f1} in {f2}")
 
@@ -4508,6 +4576,40 @@ def app_grep(params):
     else:
         pyt_Print(f"GREP.END: {pyt_Timestamp()} - corrispondenze: {total_matches}, "
                   f"file con match: {files_out}/{len(files)}, errori: {len(errors)}")
+
+def app_mdtovideo(params):
+    """Converte Markdown in video (mp4/mkv/webm) tramite il plugin pyt_media.
+
+    Sintassi:
+      mdtovideo <file.json>             genera i video definiti nel JSON
+      mdtovideo help                     help dettagliato bilingue (IT/EN) del modulo
+
+    Parametri: nel file JSON (config.out_dir, config.ffmpeg, config.keep_frames, ...)
+               con override per singolo job; flag CLI come override opzionali.
+    Specifiche: prompt_pyt_media.md
+    """
+    sProc = 'app_mdtovideo'
+    media = _pyt_ImportPlugin("pyt_media")
+    clean_params = [p.strip('"\'') for p in (params or []) if p and p.strip()]
+    media.run_mdtovideo(clean_params, pyt_Print, pyt_Timestamp, PYT_LANG)
+    return
+
+def app_qrcode(params):
+    """Genera QR code dichiarativi da file JSON tramite il plugin pyt_media.
+
+    Sintassi:
+      qrcode <file.json>             genera i QR definiti nel JSON
+      qrcode help                     help dettagliato bilingue (IT/EN) del modulo
+
+    Parametri: nel file JSON (config.out_dir, config.force, config.manifest, ...)
+               con override per singolo job; flag CLI come override opzionali.
+    Specifiche: prompt_pyt_media.md
+    """
+    sProc = 'app_qrcode'
+    media = _pyt_ImportPlugin("pyt_media")
+    clean_params = [p.strip('"\'') for p in (params or []) if p and p.strip()]
+    media.run_qrcode(clean_params, pyt_Print, pyt_Timestamp, PYT_LANG)
+    return
 
 def app_gtools(params):
     """Esegue job Google Tools da file JSON (direttiva: gtools filecomandi.json).
